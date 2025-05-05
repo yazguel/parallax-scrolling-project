@@ -1,3 +1,87 @@
+html {
+    overflow-y: scroll;
+    height: 100%;
+  }
+body{
+    margin: 0;
+    padding: 0;
+    overflow-y: visible;
+    position: relative;
+    height: unset;
+}
+
+.timeline{
+    position: absolute;
+    z-index: 5;
+    top: 15px;
+    left: 40%;
+}
+
+.parallax{
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    scroll-snap-align: start;
+    z-index: 0;
+}
+
+.container{
+    width: 400%;
+    height: 100vh;
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+#description{
+    background-color: red;
+}
+
+#sky{
+    background-image: url('./images/cloud_background.jpg');
+}
+#steinzeit{
+    background-image: url('./images/steinzeit.jpg');
+}
+#antike{
+    background-image: url('./images/antike.jpg');
+}
+#mittelalter{
+    background-image: url('./images/mittelalter.jpg');
+}
+#industriallisierung{
+    background-image: url('./images/1800.jpg');
+}
+.parallax:nth-child(6){
+    background-image: url('./images/20Centurys.jpg');
+}
+/*.parallax:nth-child(7){}
+.parallax:nth-child(8){}*/
+
+.clouds{
+    height: 150px;
+    width: 280px;
+    z-index: 1;
+}
+/*#train{
+    height: 450px;
+    position: relative;
+    top: 150px;
+    right: 500px;
+}*/
+.item, .item2, .item3, .item4, .item5{
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    position: relative;
+    bottom: 280px;
+    right: -650px;
+}
+
 /* horizontale Timeline */
 .timeline {
     position: fixed; /* bleibt beim scrollen */ 
