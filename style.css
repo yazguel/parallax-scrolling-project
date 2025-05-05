@@ -1,0 +1,140 @@
+html {
+    overflow-y: scroll;
+    height: 100%;
+  }
+body{
+    margin: 0;
+    padding: 0;
+    overflow-y: visible;
+    position: relative;
+    height: unset;
+}
+
+.timeline{
+    position: absolute;
+    z-index: 5;
+    top: 15px;
+    left: 40%;
+}
+
+.parallax{
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    scroll-snap-align: start;
+    z-index: 0;
+}
+
+.container{
+    width: 400%;
+    height: 100vh;
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+#description{
+    background-color: red;
+}
+
+#sky{
+    background-image: url('./images/cloud_background.jpg');
+}
+#steinzeit{
+    background-image: url('./images/steinzeit.jpg');
+}
+#antike{
+    background-image: url('./images/antike.jpg');
+}
+#mittelalter{
+    background-image: url('./images/mittelalter.jpg');
+}
+#industriallisierung{
+    background-image: url('./images/1800.jpg');
+}
+.parallax:nth-child(6){
+    background-image: url('./images/20Centurys.jpg');
+}
+/*.parallax:nth-child(7){}
+.parallax:nth-child(8){}*/
+
+.clouds{
+    height: 150px;
+    width: 280px;
+    z-index: 1;
+}
+/*#train{
+    height: 450px;
+    position: relative;
+    top: 150px;
+    right: 500px;
+}*/
+.item, .item2, .item3, .item4, .item5{
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    position: relative;
+    bottom: 280px;
+    right: -650px;
+}
+
+/* horizontale Timeline */
+.timeline {
+    position: fixed; /* bleibt beim scrollen */ 
+    top: 0; /* oben positioniert*/ 
+    width: 100%; /*gesm. breite */
+    height: 80px;
+    z-index: 1000; /* über alle anderen elemente*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none; /*nicht klickbar*/
+  }
+  /* linie*/
+  .timeline-container {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background-color: #ccc;
+    transform: translateY(-50%);
+    z-index: 0;
+  }
+  /* kreise */
+  .timeline-item {
+    position: relative;
+    width: 15px;
+    height: 15px;
+    background-color: #ccc;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    z-index: 2;
+    cursor: pointer;
+    pointer-events: all;
+    transition: background-color 0.3s;
+    margin: 0 5vw;
+  }
+  
+  .timeline-item.active {
+      background-color: #ffffff;
+  }
+  /* Text darunter*/
+  .timeline-item .label {
+    position: absolute;
+    top: 25px; /* Abstand zum Punkt */
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.9rem;
+    white-space: nowrap;
+    color: rgba(255, 255, 255, 0.51);
+    pointer-events: none;
+  }
+  
+  .timeline-item.active .label {
+    color: white; /* Aktiv: weiß */
+  }
