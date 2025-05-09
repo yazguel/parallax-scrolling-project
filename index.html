@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evolution Parallax</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <title>Evolution Parallax</title>
 </head>
 <body>
     <div class="parallax" id="sky">
@@ -14,12 +14,16 @@
         <img src="./images/cloud.webp" alt="cloud" class="cloud3">
         <img src="./images/cloud.webp" alt="cloud" class="cloud4"> 
     </div>
-    <div class="container">
-        <div class="parallax" id="description">
-            <div>
-                SCROLL-DOWN
-            </div>
+    <!-- Vertikal scrollbarer Bereich -->
+  <section class="section-vertical">
+    <div class="intro-text">
+      <p>Reise durch die Zeit beginnt – scroll runter</p>
+       <!-- pfeil animation -->
+        <div class="scroll-down1">
+        <i class="fa fa-angle-down"></i>
         </div>
+    </div>
+    <div class="container">
         <section class="parallax" id="steinzeit">
             <div class="item"></div>
         </section>
@@ -51,8 +55,11 @@
     <div class="timeline-item" data-index="1"><span class="label">Steinzeit</span></div>
     <div class="timeline-item" data-index="2"><span class="label">Antike</span></div>
     <div class="timeline-item" data-index="3"><span class="label">Mittelalter</span></div>
+    <div class="timeline-item" data-index="3"><span class="label">Industriallisierung</span></div>
+    <div class="timeline-item" data-index="3"><span class="label">20.Jahrhundert</span></div>
+    <div class="timeline-item" data-index="3"><span class="label">Heute</span></div>
+    <div class="timeline-item" data-index="3"><span class="label">Zukunft</span></div>
 </div> 
-
     <script src="script.js"></script>
 </body>
 </html>
