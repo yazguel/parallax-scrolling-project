@@ -12,6 +12,7 @@ body, html {
   padding: 0;
   height: 100%;
   font-family: 'Poppins', sans-serif;
+  background-color: grey;
 }
 
 /* horizontale Timeline */
@@ -95,3 +96,14 @@ body, html {
   50%  { transform: translateY(0px);  opacity: 1; }
   100% { transform: translateY(15px); opacity: 0; }
 }
+
+/* Intro-Textbereich */
+    .intro-text {
+        position: absolute;
+        bottom: 10vh;
+        width: 100%;
+        text-align: center;
+        color: white;
+        font-size: 2rem;
+        font-family: Verdana, sans-serif;
+    }
