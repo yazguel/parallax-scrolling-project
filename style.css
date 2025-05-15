@@ -42,25 +42,29 @@ body{
 }
 
 #sky{
-    background-image: url('./images/cloud_background.jpg');
+    background-image: url('');
 }
 #steinzeit{
-    background-image: url('./images/steinzeit.jpg');
+    background-image: url('');
 }
 #antike{
-    background-image: url('./images/antike.jpg');
+    background-image: url('');
 }
 #mittelalter{
-    background-image: url('./images/mittelalter.jpg');
+    background-image: url('');
 }
 #industriallisierung{
-    background-image: url('./images/1800.jpg');
+    background-image: url('');
 }
-.parallax:nth-child(6){
-    background-image: url('./images/20Centurys.jpg');
+#twentyCentuary{
+    background-image: url('');
 }
-/*.parallax:nth-child(7){}
-.parallax:nth-child(8){}*/
+#digitalerMensch{
+    background-image: url('');
+}
+#zukunft{
+    background-image: url('');
+}
 
 .clouds{
     height: 150px;
