@@ -17,9 +17,24 @@ body{
     left: 40%;
 }
 
+.container{
+    display: flex;
+    flex-direction: row;
+    width: calc(100vw * 8); /* Bei 7 Abschnitten */
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+}
+
+.container .parallax,
+.container section.parallax {
+    width: 100vw; /* Füllt die gesamte Breite des Viewports */
+    height: 100vh;
+}
+
 .parallax{
     height: 100vh;
-    width: 100%;
+    width: 100vw;
     background-size: cover;
     background-attachment: fixed;
     background-position: center;
@@ -30,40 +45,40 @@ body{
     z-index: 0;
 }
 
-.container{
-    width: 400%;
-    height: 100vh;
-    display: flex;
-    flex-wrap: nowrap;
-}
-
 #description{
     background-color: red;
 }
 
 #sky{
     background-image: url('');
+    background-color: red;
 }
 #steinzeit{
     background-image: url('');
+    background-color: blue;
 }
 #antike{
     background-image: url('');
+    background-color: violet;
 }
 #mittelalter{
     background-image: url('');
+    background-color: green;
 }
 #industriallisierung{
     background-image: url('');
+    background-color: gold
 }
 #twentyCentuary{
     background-image: url('');
+    background-color: orange;
 }
 #digitalerMensch{
-    background-image: url('');
+    background-image: url('./images/office.jpg');
 }
 #zukunft{
     background-image: url('');
+    background-color: red;
 }
 
 .clouds{
