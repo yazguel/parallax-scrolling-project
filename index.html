@@ -23,30 +23,32 @@
         <i class="fa fa-angle-down"></i>
         </div>
     </div>
-    <div class="container">
-        <section class="parallax" id="steinzeit">
+  <div class="horizontal-wrapper">
+    <div class="horizontal-content">
+        <section class="parallax panel" id="steinzeit">
             <div class="item"></div>
         </section>
-        <section class="parallax" id="antike">
+        <section class="parallax panel" id="antike">
             <div class="item2"></div>
         </section>
-        <section class="parallax" id="mittelalter">
+        <section class="parallax panel" id="mittelalter">
             <div class="item3"></div>
         </section>
-        <section class="parallax" id="industriallisierung">
+        <section class="parallax panel" id="industriallisierung">
             <div class="item4"></div>
             <!--<img src="./images/train.png" id="train" alt="">-->
         </section>
-        <section class="parallax" id="20Centuary">
+        <section class="parallax panel" id="20Centuary">
             <div class="item5"></div>
         </section>
-        <section class="parallax" id="digitaler Mensch">
+        <section class="parallax panel" id="digitaler Mensch">
             <div class="item"></div>
         </section>
-        <section class="parallax" id="zukunft">
+        <section class="parallax panel" id="zukunft">
             <div class="item"></div>
         </section>
     </div>
+  </div>
 </section>
 <!-- Timline -->
 <div class="timeline">
@@ -54,9 +56,9 @@
     <div class="timeline-item active" data-index="0"><span class="label">Ursprung</span></div>
     <div class="timeline-item" data-index="1"><span class="label">Steinzeit</span></div>
     <div class="timeline-item" data-index="2"><span class="label">Antike</span></div>
-    <div class="timeline-item" data-index="3"><span class="label">Mittelalter</span></div>
-    <div class="timeline-item" data-index="3"><span class="label">Industriallisierung</span></div>
-    <div class="timeline-item" data-index="3"><span class="label">20.Jahrhundert</span></div>
+    <div class="timeline-item" data-index="3"><span class="label">Mittel-<br>alter</span></div>
+    <div class="timeline-item" data-index="3"><span class="label">Industriall-<br>isierung</span></div>
+    <div class="timeline-item" data-index="3"><span class="label">20.Jahr-<br>hundert</span></div>
     <div class="timeline-item" data-index="3"><span class="label">Heute</span></div>
     <div class="timeline-item" data-index="3"><span class="label">Zukunft</span></div>
 </div> 
@@ -65,7 +67,7 @@
   <div class="sprechblase roemer-spruch">
     Ich darf wählen,<br>weil ich ein reicher Bürger bin!
   </div>
-  
+
 <!-- Infotext -->
   <div class="infobox">
     <h3>Wie war das früher?</h3>
@@ -91,7 +93,7 @@
       pin: true,
       scrub: 1,
       snap: {
-        snapTo: 'labels',
+        snapTo: 1 / (sections.length - 1),
         duration: { min: 1, max: 2 },
         delay: 0.3,
         ease: 'power1.inOut'
@@ -105,6 +107,7 @@
         document.querySelectorAll(".timeline-item").forEach((el, i) => {
           el.classList.toggle("active", i === activeIndex);
         });
+
       }
     }
   });

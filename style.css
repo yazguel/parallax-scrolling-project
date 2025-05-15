@@ -16,6 +16,18 @@ body, html {
   background-color: grey;
 }
 
+.horizontal-wrapper {
+  height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.horizontal-content {
+  display: flex;
+  height: 100%;
+  width: max-content;
+}
+
 /* horizontale Timeline */
 .timeline {
     position: fixed; /* bleibt beim scrollen */ 
@@ -71,8 +83,10 @@ body, html {
   
   .timeline-item.active .label {
     color: white; /* Aktiv: weiß */
+    zoom: 1.2; /*timeline zoom */
   }
 
+  
   /* Scroll Animation 1 intro */
 .scroll-down1 {
   width: 50px;
