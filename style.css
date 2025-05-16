@@ -13,8 +13,17 @@ body, html {
   padding: 0;
   height: 100%;
   font-family: 'Press Start 2P', cursive;
-  background-color: grey;
 }
+
+/* Abschnitt 1 – Grauer vertikaler Bereich */
+    .section-vertical {
+      height: 100vh;
+      background: #676666;
+      position: relative; /* wichtig für das Platzieren der intro-text */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
 
 .horizontal-wrapper {
   height: 100vh;
@@ -27,6 +36,17 @@ body, html {
   height: 100%;
   width: max-content;
 }
+
+  .panel {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      color: white;
+      flex-shrink: 0;
+    }
 
 /* horizontale Timeline */
 .timeline {
@@ -179,4 +199,23 @@ body, html {
   height: 0;
   border: 10px solid transparent;
   border-bottom-color: white;
+}
+
+/* wolken */
+#sky img {
+  position: absolute;
+  width: 200px;
+  opacity: 0.8;
+  animation: float 10s linear infinite;
+}
+
+
+.cloud1 { top: 10%; left: 10%; }
+.cloud2 { top: 20%; left: 40%; }
+.cloud3 { top: 30%; left: 70%; }
+.cloud4 { top: 15%; left: 80%; }
+
+@keyframes float {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(200px); }
 }
