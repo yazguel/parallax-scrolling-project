@@ -201,21 +201,47 @@ body, html {
   border-bottom-color: white;
 }
 
-/* wolken */
-#sky img {
+/* wolken antike */
+sky-antike img {
   position: absolute;
   width: 200px;
   opacity: 0.8;
-  animation: float 10s linear infinite;
+  animation: floatAntike 20s linear infinite;
+  z-index: 0;
 }
 
+.sky-antike .cloud1 { top: 5%; left: 15%; }
+.sky-antike .cloud2 { top: 20%; left: 45%; }
+.sky-antike .cloud3 { top: 30%; left: 70%; }
+.sky-antike .cloud4 { top: 10%; left: 80%; }
 
-.cloud1 { top: 10%; left: 10%; }
-.cloud2 { top: 20%; left: 40%; }
-.cloud3 { top: 30%; left: 70%; }
-.cloud4 { top: 15%; left: 80%; }
-
-@keyframes float {
+@keyframes floatAntike {
   0% { transform: translateX(0); }
-  100% { transform: translateX(200px); }
+  100% { transform: translateX(300px); }
 }
+
+/* Römer-Teil*/
+#antike .roemer-pixel,
+#antike .sprechblase,
+#antike .infobox {
+  z-index: 3;
+  position: absolute;
+}
+/* nur dort anzeigen */
+#antike .roemer-pixel {
+  bottom: 10%;
+  left: 10%;
+  width: 100px;
+}
+
+#antike .sprechblase {
+  bottom: 30%;
+  left: 10%;
+}
+
+#antike .infobox {
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
