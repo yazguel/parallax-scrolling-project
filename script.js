@@ -1,4 +1,4 @@
-gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
+ gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
   const sections = gsap.utils.toArray(".panel");
 
@@ -16,7 +16,7 @@ gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
         delay: 0.3,
         ease: 'power1.inOut'
       },
-      end: () => "+=" + document.querySelector(".horizontal-content").offsetWidth,
+      end: () => "+=" + document.querySelector(".horizontal-content").scrollWidth,
       onUpdate: self => {
         const progress = self.progress;
         const totalPanels = document.querySelectorAll(".panel").length;
@@ -50,7 +50,7 @@ document.querySelectorAll(".timeline-item").forEach(item => {
     });
     } else {
     const panelWidth = document.querySelector(".panel").offsetWidth;
-    const scrollTarget = panelWidth * index;
+    const scrollTarget = horizontalWrapperTop + (index * panelWidth);
 
     // Scrolle dorthin
     gsap.to(window, {

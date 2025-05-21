@@ -3,20 +3,19 @@
 @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css');
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-body, html {
-  margin: 0;
-  padding: 0;
-  height: 100%;
-  overflow-x: hidden;
-  font-family: 'Press Start 2P', cursive;
-}
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Press Start 2P', cursive;
+    }
 
-/* Abschnitt 1 – Grauer vertikaler Bereich */
+    /* Abschnitt 1 – Grauer vertikaler Bereich */
     .section-vertical {
       height: 100vh;
       background: #676666;
@@ -26,20 +25,22 @@ body, html {
       justify-content: center;
     }
 
-.horizontal-wrapper {
-  height: 100vh;
-  overflow-x: hidden;
-  position: relative;
-}
+    /* Abschnitt 2 – Horizontal Scroll */
+    .horizontal-wrapper {
+      height: 100vh;
+      background: #bbe0f7;
+      overflow: hidden;
+      position: relative;
+    }
 
-.horizontal-content {
-  display: flex;
-  height: 100%;
-  /*width: max-content;*/
-  width: 400vw; /* 4 Seitenbreiten lang */
-}
+    .horizontal-content {
+      display: flex;
+      height: 100%;
+      width: 800vw; /* 4 Seitenbreiten lang */
+    }
 
-  .panel {
+    .panel {
+      flex: 0 0 100vw;
       width: 100vw;
       height: 100vh;
       display: flex;
@@ -47,69 +48,30 @@ body, html {
       justify-content: center;
       font-size: 3rem;
       color: white;
-      flex-shrink: 0;
     }
 
-/* horizontale Timeline */
-.timeline {
-    position: fixed; /* bleibt beim scrollen */ 
-    top: 0; /* oben positioniert*/ 
-    width: 100%; /*gesm. breite */
-    height: 80px;
-    z-index: 1000; /* über alle anderen elemente*/
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    pointer-events: none; /*nicht klickbar*/
-  }
-  /* linie*/
-  .timeline-container {
-    position: absolute;
-    top: 50%;
-    left: 0;
-    right: 0;
-    height: 4px;
-    background-color: #ccc;
-    transform: translateY(-50%);
-    z-index: 0;
-  }
-  /* kreise */
-  .timeline-item {
-    position: relative;
-    width: 15px;
-    height: 15px;
-    background-color: #ccc;
-    border: 2px solid #ccc;
-    border-radius: 50%;
-    z-index: 2;
-    cursor: pointer;
-    pointer-events: all;
-    transition: background-color 0.3s;
-    margin: 0 5vw;
-  }
-  
-  .timeline-item.active {
-      background-color: #ffffff;
-  }
-  /* Text darunter*/
-  .timeline-item .label {
-    position: absolute;
-    top: 25px; /* Abstand zum Punkt */
-    left: 50%;
-    transform: translateX(-50%);
-    font-size: 0.7rem;
-    white-space: nowrap;
-    color: rgba(255, 255, 255, 0.51);
-    pointer-events: none;
-  }
-  
-  .timeline-item.active .label {
-    color: white; /* Aktiv: weiß */
-    zoom: 1.2; /*timeline zoom */
-  }
+    /* Intro-Textbereich */
+    .intro-text {
+        position: absolute;
+        bottom: 10vh;
+        width: 100%;
+        text-align: center;
+        color: white;
+        font-size: 1.5rem;
+        font-family: 'Press Start 2P', cursive;
+    }
 
-  
-  /* Scroll Animation 1 intro */
+.intro-section {
+  height: 100vh;
+  background-color: #444; /* grau */
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  position: relative;
+}
+
+
+/* Scroll Animation 1 intro */
 .scroll-down1 {
   width: 50px;
   height: 50px;
@@ -134,125 +96,169 @@ body, html {
   100% { transform: translateY(15px); opacity: 0; }
 }
 
-.intro-section {
-  height: 100vh;
-  background-color: #444; /* grau */
+/* horizontale Timeline */
+.timeline {
+  position: fixed; /* bleibt beim scrollen */ 
+  top: 0; /* oben positioniert*/ 
+  width: 100%; /*gesm. breite */
+  height: 80px;
+  z-index: 1000; /* über alle anderen elemente*/
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: center;
-  position: relative;
+  pointer-events: none; /*nicht klickbar*/
 }
-
-/* Intro-Textbereich */
-    .intro-text {
-        position: absolute;
-        bottom: 10vh;
-        width: 100%;
-        text-align: center;
-        color: white;
-        font-size: 1.2rem;
-        font-family: 'Press Start 2P', cursive;
-    }
-
-    /* Römer */
-.roemer-pixel {
+/* linie*/
+.timeline-container {
   position: absolute;
-  left: 10%;
-  bottom: 10%;
-  width: 100px;
-  z-index: 2;
-}
-
-/* Positionierung der Sprüche */
-.roemer-spruch {
-  left: 10%;
-  bottom: 30%;
-}
-
-/* Info-Box */
-.infobox {
-  position: absolute;
-  bottom: 10%;
-  left: 50%;
-  transform: translateX(-50%);
-  background: rgba(255, 255, 255, 0.85);
-  border: 2px dashed #000;
-  padding: 15px;
-  font-family: 'Press Start 2P', cursive;
-  font-size: 0.6rem;
-  color: #000;
-  width: 300px;
-  border-radius: 10px;
-  z-index: 3;
-}
-
-/* Sprechblasen */
-.sprechblase {
-  position: absolute;
-  max-width: 160px;
-  background: white;
-  border: 2px solid black;
-  border-radius: 10px;
-  font-family: 'Press Start 2P', cursive;
-  font-size: 0.5rem;
-  padding: 8px;
-  line-height: 1.4;
-  color: #000;
-}
-
-/* Sprechblasen-Pfeile */
-.sprechblase::after {
-  content: "";
-  position: absolute;
-  bottom: 100%;
-  left: 20px;
-  width: 0;
-  height: 0;
-  border: 10px solid transparent;
-  border-bottom-color: white;
-}
-
-/* wolken antike */
-sky-antike img {
-  position: absolute;
-  width: 200px;
-  opacity: 0.8;
-  animation: floatAntike 20s linear infinite;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-color: #ccc;
+  transform: translateY(-50%);
   z-index: 0;
 }
 
-.sky-antike .cloud1 { top: 5%; left: 15%; }
+/*icon werkzeug*/
+.timeline-item {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  background-image: url('./images/schwert.png'); /* Pfad zum Schwert-Bild */
+  background-color: #ccc; /* Standardfarbe für die Punkte */
+  z-index: 2;
+  background-size: 50px 50px;
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor: pointer;
+  pointer-events: all;
+  margin: 0 5vw;
+  border: none; 
+  box-shadow: 3px 4px #444;
+}
+
+.timeline-item.active {
+    background-color: #ffffff;
+    width: 50px; /* Größere Breite für das Schwert */
+    height: 50px;
+    background-size: 80px 80px;
+  }
+
+.timeline-item.active {
+    background-color: #ffffff;
+}
+
+/* Text darunter*/
+.timeline-item .label {
+  position: absolute;
+  top: 30px; /* Abstand zum Punkt */
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.7rem;
+  white-space: nowrap;
+  color: rgba(255, 255, 255, 0.51);
+  pointer-events: none;
+  text-align: center;
+}
+
+.timeline-item.active .label {
+  color: white; /* Aktiv: weiß */
+  zoom: 1.3; /*timeline zoom */
+  text-shadow: 1px 2px #4444449f;
+  top: 50px;
+}
+
+
+.hintergrund {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;  
+  background-image: url('./images/hintergrund_blau.png'); 
+  background-size: auto 40vh; /* Höhe auf 40% der Viewport-Höhe, Breite proportional */
+  background-repeat: no-repeat;
+  background-position: center; 
+  z-index: -1;
+}
+
+.vordergrund{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('./images/roemer_background.jpg'); 
+  transform: translate(-50%, -50%); /* Zentriert das Bild */
+  background-size: auto 100vh;
+  background-repeat: no-repeat;
+  background-position: center; 
+  z-index: 1;
+  transform: translateZ(0);
+}
+
+.sprechblase {
+  position: absolute;
+  top: 40%;
+  left: 25%;
+  max-width: 250px;
+  background: white;
+  border: 1.5px solid black;
+  color: black;
+  padding: 15px 20px;
+  border-radius: 20px;
+  font-size: 1rem;
+  z-index: 5;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/*Dreieck unten*/
+.sprechblase::after {
+  content: "";
+  position: absolute;
+  bottom: -40px;
+  left: 30px;
+  width: 0;
+  height: 0;
+  border: 25px solid transparent;
+  border-top-color: white;
+}
+
+/* wolken antike */
+.sky-antike img {
+  position: absolute;
+  opacity: 0.8;
+  animation: floatAntike 20s linear infinite;
+  z-index: 3;
+}
+.cloud1 {
+   top: 20%;
+  left: 60%;
+  width: 150px;
+}
+.cloud2 {
+  top: 20%;
+  left: 60%;
+  width: 100px;
+}
+.cloud3 {
+  top: 10%;
+  right: 20%;
+  width: 150px;
+}
+.cloud4 {
+  bottom: 70%;
+  left: 80%;
+  width: 150px;
+}
+
+.sky-antike .cloud1 { top: 15%; left: 10%; }
 .sky-antike .cloud2 { top: 20%; left: 45%; }
 .sky-antike .cloud3 { top: 30%; left: 70%; }
 
 
 @keyframes floatAntike {
   0% { transform: translateX(0); }
-  100% { transform: translateX(300px); }
+  100% { transform: translateX(100px); }
 }
-
-/* Römer-Teil*/
-#antike .roemer-pixel,
-#antike .sprechblase,
-#antike .infobox {
-  z-index: 3;
-  position: absolute;
-}
-/* nur dort anzeigen */
-#antike .roemer-pixel {
-  bottom: 10%;
-  left: 10%;
-  width: 100px;
-}
-
-#antike .sprechblase {
-  bottom: 30%;
-  left: 10%;
-}
-
-#antike .infobox {
-  bottom: 10%;
-  left: 50%;
-  transform: translateX(-50%);
-}
-
