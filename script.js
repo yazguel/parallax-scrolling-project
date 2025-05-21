@@ -1,5 +1,4 @@
-
-  gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
+gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
   const sections = gsap.utils.toArray(".panel");
 
@@ -12,7 +11,7 @@
       pin: true,
       scrub: 1,
       snap: {
-        snapTo: 1 / (sections.length - 1),
+        snapTo: 'labels',
         duration: { min: 1, max: 2 },
         delay: 0.3,
         ease: 'power1.inOut'
@@ -26,7 +25,6 @@
         document.querySelectorAll(".timeline-item").forEach((el, i) => {
           el.classList.toggle("active", i === activeIndex);
         });
-
       }
     }
   });

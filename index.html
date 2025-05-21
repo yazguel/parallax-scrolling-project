@@ -8,95 +8,62 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
-    <div class="parallax" id="sky">
-        <img src="./images/cloud.png" alt="cloud" class="cloud1">
-        <img src="./images/cloud.png" alt="cloud" class="cloud2">
-        <img src="./images/cloud.png" alt="cloud" class="cloud3">
-        <img src="./images/cloud.png" alt="cloud" class="cloud4"> 
-    </div>
-    <!-- Vertikal scrollbarer Bereich -->
+  <!-- Vertikal scrollbarer Bereich -->
   <section class="section-vertical">
     <div class="intro-text">
-      <p>Reise durch die Zeit beginnt</p>
+      <p>Reise durch die Zeit beginnt!</p>
        <!-- pfeil animation -->
         <div class="scroll-down1">
         <i class="fa fa-angle-down"></i>
         </div>
     </div>
-  <div class="horizontal-wrapper">
-    <div class="horizontal-content">
-        <section class="parallax panel" id="steinzeit">
-            <div class="item"></div>
-        </section>
-        <section class="parallax panel" id="antike">
-            <div class="item2"></div>
-            <!-- Römer Pixel Figur -->
-          <img src="./images/roemer_pixel.png" class="roemer-pixel" alt="Römischer Bürger mit Wahlstein" />
-          
-          <!-- Sprechblase -->
-          <div class="sprechblase roemer-spruch">
-            Ich darf wählen,<br>weil ich ein reicher Bürger bin!
-          </div>
 
-          <!-- Infotext -->
-          <div class="infobox">
-            <h3>Wie war das früher?</h3>
-            <p>Im alten Rom durften nur reiche Männer wählen. Frauen, Kinder und Sklaven hatten keine Rechte. Heute ist es besser – wir dürfen alle mitbestimmen!</p>
-          </div>
-          <!-- Wolken-Ebene -->
+  </section>
+  <div class="timeline">
+    <div class="timeline-container"></div>
+      <div class="timeline-item active" data-index="0"><span class="label">Ursprung</span></div>
+      <div class="timeline-item" data-index="1"><span class="label">Steinzeit</span></div>
+      <div class="timeline-item" data-index="2"><span class="label">Antike</span></div>
+      <div class="timeline-item" data-index="3"><span class="label">Mittelalter</span></div>
+      <div class="timeline-item" data-index="4"><span class="label">Industrial-<br>isierung</span></div>
+      <div class="timeline-item" data-index="5"><span class="label">20.Jahr-<br>hundert</span></div>
+      <div class="timeline-item" data-index="6"><span class="label">Heute</span></div>
+      <div class="timeline-item" data-index="7"><span class="label">Zukunft</span></div>
+  </div>  
+
+  <!-- Horizontal scrollbarer Bereich -->
+  <section class="horizontal-wrapper">
+   <div class="horizontal-content">
+    <div class="panel" id="ursprung"></div>
+    <div class="panel" id="steinzeit"></div>
+
+    <div class="panel" id="antike" data-background="roemer_background">
+      <div class="sprechblase">
+      Salve! Ich bin ein Römer im antiken Rom.
+     </div>
+          <div class="hintergrund"></div>
+          <div class="vordergrund"></div>
+     <!-- Wolken-Ebene -->
           <div class="sky-antike">
             <img src="./images/cloud.png" alt="cloud" class="cloud1">
             <img src="./images/cloud.png" alt="cloud" class="cloud2">
             <img src="./images/cloud.png" alt="cloud" class="cloud3">
             <img src="./images/cloud.png" alt="cloud" class="cloud4">
           </div>
-        </section>
-        <section class="parallax panel" id="mittelalter">
-            <div class="item3"></div>
-        </section>
-        <section class="parallax panel" id="industriallisierung">
-            <div class="item4"></div>
-            <!--<img src="./images/train.png" id="train" alt="">-->
-        </section>
-        <section class="parallax panel" id="20Centuary">
-            <div class="item5"></div>
-        </section>
-        <section class="parallax panel" id="digitaler Mensch">
-            <div class="item"></div>
-        </section>
-        <section class="parallax panel" id="zukunft">
-            <div class="item"></div>
-        </section>
+      </div>
+    
+      <div class="panel" id="Mittelalter"></div>
+      <div class="panel" id="Industriallisierung"></div>
+      <div class="panel" id="20.jahrhuundert"></div>
+      <div class="panel" id="heute"></div>
+      <div class="panel" id="zukunft"></div>
     </div>
-  </div>
-</section>
-<!-- Timline -->
-<div class="timeline">
-  <div class="timeline-container"></div>
-    <div class="timeline-item active" data-index="0"><span class="label">Ursprung</span></div>
-    <div class="timeline-item" data-index="1"><span class="label">Steinzeit</span></div>
-    <div class="timeline-item" data-index="2"><span class="label">Antike</span></div>
-    <div class="timeline-item" data-index="3"><span class="label">Mittel-<br>alter</span></div>
-    <div class="timeline-item" data-index="3"><span class="label">Industriall-<br>isierung</span></div>
-    <div class="timeline-item" data-index="3"><span class="label">20.Jahr-<br>hundert</span></div>
-    <div class="timeline-item" data-index="3"><span class="label">Heute</span></div>
-    <div class="timeline-item" data-index="3"><span class="label">Zukunft</span></div>
-</div> 
-<!-- Römer mit Toga -->
-  <img src="roemer_pixel.png" class="roemer-pixel" alt="Römischer Bürger mit Wahlstein" />
-  <div class="sprechblase roemer-spruch">
-    Ich darf wählen,<br>weil ich ein reicher Bürger bin!
-  </div>
-
-<!-- Infotext -->
-  <div class="infobox">
-    <h3>Wie war das früher?</h3>
-    <p>Im alten Rom durften nur reiche Männer wählen. Frauen, Kinder und Sklaven hatten keine Rechte. Heute ist es besser – wir dürfen alle mitbestimmen!</p>
-  </div>
+    </div>
+  </section>
+  
   <!-- GSAP + ScrollTrigger CDN -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
-
 </body>
 </html>
