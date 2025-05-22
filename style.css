@@ -17,10 +17,10 @@ body{
     left: 40%;
 }
 
-.container{
+/*.container{
     display: flex;
     flex-direction: row;
-    width: calc(100vw * 8); /* Bei 7 Abschnitten */
+    width: calc(100vw * 8);
     overflow-x: scroll;
     overflow-y: hidden;
     scroll-snap-type: x mandatory;
@@ -28,8 +28,13 @@ body{
 
 .container .parallax,
 .container section.parallax {
-    width: 100vw; /* Füllt die gesamte Breite des Viewports */
+    width: 100vw; /* Füllt die gesamte Breite des Viewports 
     height: 100vh;
+}*/
+
+.container {
+    display: block;
+    width: 100vw;
 }
 
 .parallax{
@@ -48,10 +53,8 @@ body{
 #description{
     background-color: red;
 }
-
 #sky{
-    background-image: url('');
-    background-color: red;
+    background-image: url('./images/cloud_background.jpg');
 }
 #steinzeit{
     background-image: url('');
@@ -73,9 +76,15 @@ body{
     background-image: url('');
     background-color: orange;
 }
+
 #digitalerMensch{
-    background-image: url('./images/office.jpg');
+    background-image: url('./images/office.png');
 }
+.character{
+    height: 680px;
+    width: 650px;
+}
+
 #zukunft{
     background-image: url('');
     background-color: red;
