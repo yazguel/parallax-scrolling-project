@@ -151,12 +151,29 @@ body{
 .character{
     height: 680px;
     width: 650px;
+    position: relative;
 }
 
-/*#zukunft{
-    background-image: url('');
-    background-color: red;
-}*/
+#zukunft{
+    background-image: url('./hg.png');
+    
+}
+.zimmer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.zimmer img {
+ 
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* skaliert das Bild, um das Elternelement zu füllen */
+
+}
 
 .clouds{
     height: 150px;
@@ -169,6 +186,7 @@ body{
     top: 150px;
     right: 500px;
 }*/
+/*
 .item, .item2, .item3, .item4, .item5{
     background-color: red;
     height: 100px;
@@ -177,6 +195,7 @@ body{
     bottom: 280px;
     right: -650px;
 }
+    */
 
 /* horizontale Timeline */
 .timeline {
