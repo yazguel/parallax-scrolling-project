@@ -1,59 +1,181 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Evolution Parallax</title>
 
-    <link rel="stylesheet" href="style.css">
-
-    <title>Document</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
 </head>
 <body>
-    <div class="parallax" id="sky">
-        <img src="./images/cloud.webp" alt="cloud" class="cloud1">
-        <img src="./images/cloud.webp" alt="cloud" class="cloud2">
-        <img src="./images/cloud.webp" alt="cloud" class="cloud3">
-        <img src="./images/cloud.webp" alt="cloud" class="cloud4"> 
+
+  <!-- Himmel -->
+  <div id="sky">
+    <img src="./images/cloud.png" class="cloud1" />
+    <img src="./images/cloud.png" class="cloud2" />
+    <img src="./images/cloud.png" class="cloud3" />
+    <img src="./images/cloud.png" class="cloud4" />
+  </div>
+
+  <!-- Zoom-Abschnitt -->
+  <section class="zoom-section">
+    <div class="zoom-content">
+      <img src="./images/mountains.png" class="layer jungle-layer-mountains" />
+      <img src="./images/background.png" class="layer jungle-layer-ground" />
+      <img src="./images/bushes.png" class="layer jungle-layer-bushes" />
+      <img src="./images/trees.png" class="layer jungle-layer-trees" />
+      <img src="./images/cave.png" class="layer jungle-layer-cave zoom-target" />
+      <img src="./images/character.png" alt="Character" class="jungle-character" />
+
+      <div class="pixel-sprechblase">
+        Uga uga! Wir nutzen nur Steine Werkzeuge kennen wir noch nicht.
+      </div>
+
+      <div class="infobox info1">
+        <h3>Wie lebten unsere Urahnen?</h3>
+        <ul>
+          <li>Keine Sprache, nur Laute und Gesten.</li>
+          <li>Sie lebten in Höhlen oder unter Bäumen.</li>
+          <li>Zum Jagen und Sammeln wurden einfache Steine benutzt.</li>
+          <li>Feuer, Werkzeuge und Kleidung kamen erst später.</li>
+        </ul>
+      </div>
+
+      <div class="infobox info2">
+        <h3>Was änderte sich später?</h3>
+        <p>Die Menschen begannen Werkzeuge zu bauen, Sprache zu entwickeln und Dörfer zu gründen – der Beginn der Zivilisation!</p>
+      </div>
+
     </div>
-    <div class="container">
-        <div class="parallax" id="description">
-            <div>
-                SCROLL-DOWN
-            </div>
-        </div>
-        <section class="parallax" id="steinzeit">
-            <div class="item"></div>
-        </section>
-        <section class="parallax" id="antike">
-            <div class="item2"></div>
-        </section>
-        <section class="parallax" id="mittelalter">
-            <div class="item3"></div>
-        </section>
-        <section class="parallax" id="industriallisierung">
-            <div class="item4"></div>
-            <!--<img src="./images/train.png" id="train" alt="">-->
-        </section>
-        <section class="parallax" id="20Centuary">
-            <div class="item5"></div>
-        </section>
-        <section class="parallax" id="digitaler Mensch">
-            <div class="item"></div>
-        </section>
-        <section class="parallax" id="zukunft">
-            <div class="item"></div>
-        </section>
+  </section>
+
+  <!-- Horizontale Scroll-Section -->
+  <div class="horizontal-wrapper">
+    <div class="horizontal-scroll-section">
+      <section class="horizontal-slide panel" id="steinzeit">Steinzeit</section>
+      <section class="horizontal-slide panel">Antike</section>
+      <section class="horizontal-slide panel">Mittelalter</section>
+      <section class="horizontal-slide panel">Industrialisierung</section>
+      <section class="horizontal-slide panel">20. Jahrhundert</section>
+      <section class="horizontal-slide panel">Heute</section>
+      <section class="horizontal-slide panel">Zukunft</section>
     </div>
-</ection>
-<!-- Timline -->
-<div class="timeline">
-  <div class="timeline-container"></div>
+  </div>
+
+  <!-- Timeline -->
+  <div class="timeline">
+    <div class="timeline-container"></div>
     <div class="timeline-item active" data-index="0"><span class="label">Ursprung</span></div>
     <div class="timeline-item" data-index="1"><span class="label">Steinzeit</span></div>
     <div class="timeline-item" data-index="2"><span class="label">Antike</span></div>
     <div class="timeline-item" data-index="3"><span class="label">Mittelalter</span></div>
-</div> 
+    <div class="timeline-item" data-index="4"><span class="label">Industrialisierung</span></div>
+    <div class="timeline-item" data-index="5"><span class="label">20. Jahrhundert</span></div>
+    <div class="timeline-item" data-index="6"><span class="label">Heute</span></div>
+    <div class="timeline-item" data-index="7"><span class="label">Zukunft</span></div>
+  </div>
 
-    <script src="script.js"></script>
+  <!-- Intro -->
+  <div class="intro-text">
+    <p>Reise durch die Zeit beginnt – scroll runter</p>
+    <div class="scroll-down1">
+      <i class="fa fa-angle-down"></i>
+    </div>
+  </div>
+
+  <script>
+    gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
+
+    window.addEventListener("DOMContentLoaded", () => {
+      // Himmel bewegt sich nach oben
+      gsap.to("#sky", {
+        scrollTrigger: {
+          trigger: "#sky",
+          start: "top top",
+          end: "bottom top",
+          scrub: true,
+          pin: true
+        },
+        y: "-100vh"
+      });
+
+      // Zoom auf Höhle
+      gsap.to(".zoom-target", {
+      scale: 4,
+      x: 300,     // weiter nach rechts
+      y: -150,    // nach oben verschieben (negativer Wert!)
+      transformOrigin: "center center",
+      ease: "power2.out",
+      scrollTrigger: {
+        trigger: ".zoom-section",
+        start: "top+=150 top",
+        end: "+=1000",
+        scrub: true,
+        pin: true,
+        anticipatePin: 1
+      }
+    });
+
+    // Elemente am Ende des Zooms ausblenden
+      gsap.to([".jungle-character", ".pixel-sprechblase", ".info1", ".info2"], {
+        opacity: 0,
+        ease: "power2.out",
+        scrollTrigger: {
+          trigger: ".zoom-section",
+          start: "center center", // << früherer Startpunkt
+          end: "bottom top",
+          scrub: true
+        }
+      });
+
+
+      // Horizontal Scroll
+      const horizontalSection = document.querySelector(".horizontal-scroll-section");
+      const slides = document.querySelectorAll(".horizontal-slide");
+      const totalScroll = window.innerWidth * (slides.length - 1);
+
+      gsap.to(horizontalSection, {
+        x: `-${totalScroll}px`,
+        ease: "none",
+        scrollTrigger: {
+          trigger: ".horizontal-wrapper",
+          start: "top top",
+          end: `+=${totalScroll}`,
+          scrub: true,
+          pin: true,
+          onUpdate: self => {
+            const index = Math.round(self.progress * (slides.length - 1));
+            document.querySelectorAll(".timeline-item").forEach((el, i) => {
+              el.classList.toggle("active", i === index);
+            });
+          }
+        }
+      });
+
+      // Scroll zu Abschnitt bei Klick auf Timeline
+      document.querySelectorAll(".timeline-item").forEach(item => {
+        item.addEventListener("click", () => {
+          const index = parseInt(item.dataset.index);
+          const panelWidth = window.innerWidth;
+          const scrollTo = document.querySelector(".horizontal-wrapper").offsetTop + index * panelWidth;
+
+          gsap.to(window, {
+            scrollTo: scrollTo,
+            duration: 1.2,
+            ease: "power2.inOut"
+          });
+        });
+      });
+
+      // Spacer unten
+      const spacer = document.createElement("div");
+      spacer.style.height = `${totalScroll + 1500}px`;
+      document.body.appendChild(spacer);
+    });
+  </script>
 </body>
 </html>
