@@ -64,6 +64,14 @@ body {
     overflow: hidden;
 
 }
+#zukunft {
+    position: relative;
+    width: 100vw;
+    height: 100%;
+    border: none;
+    overflow: hidden;
+
+}
 
 .ebene {
     position: absolute;
@@ -93,7 +101,7 @@ body {
 }
 
 #ebene3 {
-    background-image: url("images/Ebene6_Hügel\ ganz\ im\ HIntergrund.png");
+    background-image: url("images/Ebene6_Hügel ganz im HIntergrund.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -102,7 +110,7 @@ body {
 }
 
 #ebene4 {
-    background-image: url("images/Ebene_5\ vorletzte\ Hügelebene\ mit\ Kirche.png");
+    background-image: url("images/Ebene_5 vorletzte Hügelebene mit Kirche.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -111,7 +119,7 @@ body {
 }
 
 #ebene5 {
-    background-image: url("images/Ebene_4\ Hügel\ mit\ Wald\ und\ Fabriken.png");
+    background-image: url("images/Ebene_4 Hügel mit Wald und Fabriken.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -120,7 +128,7 @@ body {
 }
 
 #ebene6 {
-    background-image: url("images/Ebene3_Feld\ und\ erster\ Hügel.png");
+    background-image: url("images/Ebene3_Feld\ und\ erster\ Hügel.png.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -129,7 +137,7 @@ body {
 }
 
 #ebene7 {
-    background-image: url("images/Ebene2_Büsche\ am\ Gleis.png");
+    background-image: url("images/Ebene2_Büsche\ am\ Gleis.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -138,7 +146,7 @@ body {
 }
 
 #ebene8 {
-    background-image: url("images/Ebene1_Gleisbett\ mit\ Boden.png");
+    background-image: url("images/Ebene1_Gleisbett mit Boden.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -159,4 +167,63 @@ body {
   z-index: 9;
   opacity: 0;
   
+}
+#hg {
+    background-image: url("images/hg.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 175vh 100%;
+    border: none;
+    z-index: 1;
+}
+#hg2 {
+    background-image: url("images/hg tag.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 175vh 100%;
+    border: none;
+    z-index: 2;
+}
+#uni {
+    background-image: url("images/hg schule.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 175vh 100%;
+    border: none;
+    z-index: 3;
+    opacity: 0;
+}
+#auto {
+    background-image: url("images/AUTO FLIEGT.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: contain;
+    border: none;
+    z-index: 4;
+    opacity: 0;
+}
+#auto2 {
+    background-image: url("images/auto2.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: contain;
+    border: none;
+    z-index: 4;
+    opacity: 0;
+}
+#vg {
+    background-image: url("images/zimmer trnzprnt.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 175vh 100%;
+    border: none;
+    z-index: 5;
+}
+#typ {
+    background-image: url("images/typ.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    border: none;
+    z-index: 6;
 }
