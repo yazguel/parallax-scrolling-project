@@ -1,59 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <link rel="stylesheet" href="style.css">
-
-    <title>Document</title>
+    <title>projekt</title>
 </head>
 <body>
-    <div class="parallax" id="sky">
-        <img src="./images/cloud.webp" alt="cloud" class="cloud1">
-        <img src="./images/cloud.webp" alt="cloud" class="cloud2">
-        <img src="./images/cloud.webp" alt="cloud" class="cloud3">
-        <img src="./images/cloud.webp" alt="cloud" class="cloud4"> 
-    </div>
-    <div class="container">
-        <div class="parallax" id="description">
-            <div>
-                SCROLL-DOWN
+    <div class="Wrapper">
+        <!--Horizontales Scrolling: Stadt-->
+        <div id="container">
+
+            <div class="skyline z3"></div>   
+            <div class="skyline z2"></div>   
+            <div class="skyline z1"></div> 
+            <div class="skyline z0"></div>
+            
+            <div id="flexStadt">
+                <img class="stadt z4" src="bilder/fotor-stadt1.png" alt="Stadt">
+                <img class="stadt z4" src="bilder/fotor-stadt2.png" alt="Stadt">
             </div>
         </div>
-        <section class="parallax" id="steinzeit">
-            <div class="item"></div>
-        </section>
-        <section class="parallax" id="antike">
-            <div class="item2"></div>
-        </section>
-        <section class="parallax" id="mittelalter">
-            <div class="item3"></div>
-        </section>
-        <section class="parallax" id="industriallisierung">
-            <div class="item4"></div>
-            <!--<img src="./images/train.png" id="train" alt="">-->
-        </section>
-        <section class="parallax" id="20Centuary">
-            <div class="item5"></div>
-        </section>
-        <section class="parallax" id="digitaler Mensch">
-            <div class="item"></div>
-        </section>
-        <section class="parallax" id="zukunft">
-            <div class="item"></div>
-        </section>
-    </div>
-</ection>
-<!-- Timline -->
-<div class="timeline">
-  <div class="timeline-container"></div>
-    <div class="timeline-item active" data-index="0"><span class="label">Ursprung</span></div>
-    <div class="timeline-item" data-index="1"><span class="label">Steinzeit</span></div>
-    <div class="timeline-item" data-index="2"><span class="label">Antike</span></div>
-    <div class="timeline-item" data-index="3"><span class="label">Mittelalter</span></div>
-</div> 
 
-    <script src="script.js"></script>
+        <div class="auto">
+            <img class="auto_spritesheet animieren" src="bilder/auto20FR.png" alt="auto">
+        </div>
+    </div>
+    <!--JavaScript: GSAP-->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <!--Referenz am Ende ansatt in <head> setzen, damit das DOM geladen wird, bevor das script ausgeführt wird.-->
+    <script src="main.js"></script>
 </body>
 </html>
