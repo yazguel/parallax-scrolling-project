@@ -172,7 +172,7 @@ body {
     background-image: url("images/hg.png");
     background-repeat: no-repeat;
     background-position: left bottom;
-    background-size: 175vh 100%;
+    background-size: 100vw 100%;
     border: none;
     z-index: 1;
 }
@@ -180,15 +180,16 @@ body {
     background-image: url("images/hg tag.png");
     background-repeat: no-repeat;
     background-position: left bottom;
-    background-size: 175vh 100%;
+    background-size: 100vw 100%;
     border: none;
     z-index: 2;
+    opacity: 0;
 }
 #uni {
     background-image: url("images/hg schule.png");
     background-repeat: no-repeat;
     background-position: left bottom;
-    background-size: 175vh 100%;
+    background-size: 100vw 100%;
     border: none;
     z-index: 3;
     opacity: 0;
@@ -215,7 +216,7 @@ body {
     background-image: url("images/zimmer trnzprnt.png");
     background-repeat: no-repeat;
     background-position: left bottom;
-    background-size: 175vh 100%;
+    background-size: 100vw 100%;
     border: none;
     z-index: 5;
 }
