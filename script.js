@@ -1,65 +1,146 @@
- gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
+//Allgemeines horizontales Scrollen aller Zeitalter
 
-  const sections = gsap.utils.toArray(".panel");
+const eras = document.querySelector(".eras"); //gibt erstes Element mit der Klasse "eras" zurück
+console.log(eras.offsetWidth) //schreibt auf die debugging Konsole des Browsers //offsetWidth --> viewable width including padding, border and scrollbar, but not the margin
 
-  gsap.to(".horizontal-content", {
-    xPercent: -100 * (sections.length - 1),
+function getScrollAmount(){
+    let erasWidth = eras.scrollWidth; //scrollWidth --> width of an element, including padding, excluding borders, scrollbars or margins
+    return -(erasWidth - window.innerWidth);
+}
+
+
+const tween = gsap.to(eras, {
+    x: getScrollAmount,
+    duration: 3, //hier nicht relevant, da die Animation mit Scrub im Scroll Trigger an die Scroll-Position geknüpft wird
+    ease: "none"
+});
+
+ScrollTrigger.create({
+    trigger:".erasWrapper",
+    start:"top",
+    end: () => `+=${getScrollAmount() * -1}`, //bestimmt die Schnelligkeit der Animation
+    pin:true,
+    animation:tween,
+    scrub:1,
+    invalidateOnRefresh:true,
+    markers:true
+})
+
+
+//Parallax-Effekt Industrialisierung
+/*
+const layers = document.querySelectorAll(".ebene"); //gibt alle Elemente der Klasse "ebene" zurück
+
+function getScrollAmountIndustrialisierung(){
+    let layersWidth = layers.scrollWidth;
+    return -(layersWidth - window.innerWidth);
+}
+*/
+
+function getIndustrieScrollAmount() {
+    const industrie = document.querySelector("#industrialisierung");
+    return -(industrie.scrollWidth - window.innerWidth);
+}
+
+const settings = [
+  { selector: "#ebene1", speed: 0 },
+  { selector: "#ebene2", speed: 0.3 },
+  { selector: "#ebene3", speed: 0.1 },
+  { selector: "#ebene4", speed: 0.5 },
+  { selector: "#ebene5", speed: 0.8 },
+  { selector: "#ebene6", speed: 1.2 },
+  { selector: "#ebene7", speed: 1.7 },
+  { selector: "#ebene8", speed: 2.3 },
+  { selector: "#ebene9", speed: 0 },
+];
+
+settings.forEach(({ selector, speed }) => {
+  const el = document.querySelector(selector);
+  gsap.to(el, {
+    backgroundPosition: () => `${getIndustrieScrollAmount() * speed}px bottom`,
     ease: "none",
     scrollTrigger: {
-      id: "horizontal", //ergänzt
-      trigger: ".horizontal-wrapper",
-      pin: true,
-      scrub: 1,
-      snap: {
-        snapTo: 'labels',
-        duration: { min: 1, max: 2 },
-        delay: 0.3,
-        ease: 'power1.inOut'
-      },
-      end: () => "+=" + document.querySelector(".horizontal-content").scrollWidth,
-      onUpdate: self => {
-        const progress = self.progress;
-        const totalPanels = document.querySelectorAll(".panel").length;
-        const activeIndex = Math.round(progress * (totalPanels - 1));
-
-        document.querySelectorAll(".timeline-item").forEach((el, i) => {
-          el.classList.toggle("active", i === activeIndex);
-        });
-      }
+        trigger: "#industrialisierung",
+        start: "left right",
+        end: "right left",
+        scrub: true,
+        containerAnimation: tween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
+        invalidateOnRefresh: true,
+        markers: true
     }
   });
+}); 
 
-  // Klicks auf Timeline-Punkte
-  const horizontalWrapperTop = document.querySelector(".horizontal-wrapper").offsetTop;
-
-document.querySelectorAll(".timeline-item").forEach(item => {
-  item.addEventListener("click", () => {
-    const index = parseInt(item.dataset.index);
-
-     // Entferne alle active-Klassen und setze neu
-    document.querySelectorAll(".timeline-item").forEach(el => el.classList.remove("active"));
-    item.classList.add("active");
-
-    if (index === 0) {
-    gsap.to(window, {
-        scrollTo: {
-        y: 0 // Ganz nach oben scrollen
-        },
-        duration: 1.2,
-        ease: "power2.inOut"
-    });
-    } else {
-    const panelWidth = document.querySelector(".panel").offsetWidth;
-    const scrollTarget = horizontalWrapperTop + (index * panelWidth);
-
-    // Scrolle dorthin
-    gsap.to(window, {
-        scrollTo: {
-            y: document.querySelector(".horizontal-wrapper").offsetTop + scrollTarget
-        },
-        duration: 1.2,
-        ease: "power2.inOut"
-    });
+/*  
+  gsap.to(el, {
+    x: () => getIndustrieScrollAmount() * speed,
+    ease: "none",
+    scrollTrigger: {
+      trigger: "#industrialisierung",
+      start: "left center",
+      end: "right center",
+      containerAnimation: tween,
+      scrub: true,
+      invalidateOnRefresh: true,
+      markers: false
     }
   });
+});
+*/
+
+/*
+const layers = [
+  { selector: "#ebene1", speed: 0 },
+  { selector: "#ebene2", speed: 0.2 },
+  { selector: "#ebene3", speed: 0.4 },
+  { selector: "#ebene4", speed: 0.6 },
+  { selector: "#ebene5", speed: 0.8 },
+  { selector: "#ebene6", speed: 1 },
+  { selector: "#ebene7", speed: 1.2 },
+  { selector: "#ebene8", speed: 1.4 },
+];
+
+layers.forEach(layer => {
+  const elem = document.querySelector(layer.selector);
+  gsap.to(elem, {
+    x: () => getScrollAmount() * layer.speed,
+    ease: "none",
+    scrollTrigger: {
+      trigger: ".erasWrapper",
+      start: "top top",
+      end: () => `+=${getScrollAmount() * -1}`,
+      scrub: true,
+      invalidateOnRefresh: true
+    }
+  });
+});
+*/
+
+/*
+gsap.to(".ebene", {
+    backgroundPositionX: (i) => `-${getScrollAmount() * speeds[i]}px`,
+    ease: "none",
+    scrollTrigger: {
+        trigger: ".erasWrapper",
+        start: "top top",
+        end: () => `+=${getScrollAmount() * -1}`,
+        scrub: true,
+        invalidateOnRefresh: true
+    }
+});
+*/
+
+//Lok
+const lok = document.querySelector("#lok");
+
+ScrollTrigger.create({
+    trigger: "#industrialisierung",
+    containerAnimation: tween,
+    start: "left left",
+    end: "right right",
+    onEnter: () => lok.style.opacity = 1,
+    onLeave: () => lok.style.opacity = 0,
+    onEnterBack: () => lok.style.opacity = 1,
+    onLeaveBack: () => lok.style.opacity = 0,
+    markers: true
 });

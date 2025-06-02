@@ -1,84 +1,45 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Evolution Parallax</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Document</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script> 
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+    <script src="horizontalScroll.js" defer></script>
+
+    <link rel="stylesheet" href="horizontalScroll.css">
 </head>
 <body>
-  <!-- Vertikal scrollbarer Bereich -->
-  <section class="section-vertical">
-    <div class="intro-text">
-      <p>Reise durch die Zeit beginnt!</p>
-       <!-- pfeil animation -->
-        <div class="scroll-down1">
-        <i class="fa fa-angle-down"></i>
+    <div class="space-50vh lightBG"></div>
+
+    <div id="lok"></div>
+
+    <div class="erasWrapper">
+        <div class="eras">
+            <div id="ursprung">Ursprung</div>
+            <div id="steinzeit">Steinzeit</div>
+            <div id="antike">Antike</div>
+            <div id="mittelalter">Mittelalter</div>
+            <div id="industrialisierung">
+                <div class="ebene" id="ebene1"></div>
+                <div class="ebene" id="ebene2"></div>
+                <div class="ebene" id="ebene3"></div>
+                <div class="ebene" id="ebene4"></div>
+                <div class="ebene" id="ebene5"></div>
+                <div class="ebene" id="ebene6"></div>
+                <div class="ebene" id="ebene7"></div>
+                <div class="ebene" id="ebene8"></div>
+                <div class="ebene" id="ebene9"></div>
+            </div>
+            <div id="zwanzigstes-jahrhundert">20. Jahrhundert</div>
+            <div id="digitaler-mensch">Heute - Digitaler Mensch</div>
+            <div id="zukunft">Zukunft</div>
         </div>
     </div>
 
-  </section>
-  <div class="timeline">
-    <div class="timeline-container"></div>
-      <div class="timeline-item active" data-index="0"><span class="label">Ursprung</span></div>
-      <div class="timeline-item" data-index="1"><span class="label">Steinzeit</span></div>
-      <div class="timeline-item" data-index="2"><span class="label">Antike</span></div>
-      <div class="timeline-item" data-index="3"><span class="label">Mittelalter</span></div>
-      <div class="timeline-item" data-index="4"><span class="label">Industrial-<br>isierung</span></div>
-      <div class="timeline-item" data-index="5"><span class="label">20.Jahr-<br>hundert</span></div>
-      <div class="timeline-item" data-index="6"><span class="label">Heute</span></div>
-      <div class="timeline-item" data-index="7"><span class="label">Zukunft</span></div>
-  </div>  
+    <div class="space-100vh lightBG"></div>
 
-  <!-- Horizontal scrollbarer Bereich -->
-  <section class="horizontal-wrapper">
-   <div class="horizontal-content">
-    <div class="panel" id="ursprung"></div>
-    <div class="panel" id="steinzeit"></div>
-
-    <div class="panel" id="antike">
-      <div class="griechische-figur"></div>
-      <div class="pixel-sprechblase">
-      Salve! Ich bin ein Römer aus der Antike.
-     </div>
-     <div class="infobox info1">
-      <h3>Wie wurde im alten Rom gewählt?</h3>
-      <ul>
-        <li>Nur römische Männer durften wählen.</li>
-        <li>Es gab Versammlungen auf dem Forum Romanum.</li>
-        <li>Gewählt wurde mit kleinen Stimmzetteln – den <strong>tabellae</strong>.</li>
-        <li>Reiche hatten mehr Stimmen als Arme – das war nicht ganz fair.</li>
-      </ul>
-    </div>
-    <div class="infobox info2">
-      <h3>Was ist heute anders?</h3>
-      <p>Heute dürfen <strong>alle Menschen</strong> wählen – egal ob Mann oder Frau, arm oder reich. Das ist eine richtige Demokratie!</p>
-    </div>
-          <div class="hintergrund"></div>
-          <div class="vordergrund"></div>
-     <!-- Wolken-Ebene -->
-          <div class="sky-antike">
-            <img src="./images/cloud.png" alt="cloud" class="cloud1">
-            <img src="./images/cloud.png" alt="cloud" class="cloud2">
-            <img src="./images/cloud.png" alt="cloud" class="cloud3">
-            <img src="./images/cloud.png" alt="cloud" class="cloud4">
-          </div>
-      </div>
-    
-      <div class="panel" id="Mittelalter"></div>
-      <div class="panel" id="Industrialisierung"></div>
-      <div class="panel" id="20jahrhundert"></div>
-      <div class="panel" id="Heute"></div>
-      <div class="panel" id="Zukunft"></div>
-    </div>
-    </div>
-  </section>
-  
-  <!-- GSAP + ScrollTrigger CDN -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
-  <script src="script.js"></script>
 </body>
 </html>
