@@ -101,7 +101,7 @@ body {
 }
 
 #ebene3 {
-    background-image: url("images/Ebene6_Hügel ganz im HIntergrund.png");
+    background-image: url("images/Ebene6_Hügel ganz im HIntergrund.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -110,7 +110,7 @@ body {
 }
 
 #ebene4 {
-    background-image: url("images/Ebene_5 vorletzte Hügelebene mit Kirche.png");
+    background-image: url("images/Ebene_5 vorletzte Hügelebene mit Kirche.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -119,7 +119,7 @@ body {
 }
 
 #ebene5 {
-    background-image: url("images/Ebene_4 Hügel mit Wald und Fabriken.png");
+    background-image: url("images/Ebene_4 Hügel mit Wald und Fabriken.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -128,7 +128,7 @@ body {
 }
 
 #ebene6 {
-    background-image: url("images/Ebene3_Feld\ und\ erster\ Hügel.png.png");
+    background-image: url("images/Ebene3_Feld und erster Hügel.png.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -137,7 +137,7 @@ body {
 }
 
 #ebene7 {
-    background-image: url("images/Ebene2_Büsche\ am\ Gleis.png");
+    background-image: url("images/Ebene2_Büsche am Gleis.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -221,10 +221,11 @@ body {
     z-index: 5;
 }
 #typ {
-    background-image: url("images/typ.png");
+    background-image: url("images/figur cool trzprnt.png");
     background-repeat: no-repeat;
-    background-position: center;
-    background-size: contain;
+    background-position-x: 2rem;
+    background-position-y: 18rem;
+    background-size: 40vw 80%;
     border: none;
     z-index: 6;
 }
