@@ -1,140 +1,240 @@
-html {
-    overflow-y: scroll;
-    height: 100%;
-  }
-body{
-    margin: 0;
-    padding: 0;
-    overflow-y: visible;
+/* Reset & Hintergrund */
+* { box-sizing: border-box; margin:0; padding:0 }
+html, body { overflow-x:hidden; background: #ffffff
+}
+body { min-height:100vh }
+
+.vertical {
+    padding:4rem; max-width:800px; margin:0 auto;
+    color: #0a0808; font-size:1rem; line-height:1.5;
+}
+
+
+.intro {
+    min-height: 200vh; /* jetzt 2 Bildschirmhöhen Intro */
+}
+
+/* Horizontal Section */
+
+#container {
+    display:flex; flex-wrap:nowrap;
+}
+/* Panels */
+.panel {
+    flex:0 0 100vw; height:100vh;
+    display:flex; align-items:center; justify-content:center;
+    color:#fff; font-size:2rem; text-shadow:0 0 8px #ffffff;
+    position:relative;
+}
+
+#Panel1{  background-image: url(bilder/back3.png) ; background-size: 26%;}
+#Panel1{
+    flex: 0 0 400vh;
     position: relative;
-    height: unset;
+    overflow: hidden;
 }
 
-.timeline{
+#Panel0 { background: #2F4F4F}
+#Panel1 {}
+#Panel2 { background:#CD853F }
+#Panel3 { background:#8B4513 }
+#Panel4 { background:#2F4F4F }
+#Panel5 { background:#556B2F }
+
+.STP-layer {
     position: absolute;
-    z-index: 5;
-    top: 15px;
-    left: 40%;
-}
-
-.parallax{
-    height: 100vh;
-    width: 100%;
-    background-size: cover;
-    background-attachment: fixed;
-    background-position: center;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    scroll-snap-align: start;
-    z-index: 0;
-}
-
-.container{
-    width: 400%;
-    height: 100vh;
-    display: flex;
-    flex-wrap: nowrap;
-}
-
-#description{
-    background-color: red;
-}
-
-#sky{
-    background-image: url('./images/cloud_background.jpg');
-}
-#steinzeit{
-    background-image: url('./images/steinzeit.jpg');
-}
-#antike{
-    background-image: url('./images/antike.jpg');
-}
-#mittelalter{
-    background-image: url('./images/mittelalter.jpg');
-}
-#industriallisierung{
-    background-image: url('./images/1800.jpg');
-}
-.parallax:nth-child(6){
-    background-image: url('./images/20Centurys.jpg');
-}
-/*.parallax:nth-child(7){}
-.parallax:nth-child(8){}*/
-
-.clouds{
-    height: 150px;
-    width: 280px;
+    top: -64%; left: 0; right: -70%; bottom: 0;
+    background-image: url('bilder/o.png');
+    background-repeat: repeat-x;
+    background-size: auto 30%;
+    background-position: left center;
+    pointer-events: none;
     z-index: 1;
 }
-/*#train{
-    height: 450px;
-    position: relative;
-    top: 150px;
-    right: 500px;
-}*/
-.item, .item2, .item3, .item4, .item5{
-    background-color: red;
-    height: 100px;
-    width: 100px;
-    position: relative;
-    bottom: 280px;
-    right: -650px;
+
+.runner {
+    position: absolute;
+    bottom: 1%;
+    left: -10%;
+    width: 500px;
+    height: 500px;
+    background: url('bilder/figur.png') no-repeat center/contain;
+    pointer-events: none;
+    z-index: 10;
 }
 
-/* horizontale Timeline */
-.timeline {
-    position: fixed; /* bleibt beim scrollen */ 
-    top: 0; /* oben positioniert*/ 
-    width: 100%; /*gesm. breite */
-    height: 80px;
-    z-index: 1000; /* über alle anderen elemente*/
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    pointer-events: none; /*nicht klickbar*/
-  }
-  /* linie*/
-  .timeline-container {
+/* Axt im Steinzeit-Panel */
+#Panel1 .axt {
     position: absolute;
-    top: 50%;
-    left: 0;
-    right: 0;
-    height: 4px;
-    background-color: #ccc;
-    transform: translateY(-50%);
-    z-index: 0;
-  }
-  /* kreise */
-  .timeline-item {
-    position: relative;
-    width: 15px;
-    height: 15px;
-    background-color: #ccc;
-    border: 2px solid #ccc;
-    border-radius: 50%;
-    z-index: 2;
-    cursor: pointer;
-    pointer-events: all;
-    transition: background-color 0.3s;
-    margin: 0 5vw;
-  }
-  
-  .timeline-item.active {
-      background-color: #ffffff;
-  }
-  /* Text darunter*/
-  .timeline-item .label {
-    position: absolute;
-    top: 25px; /* Abstand zum Punkt */
-    left: 50%;
+    bottom: -50px;
+    left: 30%;
     transform: translateX(-50%);
-    font-size: 0.9rem;
-    white-space: nowrap;
-    color: rgba(255, 255, 255, 0.51);
+    width: 200px;
+    height: 200px;
+    background: url('bilder/axt.png') no-repeat center/contain;
+    opacity: 0;
     pointer-events: none;
-  }
-  
-  .timeline-item.active .label {
-    color: white; /* Aktiv: weiß */
-  }
+    z-index: 5;
+
+}
+
+#Panel1 .lagerFeuer {
+    position: absolute;
+    bottom: 70px;
+    left: 65%;
+    width: 350px;
+    height: 350px;
+    background: url('bilder/feuer.png') no-repeat center/contain;
+
+
+}
+
+#Panel1 .truhe {
+    position: absolute;
+    bottom: 80px;
+    left: 26%;
+    width: 400px;
+    height: 400px;
+    background: url('bilder/truhe.png') no-repeat center/contain;
+
+
+}
+
+
+.transition1{
+    position: absolute;
+    top: 50%; left: 5%;
+    width: 180vh;            /* gewünschte Grafikgröße */
+    height: 180vh;
+    background: url('bilder/uhr.png') center/contain no-repeat;
+    opacity: 0;
+    transform: translate(-50%, -50%) ;
+    pointer-events: none;
+    z-index: 10;
+    overflow: auto;
+}
+
+#Panel1 .textfeld {
+    position: absolute;
+    bottom: 400px;
+    left: 35%;
+    width: 700px;
+    height: 700px;
+    background: url('bilder/textfeld.png') no-repeat center/contain;
+    z-index: 9;
+
+
+}
+
+#Panel1 .textfeld2{
+    position: absolute;
+    bottom: 400px;
+    left: 70%;
+    width: 900px;
+    height: 900px;
+    background: url('bilder/textfeld2.png') no-repeat center/contain;
+    z-index: 9;
+
+}
+
+@media screen and (max-width: 1023px) {
+    STP-layer {
+        position: absolute;
+        top: -64%; left: 0; right: -70%; bottom: 0;
+        background-image: url('bilder/o.png');
+        background-repeat: repeat-x;
+        background-size: auto 30%;
+        background-position: left center;
+        pointer-events: none;
+        z-index: 1;
+    }
+
+    .runner {
+        position: absolute;
+        bottom: 1%;           /* Abstand vom unteren Rand des Panels */
+        left: -10%;               /* startet ganz links */
+        width: 500px;           /* Breite der Figur */
+        height: 500px;         /* Höhe der Figur */
+        background: url('bilder/figur.png') no-repeat center/contain;
+        pointer-events: none;  /* keine Maus-Interaktion */
+        z-index: 10;           /* über den Panels */
+    }
+
+    /* Axt im Steinzeit-Panel */
+    #Panel1 .axt {
+        position: absolute;
+        bottom: -50px;
+        left: 30%;
+        transform: translateX(-50%);
+        width: 200px;
+        height: 200px;
+        background: url('bilder/axt.png') no-repeat center/contain;
+        opacity: 0;
+        pointer-events: none;
+        z-index: 5;
+
+    }
+
+    #Panel1 .lagerFeuer {
+        position: absolute;
+        bottom: 70px;
+        left: 65%;
+        width: 350px;
+        height: 350px;
+        background: url('bilder/feuer.png') no-repeat center/contain;
+
+
+    }
+
+    #Panel1 .truhe {
+        position: absolute;
+        bottom: 80px;
+        left: 26%;
+        width: 400px;
+        height: 400px;
+        background: url('bilder/truhe.png') no-repeat center/contain;
+
+
+    }
+
+
+    .transition1{
+        position: absolute;
+        top: 50%; left: 5%;
+        width: 180vh;            /* gewünschte Grafikgröße */
+        height: 180vh;
+        background: url('bilder/uhr.png') center/contain no-repeat;
+        opacity: 0;
+        transform: translate(-50%, -50%) ;
+        pointer-events: none;
+        z-index: 1;
+        overflow: auto;
+    }
+
+    #Panel1 .textfeld {
+        position: absolute;
+        bottom: 400px;
+        left: 35%;
+        width: 700px;
+        height: 700px;
+        background: url('bilder/textfeld.png') no-repeat center/contain;
+        z-index: 9;
+
+
+    }
+
+    #Panel1 .textfeld2{
+        position: absolute;
+        bottom: 400px;
+        left: 70%;
+        width: 900px;
+        height: 900px;
+        background: url('bilder/textfeld2.png') no-repeat center/contain;
+        z-index: 9;
+
+    }
+
+
+}
+
+

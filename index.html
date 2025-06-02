@@ -10,68 +10,51 @@
 </head>
 <body>
 
-    <div class="parallax" id="sky">
+<!-- Intro (vertikal) -->
+<section class="intro">
+    <h1>Einführung</h1>
+    <p>Vertikaler Content …</p>
+</section>
 
-    </div>
+<!-- Horizontaler Slider -->
 
-    <div class="container">
-        <div class="parallax" id="description">
-            <div>
+    <div id="container">
 
-            </div>
+
+        <div class="panel" id="Panel0">Vorgeschichte</div>
+
+        <!--Steinzeit Anfang -->
+
+        <div class="panel" id="Panel1">
+
+            <div class="runner"></div>
+
+            <div class="STP-layer"></div>
+
+            <div class="axt"></div>
+
+            <div class="lagerFeuer"></div>
+
+            <div class="truhe"></div>
+            <div class="transition1"></div>
+
+            <div class="textfeld"></div>
+
+            <div class="textfeld2"></div>
+
         </div>
+    <!--Steinzeit ende -->
 
-
-        <!-- Parallax Steinzeit Anfang-->
-        <section class="parallax" id="steinzeit">
-            <!-- Parallax background-->
-            <div class="background">
-                <div class="layer-1"></div> <!-- Höhle decke -->
-                <div class="layer-2"></div> <!-- Höhle Hintergrund -->
-                <div class="layer-3"></div>  <!-- Höhle boden -->
-            </div>
-            <!-- Parallax background-->
-            <div class="Stein_kWerkzeug"></div>   <!-- Stein Werkzeug -->
-            <div class="item"></div>
-        </section>
-        <!-- Parallax Steinzeit Ende-->
-
-        <section class="parallax" id="antike">
-            <div class="item2"></div>
-        </section>
-
-        <section class="parallax" id="mittelalter">
-            <div class="item3"></div>
-        </section>
-
-        <section class="parallax" id="industriallisierung">
-            <div class="item4"></div>
-            <!--<img src="./images/train.png" id="train" alt="">-->
-        </section>
-
-        <section class="parallax" id="20Centuary">
-            <div class="item5"></div>
-        </section>
-
-        <section class="parallax" id="digitaler Mensch">
-            <div class="item"></div>
-        </section>
-
-        <section class="parallax" id="zukunft">
-            <div class="item"></div>
-        </section>
-
+        <div class="panel" id="Panel2">Mittelalter</div>
+        <div class="panel" id="Panel3">Industrialisierung</div>
+        <div class="panel" id="Panel4">20. Jahrhundert</div>
+        <div class="panel" id="Panel5">Gegenwart</div>
     </div>
 
-<!-- Timline -->
-<div class="timeline">
-  <div class="timeline-container"></div>
-    <div class="timeline-item active" data-index="0"><span class="label">Ursprung</span></div>
-    <div class="timeline-item" data-index="1"><span class="label">Steinzeit</span></div>
-    <div class="timeline-item" data-index="2"><span class="label">Antike</span></div>
-    <div class="timeline-item" data-index="3"><span class="label">Mittelalter</span></div>
-</div> 
 
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollToPlugin.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
