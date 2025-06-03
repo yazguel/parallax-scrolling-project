@@ -207,16 +207,16 @@ body {
     background-repeat: no-repeat;
     background-position-x: 1%;
     background-position-y: 35%;
-    background-size: 1.5% 11%;
+    background-size: 5% 15%;
     border: none;
     z-index: 4;
 }
 #auto2 {
     background-image: url("images/auto2.png");
     background-repeat: no-repeat;
-    background-position-x: 30%;
+    background-position-x: 50%;
     background-position-y: 50%;
-    background-size: 1.5% 11%;
+    background-size: 5% 15%;
     border: none;
     z-index: 4;
 }
@@ -227,14 +227,14 @@ body {
     background-size: 100vw 100%;
     border: none;
     z-index: 5;
-    
+   
 }
 #typ {
     background-image: url("images/typ.png");
     background-repeat: no-repeat;
-    background-position-x: 4%;
+    background-position-x: 14%;
     background-position-y: 93%;
-    background-size: 8% 50%;
+    background-size: 22% 50%;
     border: none;
     z-index: 6;
 }
