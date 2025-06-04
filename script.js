@@ -26,17 +26,6 @@ ScrollTrigger.create({
     markers:false
 })
 
-
-//Parallax-Effekt Industrialisierung
-/*
-const layers = document.querySelectorAll(".ebene"); //gibt alle Elemente der Klasse "ebene" zurück
-
-function getScrollAmountIndustrialisierung(){
-    let layersWidth = layers.scrollWidth;
-    return -(layersWidth - window.innerWidth);
-}
-*/
-
 function getIndustrieScrollAmount() {
     const industrie = document.querySelector("#industrialisierung");
     return -(industrie.scrollWidth - window.innerWidth);
@@ -71,65 +60,6 @@ settings.forEach(({ selector, speed }) => {
   });
 }); 
 
-/*  
-  gsap.to(el, {
-    x: () => getIndustrieScrollAmount() * speed,
-    ease: "none",
-    scrollTrigger: {
-      trigger: "#industrialisierung",
-      start: "left center",
-      end: "right center",
-      containerAnimation: tween,
-      scrub: true,
-      invalidateOnRefresh: true,
-      markers: false
-    }
-  });
-});
-*/
-
-/*
-const layers = [
-  { selector: "#ebene1", speed: 0 },
-  { selector: "#ebene2", speed: 0.2 },
-  { selector: "#ebene3", speed: 0.4 },
-  { selector: "#ebene4", speed: 0.6 },
-  { selector: "#ebene5", speed: 0.8 },
-  { selector: "#ebene6", speed: 1 },
-  { selector: "#ebene7", speed: 1.2 },
-  { selector: "#ebene8", speed: 1.4 },
-];
-
-layers.forEach(layer => {
-  const elem = document.querySelector(layer.selector);
-  gsap.to(elem, {
-    x: () => getScrollAmount() * layer.speed,
-    ease: "none",
-    scrollTrigger: {
-      trigger: ".erasWrapper",
-      start: "top top",
-      end: () => `+=${getScrollAmount() * -1}`,
-      scrub: true,
-      invalidateOnRefresh: true
-    }
-  });
-});
-*/
-
-/*
-gsap.to(".ebene", {
-    backgroundPositionX: (i) => `-${getScrollAmount() * speeds[i]}px`,
-    ease: "none",
-    scrollTrigger: {
-        trigger: ".erasWrapper",
-        start: "top top",
-        end: () => `+=${getScrollAmount() * -1}`,
-        scrub: true,
-        invalidateOnRefresh: true
-    }
-});
-*/
-
 //Lok
 const lok = document.querySelector("#lok");
 
@@ -144,3 +74,19 @@ ScrollTrigger.create({
     onLeaveBack: () => lok.style.opacity = 0,
     markers: false
 });
+
+const zukunft = document.querySelector("#zukunfth");
+
+ScrollTrigger.create({
+    trigger: "#zukunft",
+    containerAnimation: tween,
+    start: "left left",
+    end: "right left",
+    onEnter: () => zukunft.style.opacity = 1,
+    onLeave: () => zukunft.style.opacity = 0,
+    onEnterBack: () => zukunft.style.opacity = 1,
+    onLeaveBack: () => zukunft.style.opacity = 0,
+    markers: true
+});
+
+

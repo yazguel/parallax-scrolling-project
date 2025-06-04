@@ -65,13 +65,14 @@ body {
 
 }
 #zukunft {
-    position: relative;
-    width: 100vw;
+    width: 400vw;
     height: 100%;
     border: none;
     overflow: hidden;
-
+    position: relative;
+    
 }
+
 
 .ebene {
     position: absolute;
@@ -84,6 +85,14 @@ body {
 .ebenez {
     position: absolute;
     width: 100vw;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border: none;
+}
+.ebenezs {
+    position: absolute;
+    width: 400vw;
     height: 100%;
     top: 0;
     left: 0;
@@ -176,6 +185,26 @@ body {
   opacity: 0;
   
 }
+
+
+#zukunfth {
+  position: fixed;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background-repeat: no-repeat;
+  z-index: 1000;
+  opacity: 0;
+}
+#scroll {
+     background-image: url("images/scroll.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 400vw 100%;
+    border: none;
+    z-index: -1;
+}
 #hg {
     background-image: url("images/hg.png");
     background-repeat: no-repeat;
@@ -237,24 +266,4 @@ body {
     background-size: 22% 50%;
     border: none;
     z-index: 6;
-}
-.laengez {
-    position: relative;
-    width: 300vw;
-    height: 100vh;
-    background-color: #8b8b8b;
-}
-.wrapperz {
-    position: relative;
-    height: 100vh;
-    overflow: hidden;
-    background-color: darkcyan;
-}
-.spacesz {
-    display: flex;
-    flex-direction: row;
-    height: 100%;
-    width: max-content;
-    align-items: center;
-    padding: 0 vw;
 }
