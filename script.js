@@ -23,7 +23,7 @@ ScrollTrigger.create({
     animation:tween,
     scrub:1,
     invalidateOnRefresh:true,
-    markers:true
+    markers:false
 })
 
 
@@ -66,7 +66,7 @@ settings.forEach(({ selector, speed }) => {
         scrub: true,
         containerAnimation: tween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
         invalidateOnRefresh: true,
-        markers: true
+        markers: false
     }
   });
 }); 
@@ -142,5 +142,5 @@ ScrollTrigger.create({
     onLeave: () => lok.style.opacity = 0,
     onEnterBack: () => lok.style.opacity = 1,
     onLeaveBack: () => lok.style.opacity = 0,
-    markers: true
+    markers: false
 });
