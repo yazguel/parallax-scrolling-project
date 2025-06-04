@@ -238,3 +238,9 @@ body {
     border: none;
     z-index: 6;
 }
+.spacerz {
+    position: absolute;
+    width: 300vw;
+    height: 100vh;
+    background-color: #8b8b8b;
+}
