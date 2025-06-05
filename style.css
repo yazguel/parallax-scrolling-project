@@ -208,7 +208,7 @@
   position: relative; /* Container für absolute Positionierung */
 }
 
-.griechische-figur {
+.römer-figur {
   position: absolute;
   left: -20px;
   bottom: -2px;
