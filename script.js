@@ -50,11 +50,11 @@ window.addEventListener("DOMContentLoaded", () => {
     const slides = document.querySelectorAll(".horizontal-slide");
     const totalScroll = window.innerWidth * (slides.length - 1);
 
-    gsap.to(horizontalSection, {
+    const horiz = gsap.to(horizontalSection, {
         x: `-${totalScroll}px`,
         ease: "none",
         scrollTrigger: {
-            trigger: ".horizontal-wrapper",
+            trigger: ".horizontal-scroll-section",
             start: "top top",
             end: `+=${totalScroll}`,
             scrub: true,
@@ -73,7 +73,7 @@ window.addEventListener("DOMContentLoaded", () => {
         item.addEventListener("click", () => {
             const index = parseInt(item.dataset.index);
             const panelWidth = window.innerWidth;
-            const scrollTo = document.querySelector(".horizontal-wrapper").offsetTop + index * panelWidth;
+            const scrollTo = document.querySelector(".horizontal-scroll-section").offsetTop + index * panelWidth;
 
             gsap.to(window, {
                 scrollTo: scrollTo,
@@ -95,7 +95,7 @@ gsap.to(layer, {
     ease: 'none',
     scrollTrigger: {
         trigger: '#steinzeit ',
-        start: 'left center',
+        start: 'left center+=20',
         end: 'left+=7300 center+=10',
         scrub: true,
         markers: true,
@@ -110,11 +110,9 @@ gsap.fromTo(runner, { x: 0 }, {
     x: totalScroll,
     ease: 'none',
     scrollTrigger: {
-        containerAnimation:horizontalSection,
-
-        trigger: panels[1],
+        trigger: '#steinzeit ',
         start: 'left center',
-        end: () => totalScroll + 'center',
+        end: () => totalScroll + 'center right',
         scrub: true,
         markers: true,
         invalidateOnRefresh:true
@@ -124,11 +122,16 @@ gsap.fromTo(runner, { x: 0 }, {
 
 //axt
 ScrollTrigger.create({
-    containerAnimation:horizontalSection,
     trigger: '#steinzeit',
-    start:  'left+=900 center',
-    end:    'left+=2000 center+=10',
-    markers: true,
+    start:  'bottom+=250 center+=-60',
+    end:    'bottom+=1800 center+=-60',
+    markers: {
+        startColor:  "#51cfe0",  // Farbe für "start"-Label (oben/links)
+        endColor:    "#de58dc", // Farbe für "end"-Label (unten/rechts)
+        fontSize:    "14px",     // Schriftgröße der Marker-Labels
+        indent:      20,         // Abstand vom linken Rand der Seite
+        fontWeight: "bold"       // Schriftgewicht der Marker-Labels
+    },
     invalidateOnRefresh:true,
     onEnter: () => gsap.fromTo('#steinzeit .axt',
         {
@@ -155,14 +158,15 @@ ScrollTrigger.create({
 
 //uhr
 ScrollTrigger.create({
-    containerAnimation:horizontalSection,
+
     trigger: '#steinzeit',
-    start:  'left+=-200 center+=20',
-    end:    'left+=400 center+=20',
+    start:  'bottom+=3600 center+=-500',
+    end:    'bottom+=6300 center+=-650',
     invalidateOnRefresh:true,
+    markes: false,
     markers: {
         startColor:  "#6ae051",  // Farbe für "start"-Label (oben/links)
-        endColor:    "#de586c",  // Farbe für "end"-Label (unten/rechts)
+        endColor:    "#de586c", // Farbe für "end"-Label (unten/rechts)
         fontSize:    "14px",     // Schriftgröße der Marker-Labels
         indent:      20,         // Abstand vom linken Rand der Seite
         fontWeight: "bold"       // Schriftgewicht der Marker-Labels
@@ -195,41 +199,54 @@ ScrollTrigger.create({
 
 });
 
+
+
 //textfeld
-ScrollTrigger.create({
-    containerAnimation:horizontalSection,
-    trigger: '#steinzeit',
-    start:  'left+=1500 center',
-    end:    'left+=2000 center+=10',
-    markers: true,
-    invalidateOnRefresh:true,
-    onEnter: () => gsap.fromTo('#steinzeit .textfeld',
-        {
-            bottom: '-150px',
-            opacity: 0
+    ScrollTrigger.create({
+        trigger: '#steinzeit',
+        start:  'bottom+=250 center+=-60',
+        end:    'bottom+=250 center+=-60',
+        markers: {
+            id: "Textfeld",
+            startColor:  "#517ae0",  // Farbe für "start"-Label (oben/links)
+            endColor:    "#58de77", // Farbe für "end"-Label (unten/rechts)
+            fontSize:    "14px",     // Schriftgröße der Marker-Labels
+            indent:      20,         // Abstand vom linken Rand der Seite
+            fontWeight: "bold"       // Schriftgewicht der Marker-Labels
         },
-        {
-            bottom: '30%',
-            opacity: 1,
-            duration: 0.8,
-            ease: 'back.out(2)'
-        }
-    ),
-    onLeaveBack: () => gsap.to('#steinzeit .textfeld', {
-        bottom: '-150px',
-        opacity: 0,
-        duration: 0.5,
-        ease: 'power1.in'
-    })
-});
+        onEnter: () => gsap.fromTo('#steinzeit .textfeld',
+            {
+                bottom: '-150px',
+                opacity: 0
+            },
+            {
+                bottom: '30%',
+                opacity: 1,
+                duration: 0.8,
+                ease: 'back.out(2)'
+            }
+        ),
+        onLeaveBack: () => gsap.to('#steinzeit .textfeld', {
+            bottom: '-150px',
+            opacity: 0,
+            duration: 0.5,
+            ease: 'power1.in'
+        })
+    });
 
 //textfeld2
 ScrollTrigger.create({
-    containerAnimation:horizontalSection,
+
     trigger: '#steinzeit',
-    start:  'left center',
-    end:    'left+=3200 center+=10',
-    markers: true,
+    start:  'bottom+=2000 center+=-200',
+    end:    'bottom+=2000 center+=-200',
+    markers: {
+        startColor:  "#edf2ff",  // Farbe für "start"-Label (oben/links)
+        endColor:    "#887a7a", // Farbe für "end"-Label (unten/rechts)
+        fontSize:    "14px",     // Schriftgröße der Marker-Labels
+        indent:      20,         // Abstand vom linken Rand der Seite
+        fontWeight: "bold"       // Schriftgewicht der Marker-Labels
+    },
     invalidateOnRefresh:true,
     onEnter: () => gsap.fromTo('#steinzeit .textfeld2',
         {

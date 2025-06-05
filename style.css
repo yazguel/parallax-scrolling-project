@@ -13,9 +13,9 @@ body, html {
 }
 
 
-#steinzeit{  background-image: url(bilder/back3.png) ; background-size: 26%;}
+#steinzeit{  background-image: url(bilder/back3.png) ; background-size: 17%;}
 #steinzeit{
-    flex: 0 0 400vh;
+    width: 600vh;
     position: relative;
     overflow: hidden;
 }
@@ -47,20 +47,44 @@ body, html {
 #steinzeit .axt {
     position: absolute;
     bottom: -50px;
-    left: 30%;
+    left: 20%;
     transform: translateX(-50%);
     width: 200px;
     height: 200px;
     background: url('bilder/axt.png') no-repeat center/contain;
     opacity: 0;
     pointer-events: none;
+    z-index: 3;
+}
+
+
+
+#steinzeit .truhe {
+    position: absolute;
+    bottom: 80px;
+    left: 17.5%;
+    width: 400px;
+    height: 400px;
+    background: url('bilder/truhe.png') no-repeat center/contain;
+    z-index: 2;
+
+}
+#steinzeit .textfeld {
+    position: absolute;
+    bottom: 400px;
+    left: 25%;
+    width: 700px;
+    height: 700px;
+    background: url('bilder/textfeld.png') no-repeat center/contain;
+    z-index: 4;
+
 
 }
 
 #steinzeit .lagerFeuer {
     position: absolute;
     bottom: 70px;
-    left: 65%;
+    left: 46%;
     width: 350px;
     height: 350px;
     background: url('bilder/feuer.png') no-repeat center/contain;
@@ -68,23 +92,22 @@ body, html {
 
 }
 
-#steinzeit .truhe {
+#steinzeit .textfeld2{
     position: absolute;
-    bottom: 80px;
-    left: 26%;
-    width: 400px;
-    height: 400px;
-    background: url('bilder/truhe.png') no-repeat center/contain;
-
+    bottom: 400px;
+    left: 50%;
+    width: 900px;
+    height: 900px;
+    background: url('bilder/textfeld2.png') no-repeat center/contain;
+    z-index: 4;
 
 }
 
-
 .transition1{
     position: absolute;
-    top: 50%; left: 5%;
-    width: 180vh;            /* gewünschte Grafikgröße */
-    height: 180vh;
+    top: 50%; right: -33%;
+    width: 300vh;            /* gewünschte Grafikgröße */
+    height: 300vh;
     background: url('bilder/uhr.png') center/contain no-repeat;
     opacity: 0;
     transform: translate(-50%, -50%) ;
@@ -93,28 +116,8 @@ body, html {
     overflow: auto;
 }
 
-#steinzeit .textfeld {
-    position: absolute;
-    bottom: 400px;
-    left: 35%;
-    width: 700px;
-    height: 700px;
-    background: url('bilder/textfeld.png') no-repeat center/contain;
-    z-index: 9;
 
 
-}
-
-#steinzeit .textfeld2{
-    position: absolute;
-    bottom: 400px;
-    left: 70%;
-    width: 900px;
-    height: 900px;
-    background: url('bilder/textfeld2.png') no-repeat center/contain;
-    z-index: 9;
-
-}
 
 
 
@@ -183,11 +186,7 @@ body, html {
 
 
 /* Horizontaler Bereich */
-.horizontal-wrapper {
-    height: 100vh;
-    background: #2596be;
-    overflow: hidden;
-}
+
 
 .horizontal-scroll-section {
     display: flex;
