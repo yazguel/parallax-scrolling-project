@@ -5,28 +5,68 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <link rel="stylesheet" href="style.css">
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <title>Document</title>
 </head>
 <body>
 
-<!-- Intro (vertikal) -->
-<section class="intro">
-    <h1>Einführung</h1>
-    <p>Vertikaler Content …</p>
+<!-- Himmel -->
+<div id="sky">
+    <img src="./images/cloud.png" class="cloud1" />
+    <img src="./images/cloud.png" class="cloud2" />
+    <img src="./images/cloud.png" class="cloud3" />
+    <img src="./images/cloud.png" class="cloud4" />
+</div>
+
+<section class="zoom-section">
+    <div class="zoom-content">
+        <img src="./images/mountains.png" class="layer jungle-layer-mountains" />
+        <img src="./images/background.png" class="layer jungle-layer-ground" />
+        <img src="./images/bushes.png" class="layer jungle-layer-bushes" />
+        <img src="./images/trees.png" class="layer jungle-layer-trees" />
+        <img src="./images/cave.png" class="layer jungle-layer-cave zoom-target" />
+        <img src="./images/character.png" alt="Character" class="jungle-character" />
+
+        <div class="pixel-sprechblase">
+            Uga uga! Wir nutzen nur Steine Werkzeuge kennen wir noch nicht.
+        </div>
+
+        <div class="infobox info1">
+            <h3>Wie lebten unsere Urahnen?</h3>
+            <ul>
+                <li>Keine Sprache, nur Laute und Gesten.</li>
+                <li>Sie lebten in Höhlen oder unter Bäumen.</li>
+                <li>Zum Jagen und Sammeln wurden einfache Steine benutzt.</li>
+                <li>Feuer, Werkzeuge und Kleidung kamen erst später.</li>
+            </ul>
+        </div>
+
+        <div class="infobox info2">
+            <h3>Was änderte sich später?</h3>
+            <p>Die Menschen begannen Werkzeuge zu bauen, Sprache zu entwickeln und Dörfer zu gründen – der Beginn der Zivilisation!</p>
+        </div>
+
+    </div>
 </section>
 
-<!-- Horizontaler Slider -->
+<!-- Timeline -->
+<div class="timeline">
+    <div class="timeline-container"></div>
+    <div class="timeline-item active" data-index="0"><span class="label">Ursprung</span></div>
+    <div class="timeline-item" data-index="1"><span class="label">Steinzeit</span></div>
+    <div class="timeline-item" data-index="2"><span class="label">Antike</span></div>
+    <div class="timeline-item" data-index="3"><span class="label">Mittelalter</span></div>
+    <div class="timeline-item" data-index="4"><span class="label">Industrialisierung</span></div>
+    <div class="timeline-item" data-index="5"><span class="label">20. Jahrhundert</span></div>
+    <div class="timeline-item" data-index="6"><span class="label">Heute</span></div>
+    <div class="timeline-item" data-index="7"><span class="label">Zukunft</span></div>
+</div>
 
-    <div id="container">
+<!-- Horizontale Scroll-Section -->
+<div class="horizontal-wrapper">
+    <div class="horizontal-scroll-section">
 
-
-        <div class="panel" id="Panel0">Vorgeschichte</div>
-
-        <!--Steinzeit Anfang -->
-
-        <div class="panel" id="Panel1">
-
+        <section class="horizontal-slide panel" id="steinzeit">
             <div class="runner"></div>
 
             <div class="STP-layer"></div>
@@ -42,14 +82,29 @@
 
             <div class="textfeld2"></div>
 
-        </div>
-    <!--Steinzeit ende -->
-
-        <div class="panel" id="Panel2">Mittelalter</div>
-        <div class="panel" id="Panel3">Industrialisierung</div>
-        <div class="panel" id="Panel4">20. Jahrhundert</div>
-        <div class="panel" id="Panel5">Gegenwart</div>
+        </section>
+        <section class="horizontal-slide panel">Antike</section>
+        <section class="horizontal-slide panel">Mittelalter</section>
+        <section class="horizontal-slide panel">Industrialisierung</section>
+        <section class="horizontal-slide panel">20. Jahrhundert</section>
+        <section class="horizontal-slide panel">Heute</section>
+        <section class="horizontal-slide panel">Zukunft</section>
     </div>
+</div>
+
+
+<!-- Intro -->
+<div class="intro-text">
+    <p>Reise durch die Zeit beginnt – scroll runter</p>
+    <div class="scroll-down1">
+        <i class="fa fa-angle-down"></i>
+    </div>
+</div>
+
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
