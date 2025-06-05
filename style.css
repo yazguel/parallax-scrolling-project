@@ -64,21 +64,6 @@ body {
     overflow: hidden;
 
 }
-#zukunft {
-    width: 400vw;
-    height: 100%;
-    border: none;
-    overflow: hidden;
-    position: relative;
-    
-}
-#digitaler-mensch {
-    width: 400vw;
-    height: 100%;
-    border: none;
-    overflow: hidden;
-    position: relative;
-}
 
 
 .ebene {
@@ -89,22 +74,7 @@ body {
     left: 0;
     border: none;
 }
-.ebenez {
-    position: absolute;
-    width: 100vw;
-    height: 100%;
-    top: 0;
-    left: 0;
-    border: none;
-}
-.ebenezs {
-    position: absolute;
-    width: 400vw;
-    height: 100%;
-    top: 0;
-    left: 0;
-    border: none;
-}
+
 
 #ebene1 {
     background-image: url("images/Ebene8_Himmel.png");
@@ -194,26 +164,40 @@ body {
 }
 
 
-#zukunfth {
-  position: fixed;
-  height: 100%;
-  width: 100%;
-  top: 0;
-  left: 0;
-  background-repeat: no-repeat;
-  z-index: 1000;
-  opacity: 0;
+/* Lasse Zukunft */
+
+#zukunft {
+    width: 400vw;
+    height: 100%;
+    border: none;
+    overflow: hidden;
+    position: relative;
+    
 }
-#jetzth {
-    position: fixed;
-  height: 100%;
-  width: 100%;
-  top: 0;
-  left: 0;
-  background-repeat: no-repeat;
-  z-index: 1000;
-  opacity: 0;
+
+.ebenez {
+    position: absolute;
+    width: 100vw;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border: none;
 }
+.ebenezs {
+    position: absolute;
+    width: 400vw;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border: none;
+}
+
+
+
+
+
+
+
 #scroll {
      background-image: url("images/scroll.png");
     background-repeat: no-repeat;
@@ -284,6 +268,110 @@ body {
     border: none;
     z-index: 6;
 }
+#hgh {
+    background-image: url("images/hg.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 1;
+    position: fixed;
+     height: 100%;
+     width: 100%;
+    top: 0;
+     left: 0;
+    background-repeat: no-repeat;
+    z-index: 300;
+     opacity: 0;
+}
+#hg2h {
+    background-image: url("images/hg tag.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 2;
+    opacity: 0;
+    position: fixed;
+     height: 100%;
+     width: 100%;
+    top: 0;
+     left: 0;
+    background-repeat: no-repeat;
+    z-index: 301;
+     opacity: 0;
+}
+#unih {
+    background-image: url("images/hg schule.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 3;
+    opacity: 0;
+}
+#autoh {
+    background-image: url("images/AUTO FLIEGT.png");
+    background-repeat: no-repeat;
+    background-position-x: 1%;
+    background-position-y: 35%;
+    background-size: 5% 15%;
+    border: none;
+    z-index: 4;
+}
+#auto2h {
+    background-image: url("images/auto2.png");
+    background-repeat: no-repeat;
+    background-position-x: 50%;
+    background-position-y: 50%;
+    background-size: 5% 15%;
+    border: none;
+    z-index: 4;
+}
+#vgh {
+    background-image: url("images/zimmer trnzprnt.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 5;
+   
+}
+#typh {
+    background-image: url("images/typ.png");
+    background-repeat: no-repeat;
+    background-position-x: 14%;
+    background-position-y: 93%;
+    background-size: 22% 50%;
+    border: none;
+    z-index: 6;
+}
+
+
+
+
+/* Falco Heute */
+
+
+#jetzth {
+    position: fixed;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background-repeat: no-repeat;
+  z-index: 1000;
+  opacity: 0;
+}
+
+#digitaler-mensch {
+    width: 400vw;
+    height: 100%;
+    border: none;
+    overflow: hidden;
+    position: relative;
+}
+
 #city {
     background-image: url("images/citiy.png");
     background-repeat: no-repeat;
@@ -319,7 +407,7 @@ body {
     border: none;
     z-index: 6;
 }
-#typZ {
+#typJ {
     background-image: url("images/character.png");
     background-repeat: no-repeat;
     background-position-x: 14%;
@@ -328,6 +416,9 @@ body {
     border: none;
     z-index: 7;
 }
+
+
+
 #cityr {
     background-image: url("images/citiy.png");
     background-repeat: no-repeat;

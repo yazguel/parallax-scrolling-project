@@ -76,32 +76,26 @@ ScrollTrigger.create({
 });
 
 const zukunft = document.querySelector("#zukunfth");
+const hgh = document.querySelector("#hgh");
+const hg2 = document.querySelector("#hg2h");
 
-ScrollTrigger.create({
-    trigger: "#zukunft",
-    containerAnimation: tween,
-    start: "left left",
-    end: "right left",
-    onEnter: () => zukunft.style.opacity = 1,
-    onLeave: () => zukunft.style.opacity = 0,
-    onEnterBack: () => zukunft.style.opacity = 1,
-    onLeaveBack: () => zukunft.style.opacity = 0,
-    markers: false
+
+
+const tlzukunft = gsap.timeline({
+    scrollTrigger: {
+        trigger: "#zukunft",
+        containerAnimation: tween,
+         start: "left left",
+         end: "right right",
+         scrub: true,
+         markers: true
+    }
 });
 
-const hgt = document.querySelector("#hg2");
+tlzukunft.to(hgh,{opacity: 1,duration:0},)
+        .to(hg2,{opacity: 1,duration:0.1}, "+=100vw")
 
-ScrollTrigger.create({
-    trigger: "#zukunft",
-    containerAnimation: tween,
-    start: "left+=200vw left",
-    end: "right left",
-    onEnter: () => hgt.style.opacity = 1,
-    onLeave: () => hgt.style.opacity = 0,
-    onEnterBack: () => hgt.style.opacity = 1,
-    onLeaveBack: () => hgt.style.opacity = 0,
-    markers: true
-});
+
 
 const heute = document.querySelector("#jetzth");
 ScrollTrigger.create({
