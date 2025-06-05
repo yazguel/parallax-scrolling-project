@@ -64,42 +64,10 @@ body {
     overflow: hidden;
 
 }
-#zukunft {
-    width: 400vw;
-    height: 100%;
-    border: none;
-    overflow: hidden;
-    position: relative;
-    
-}
-#digitaler-mensch {
-    width: 400vw;
-    height: 100%;
-    border: none;
-    overflow: hidden;
-    position: relative;
-}
-
 
 .ebene {
     position: absolute;
     width: 300vw;
-    height: 100%;
-    top: 0;
-    left: 0;
-    border: none;
-}
-.ebenez {
-    position: absolute;
-    width: 100vw;
-    height: 100%;
-    top: 0;
-    left: 0;
-    border: none;
-}
-.ebenezs {
-    position: absolute;
-    width: 400vw;
     height: 100%;
     top: 0;
     left: 0;
@@ -193,69 +161,60 @@ body {
   
 }
 
-
-#zukunfth {
-  position: fixed;
-  height: 100%;
-  width: 100%;
-  top: 0;
-  left: 0;
-  background-repeat: no-repeat;
-  z-index: 1000;
-  opacity: 0;
-}
-#jetzth {
-    position: fixed;
-  height: 100%;
-  width: 100%;
-  top: 0;
-  left: 0;
-  background-repeat: no-repeat;
-  z-index: 1000;
-  opacity: 0;
-}
-#scroll {
-     background-image: url("images/scroll.png");
-    background-repeat: no-repeat;
-    background-position: left bottom;
-    background-size: 400vw 100%;
+/* Lasse Zukunft */
+#zukunft {
+    height: 100%;
+    width: 100vw; /* oder wie breit dein Inhalt ist */
     border: none;
-    z-index: -1;
+    overflow: hidden;
+    position: absolute;
+    
+}
+.ebenez {
+    
+    
 }
 #hg {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
     background-image: url("images/hg.png");
     background-repeat: no-repeat;
-    background-position: left bottom;
+    background-position: center;
     background-size: 100vw 100%;
     border: none;
     z-index: 1;
+    position: absolute;
 }
 #hg2 {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
     background-image: url("images/hg tag.png");
     background-repeat: no-repeat;
-    background-position: left bottom;
+    background-position: center;
     background-size: 100vw 100%;
     border: none;
     z-index: 2;
     opacity: 0;
+    position: absolute;
 }
-#uni {
-    background-image: url("images/hg schule.png");
+
+#auto {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url("images/auto2.png");
     background-repeat: no-repeat;
-    background-position: left bottom;
+    background-position: center;
     background-size: 100vw 100%;
     border: none;
     z-index: 3;
     opacity: 0;
-}
-#auto {
-    background-image: url("images/AUTO FLIEGT.png");
-    background-repeat: no-repeat;
-    background-position-x: 1%;
-    background-position-y: 35%;
-    background-size: 5% 15%;
-    border: none;
-    z-index: 4;
+    position: absolute;
 }
 #auto2 {
     background-image: url("images/auto2.png");
@@ -264,16 +223,36 @@ body {
     background-position-y: 50%;
     background-size: 5% 15%;
     border: none;
-    z-index: 4;
+    z-index:21;
+    position: absolute;
 }
 #vg {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
     background-image: url("images/zimmer trnzprnt.png");
     background-repeat: no-repeat;
-    background-position: left bottom;
+    background-position: center;
     background-size: 100vw 100%;
     border: none;
     z-index: 5;
+    position: absolute;
    
+}
+#uni {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url("images/hg schule.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 10;
+    opacity: 0;
+    position: absolute;
 }
 #typ {
     background-image: url("images/typ.png");
@@ -282,66 +261,7 @@ body {
     background-position-y: 93%;
     background-size: 22% 50%;
     border: none;
-    z-index: 6;
+    z-index: 100;
+    position: absolute;
 }
-#city {
-    background-image: url("images/citiy.png");
-    background-repeat: no-repeat;
-    background-position: left bottom;
-    background-size: 100vw 100%;
-    border: none;
-    z-index: 1;
-}
-#cloud {
-    background-image: url("images/cloud.webp");
-    background-repeat: no-repeat;
-    background-position-x: 14%;
-    background-position-y: 93%;
-    background-size: 22% 50%;
-    border: none;
-    z-index: 2;
-}
-#office {
-    background-image: url("images/office_withoutDesk2.png");
-    background-repeat: no-repeat;
-    background-position: left bottom;
-    background-size: 100vw 100%;
-    border: none;
-    z-index: 5;
-   
-}
-#desk {
-    background-image: url("images/desk.png");
-    background-repeat: no-repeat;
-    background-position-x: 14%;
-    background-position-y: 93%;
-    background-size: 22% 50%;
-    border: none;
-    z-index: 6;
-}
-#typZ {
-    background-image: url("images/character.png");
-    background-repeat: no-repeat;
-    background-position-x: 14%;
-    background-position-y: 93%;
-    background-size: 22% 50%;
-    border: none;
-    z-index: 7;
-}
-#cityr {
-    background-image: url("images/citiy.png");
-    background-repeat: no-repeat;
-    background-position: right bottom;
-    background-size: 100vw 100%;
-    border: none;
-    z-index: 1;
-}
-#officer {
-    background-image: url("images/office_withoutDesk2.png");
-    background-repeat: no-repeat;
-    background-position: right bottom;
-    background-size: 100vw 100%;
-    border: none;
-    z-index: 5;
-   
-}
+

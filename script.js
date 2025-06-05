@@ -17,13 +17,14 @@ const tween = gsap.to(eras, {
 
 ScrollTrigger.create({
     trigger:".erasWrapper",
-    start:"top",
-    end: () => `+=${getScrollAmount() * -1}`, //bestimmt die Schnelligkeit der Animation
+    start:"top top",
+    end: () => `+=${Math.abs(getScrollAmount())}`, //bestimmt die Schnelligkeit der Animation
     pin:true,
     animation:tween,
     scrub:1,
     invalidateOnRefresh:true,
-    markers:false
+    markers:false,
+    anticipatePin: 1
 })
 
 function getIndustrieScrollAmount() {
@@ -75,45 +76,27 @@ ScrollTrigger.create({
     markers: false
 });
 
-const zukunft = document.querySelector("#zukunfth");
 
-ScrollTrigger.create({
-    trigger: "#zukunft",
-    containerAnimation: tween,
-    start: "left left",
-    end: "right left",
-    onEnter: () => zukunft.style.opacity = 1,
-    onLeave: () => zukunft.style.opacity = 0,
-    onEnterBack: () => zukunft.style.opacity = 1,
-    onLeaveBack: () => zukunft.style.opacity = 0,
-    markers: false
-});
+const hg2 = document.querySelector("#hg2");
+const uni = document.querySelector("#uni");
+const hg = document.querySelector("#hg");
+const auto = document.querySelector("#auto");
+const auto2 = document.querySelector("#auto2");
+const typ = document.querySelector("#typ");
+const zukunft = document.querySelector("#zukunft");
 
-const hgt = document.querySelector("#hg2");
-
-ScrollTrigger.create({
-    trigger: "#zukunft",
-    containerAnimation: tween,
-    start: "left+=200vw left",
-    end: "right left",
-    onEnter: () => hgt.style.opacity = 1,
-    onLeave: () => hgt.style.opacity = 0,
-    onEnterBack: () => hgt.style.opacity = 1,
-    onLeaveBack: () => hgt.style.opacity = 0,
-    markers: true
-});
-
-const heute = document.querySelector("#jetzth");
-ScrollTrigger.create({
-    trigger: "#digitaler-mensch",
-    containerAnimation: tween,
-    start: "left left",
-    end: "right right",
-    onEnter: () => heute.style.opacity = 1,
-    onLeave: () => heute.style.opacity = 0,
-    onEnterBack: () => heute.style.opacity = 1,
-    onLeaveBack: () => heute.style.opacity = 0,
-    markers: false
-});
-
+const tlzukunft = gsap.timeline({
+    scrollTrigger: {
+      trigger: zukunft,
+      start: "top top",
+      end: "+=1600vh", // wie lange der Scrollbereich sein soll
+      pin: true,
+      scrub: true,
+      markers: true, // nur zur visuellen Kontrolle
+    }
+  });
+  
+  tlzukunft.to(hg2, { opacity: 1, duration: 1 }, "+=100vh")           // direkt beim Start
+  .to(uni, { opacity: 1, duration: 1 },"+=100vh");
+    
 
