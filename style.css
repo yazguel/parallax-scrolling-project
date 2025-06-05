@@ -6,9 +6,9 @@
 }
 
 body {
-  width: 100vw;
+  width: auto;
   height: 100vh; /*voller Bildschirm. 1 Mal, da man nur horizontal scrollt*/ 
-  overflow-x: hidden;
+  /*overflow-x: hidden;*/
 }
 
 
@@ -30,6 +30,7 @@ body {
 
 /*--------Skyline---------------------------------------------------*/
 .skyline {
+    width: 250vw; /*!!!muss relativ zur Bildschirmgröße bestimmt werden. skylineWidth = stadtWidth*/
     height: 100%;
     /*korrekt Breite mit JS berechnen*/
 
@@ -67,8 +68,15 @@ body {
 
 /*--------Stadt---------------------------------------------------*/
 .stadt {
-    background-image: url(bilder/neueStadtneu.png);
-    width: auto;
+    position: relative;
+    width: 250vw;
     height: 100vh;
+    bottom: 1%;
+
+    background-image: url('bilder/neueStadtneu.png');
+    background-size: auto 100%;
+    background-repeat: no-repeat;
+    
     z-index: 4;
+    border: solid 10px purple;
 }
