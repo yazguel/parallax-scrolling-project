@@ -86,7 +86,34 @@ ScrollTrigger.create({
     onLeave: () => zukunft.style.opacity = 0,
     onEnterBack: () => zukunft.style.opacity = 1,
     onLeaveBack: () => zukunft.style.opacity = 0,
+    markers: false
+});
+
+const hgt = document.querySelector("#hg2");
+
+ScrollTrigger.create({
+    trigger: "#zukunft",
+    containerAnimation: tween,
+    start: "left+=200vw left",
+    end: "right left",
+    onEnter: () => hgt.style.opacity = 1,
+    onLeave: () => hgt.style.opacity = 0,
+    onEnterBack: () => hgt.style.opacity = 1,
+    onLeaveBack: () => hgt.style.opacity = 0,
     markers: true
+});
+
+const heute = document.querySelector("#jetzth");
+ScrollTrigger.create({
+    trigger: "#digitaler-mensch",
+    containerAnimation: tween,
+    start: "left left",
+    end: "right right",
+    onEnter: () => heute.style.opacity = 1,
+    onLeave: () => heute.style.opacity = 0,
+    onEnterBack: () => heute.style.opacity = 1,
+    onLeaveBack: () => heute.style.opacity = 0,
+    markers: false
 });
 
 

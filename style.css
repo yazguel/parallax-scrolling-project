@@ -72,6 +72,13 @@ body {
     position: relative;
     
 }
+#digitaler-mensch {
+    width: 400vw;
+    height: 100%;
+    border: none;
+    overflow: hidden;
+    position: relative;
+}
 
 
 .ebene {
@@ -197,6 +204,16 @@ body {
   z-index: 1000;
   opacity: 0;
 }
+#jetzth {
+    position: fixed;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background-repeat: no-repeat;
+  z-index: 1000;
+  opacity: 0;
+}
 #scroll {
      background-image: url("images/scroll.png");
     background-repeat: no-repeat;
@@ -266,4 +283,65 @@ body {
     background-size: 22% 50%;
     border: none;
     z-index: 6;
+}
+#city {
+    background-image: url("images/citiy.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 1;
+}
+#cloud {
+    background-image: url("images/cloud.webp");
+    background-repeat: no-repeat;
+    background-position-x: 14%;
+    background-position-y: 93%;
+    background-size: 22% 50%;
+    border: none;
+    z-index: 2;
+}
+#office {
+    background-image: url("images/office_withoutDesk2.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 5;
+   
+}
+#desk {
+    background-image: url("images/desk.png");
+    background-repeat: no-repeat;
+    background-position-x: 14%;
+    background-position-y: 93%;
+    background-size: 22% 50%;
+    border: none;
+    z-index: 6;
+}
+#typZ {
+    background-image: url("images/character.png");
+    background-repeat: no-repeat;
+    background-position-x: 14%;
+    background-position-y: 93%;
+    background-size: 22% 50%;
+    border: none;
+    z-index: 7;
+}
+#cityr {
+    background-image: url("images/citiy.png");
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 1;
+}
+#officer {
+    background-image: url("images/office_withoutDesk2.png");
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 5;
+   
 }
