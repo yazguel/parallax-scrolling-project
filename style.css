@@ -211,22 +211,6 @@ body {
     left: 40vw; 
     bottom: 5vh;
 }
-
-/*
-#auto {
-    width: 100vw;
-    height: 100vh;
-    background-size: 8vw 13vh;
-    background-image: url("images/auto2.png");
-    background-repeat: no-repeat;
-    background-position: center;
-    border: none;
-    z-index: 3;
-    position: absolute;
-    right: 40vw; 
-    bottom: 5vh;
-}
-    */
 #auto2 {
     background-image: url("images/auto2.png");
     background-repeat: no-repeat;
@@ -268,13 +252,16 @@ body {
     position: absolute;
 }
 #typ {
+    width: 100vw;
+    height: 100vh;
+    background-size: 30vw 60vh;
     background-image: url("images/typ.png");
     background-repeat: no-repeat;
-    background-position-x: 14%;
-    background-position-y: 93%;
-    background-size: 22% 50%;
+    background-position: center;
     border: none;
-    z-index: 100;
+    z-index: 500;
     position: absolute;
+    right: 28vw; 
+    top: 19vh;
 }
 
