@@ -89,14 +89,15 @@ const tlzukunft = gsap.timeline({
     scrollTrigger: {
       trigger: zukunft,
       start: "top top",
-      end: "+=1600vh", // wie lange der Scrollbereich sein soll
+      end: "+=10000vh", // wie lange der Scrollbereich sein soll
       pin: true,
       scrub: true,
       markers: true, // nur zur visuellen Kontrolle
     }
   });
   
-  tlzukunft.to(hg2, { opacity: 1, duration: 1 }, "+=100vh")           // direkt beim Start
-  .to(uni, { opacity: 1, duration: 1 },"+=100vh");
+  tlzukunft.to(auto, { left: -400 , duration: 3000 },"+=50vh") 
+       .to(hg2, { opacity: 1, duration: 1000 }, "+=200vh") 
+        .to(uni, { opacity: 1, duration: 1000 },"+=400vh");
     
 
