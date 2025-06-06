@@ -8,7 +8,7 @@
 body {
   width: auto;
   height: 100vh; /*voller Bildschirm. 1 Mal, da man nur horizontal scrollt*/ 
-  /*overflow-x: hidden;*/
+  overflow-x: hidden;
 }
 
 
@@ -20,19 +20,20 @@ body {
 /*--------Innerer Container.---------------------------------------------------*/
 #container {
     position: relative;     /*relativ, da absolute skyline*/
-    max-width: max-content;
     height: 100vh;   
 
     image-rendering: pixelated;
+    border: solid 7px chartreuse;
 }
 
 
 
 /*--------Skyline---------------------------------------------------*/
 .skyline {
-    width: 250vw; /*!!!muss relativ zur Bildschirmgröße bestimmt werden. skylineWidth = stadtWidth*/
-    height: 100%;
+    width: 100%; /*!!!muss relativ zur Bildschirmgröße bestimmt werden. skylineWidth = stadtWidth*/
+    height: 100vh;
     /*korrekt Breite mit JS berechnen*/
+    border: solid 7px skyblue;
 
     position: absolute; /*nehmen keinen Platz im Layoutfluss ein. Können alos übereinander platziert werden.*/
     bottom: 10%;        /*hochsetzen, wegen der Straße unten*/
@@ -68,15 +69,17 @@ body {
 
 /*--------Stadt---------------------------------------------------*/
 .stadt {
-    position: relative;
-    width: 250vw;
+    position: absolute;
     height: 100vh;
-    bottom: 1%;
-
-    background-image: url('bilder/neueStadtneu.png');
-    background-size: auto 100%;
-    background-repeat: no-repeat;
+    width: 100%;
+    background-position: left bottom;
+    background-repeat: repeat-x;
     
+    border: solid 7px sandybrown;
+}
+
+.z4 {
+    background-image: url('bilder/neueStadtneu.png');
+    background-size: auto 100%; 	/*fixe Bildhöhe (100%). Bildbreite wird proportional angepasst.*/
     z-index: 4;
-    border: solid 10px purple;
 }
