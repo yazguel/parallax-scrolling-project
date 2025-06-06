@@ -1,13 +1,19 @@
+/* Pixel-Style Schrift */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
 html {
     overflow-y: scroll;
     height: 100%;
-  }
-body{
+}
+
+body {
     margin: 0;
     padding: 0;
     overflow-y: visible;
     position: relative;
     height: unset;
+    font-family: 'Press Start 2P', cursive;
+    scroll-behavior: smooth;
 }
 
 .parallax{
