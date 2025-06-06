@@ -1,140 +1,351 @@
-html {
-    overflow-y: scroll;
-    height: 100%;
-  }
-body{
-    margin: 0;
-    padding: 0;
-    overflow-y: visible;
-    position: relative;
-    height: unset;
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.timeline{
-    position: absolute;
-    z-index: 5;
-    top: 15px;
-    left: 40%;
+html, body {
+  font-family: 'Press Start 2P', cursive;
+  overflow-x: hidden;
+  background: skyblue;
 }
 
-.parallax{
-    height: 100vh;
-    width: 100%;
-    background-size: cover;
-    background-attachment: fixed;
-    background-position: center;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    scroll-snap-align: start;
-    z-index: 0;
+/* himmel und wolken */
+#sky {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  background: skyblue;
 }
 
-.container{
-    width: 400%;
-    height: 100vh;
-    display: flex;
-    flex-wrap: nowrap;
+#sky img {
+  position: absolute;
+  width: 200px;
+  opacity: 0.8;
+  animation: float 10s linear infinite;
 }
 
-#description{
-    background-color: red;
+.cloud1 { top: 10%; left: 10%; }
+.cloud2 { top: 20%; left: 40%; }
+.cloud3 { top: 30%; left: 70%; }
+.cloud4 { top: 15%; left: 80%; }
+
+@keyframes float {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(200px); }
 }
 
-#sky{
-    background-image: url('./images/cloud_background.jpg');
-}
-#steinzeit{
-    background-image: url('./images/steinzeit.jpg');
-}
-#antike{
-    background-image: url('./images/antike.jpg');
-}
-#mittelalter{
-    background-image: url('./images/mittelalter.jpg');
-}
-#industriallisierung{
-    background-image: url('./images/1800.jpg');
-}
-.parallax:nth-child(6){
-    background-image: url('./images/20Centurys.jpg');
-}
-/*.parallax:nth-child(7){}
-.parallax:nth-child(8){}*/
-
-.clouds{
-    height: 150px;
-    width: 280px;
-    z-index: 1;
-}
-/*#train{
-    height: 450px;
-    position: relative;
-    top: 150px;
-    right: 500px;
-}*/
-.item, .item2, .item3, .item4, .item5{
-    background-color: red;
-    height: 100px;
-    width: 100px;
-    position: relative;
-    bottom: 280px;
-    right: -650px;
+/* ursprung zoom section */
+.zoom-section {
+  position: relative;
+  height: 100vh;
+  background: transparent;
 }
 
-/* horizontale Timeline */
+.layer {
+  position: absolute;
+  top: 55%;
+  left: 0;
+  width: 100vw;
+  transform: translateY(-50%);
+  pointer-events: none;
+  image-rendering: pixelated;
+}
+
+.jungle-character {
+  position: absolute;
+  bottom: -30px;
+  left: 51%;
+  transform: translateX(-50%);
+  width: 400px;
+  max-width: 50vw;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.jungle-layer-trees { z-index: 1; }
+.jungle-layer-cave  { z-index: 2; }
+
+.ursprung-sprechblase {
+  position: absolute;
+  left: 50%;
+  bottom: 45%;
+  transform: translateX(-50%);
+  background: #fff;
+  border: 4px solid #000;
+  padding: 20px 15px;
+  font-size: 12px;
+  max-width: 300px;
+  box-shadow: 5px 5px 0 #000;
+  z-index: 3;
+}
+
+.ursprung-info1,
+.ursprung-info2 {
+  position: absolute;
+  background: white;
+  color: #000;
+  border: 4px solid #333;
+  padding: 0.8rem 0.9rem;
+  font-size: 10px;
+  max-width: 300px;
+  line-height: 1.5;
+  box-shadow: 8px 8px 0 #000;
+  z-index: 10;
+  opacity: 1;
+  image-rendering: pixelated;
+}
+
+.ursprung-info1 { bottom: 10%; left: 10%; }
+.ursprung-info2 { bottom: 30%; left: 65%; }
+
+/* horizontales scrollen */
+.horizontal-wrapper {
+  height: 100vh;
+  background: #2596be;
+  overflow: hidden;
+}
+
+.horizontal-scroll-section {
+  display: flex;
+  height: 100%;
+  width: 700vw; /* passt sich der Anzahl der Slides an */
+}
+
+.horizontal-slide {
+  width: 100vw;
+  height: 100vh;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+}
+
+/* Antike */
+#antike {
+  position: relative;
+  background: transparent;
+}
+
+.griechische-figur {
+  position: absolute;
+  left: -20px;
+  bottom: -2px;
+  width: 415px;
+  height: 415px;
+  background: url("./images/grieche_figur.png") no-repeat center/contain;
+  image-rendering: pixelated;
+  z-index: 3;
+  transform: scaleX(-1);
+}
+
+/* Hintergrund-Ebenen */
+.hintergrund {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: url('./images/hintergrund_blau.png') no-repeat center;
+  background-size: auto 40vh;
+  z-index: -1;
+}
+
+.vordergrund {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: url('./images/rom_antike_hintergrund.png') no-repeat center;
+  background-size: 1580px 790px;
+  z-index: 1;
+  transform: translateZ(0);
+}
+
+/* Säulen */
+.column,
+.column2 {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  height: 100vh;
+  background: url('./images/column_transparent.png') no-repeat center;
+  background-size: 980px;
+  z-index: 6;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.column  { left: 0; }
+.column2 { left: 100%; }
+
+/* Wolken-Ebene */
+.sky-antike img {
+  position: absolute;
+  opacity: 0.8;
+  animation: floatAntike 20s linear infinite;
+  z-index: -1;
+}
+
+.sky-antike .cloud1 { top: 15%; left: 10%; width: 150px; }
+.sky-antike .cloud2 { top: 20%; left: 45%; width: 100px; }
+.sky-antike .cloud3 { top: 35%; left: 50%; width: 150px; }
+.sky-antike .cloud4 { top: 45%; left: 70%; width: 150px; }
+
+@keyframes floatAntike {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(100px); }
+}
+
+/* Sprechblase */
+.antike-sprechblase {
+  position: absolute;
+  left: 15%;
+  bottom: 45%;
+  background: white;
+  border: 4px solid #000;
+  padding: 20px 15px;
+  font-size: 12px;
+  max-width: 300px;
+  box-shadow: 5px 5px 0 #000;
+  z-index: 3;
+}
+
+.antike-sprechblase::after {
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  left: 30px;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-top: 20px solid #ffffff;
+  z-index: 3;
+}
+
+.antike-sprechblase::before {
+  content: "";
+  position: absolute;
+  bottom: -24px;
+  left: 29px;
+  border-left: 16px solid transparent;
+  border-right: 16px solid transparent;
+  border-top: 24px solid #000000;
+  z-index: 2;
+}
+
+/* Infoboxen */
+.antike-info1,
+.antike-info2 {
+  position: absolute;
+  background: white;
+  color: #000;
+  border: 4px solid #333;
+  padding: 0.8rem 0.9rem;
+  font-size: 10px;
+  max-width: 300px;
+  line-height: 1.5;
+  box-shadow: 8px 8px 0 #000;
+  image-rendering: pixelated;
+  z-index: 5;
+}
+
+.antike-info1 {
+  bottom: 5%;
+}
+
+.antike-info2 {
+   bottom: 20%;
+  left: 70%;
+}
+
+/* timeline */
 .timeline {
-    position: fixed; /* bleibt beim scrollen */ 
-    top: 0; /* oben positioniert*/ 
-    width: 100%; /*gesm. breite */
-    height: 80px;
-    z-index: 1000; /* über alle anderen elemente*/
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    pointer-events: none; /*nicht klickbar*/
-  }
-  /* linie*/
-  .timeline-container {
-    position: absolute;
-    top: 50%;
-    left: 0;
-    right: 0;
-    height: 4px;
-    background-color: #ccc;
-    transform: translateY(-50%);
-    z-index: 0;
-  }
-  /* kreise */
-  .timeline-item {
-    position: relative;
-    width: 15px;
-    height: 15px;
-    background-color: #ccc;
-    border: 2px solid #ccc;
-    border-radius: 50%;
-    z-index: 2;
-    cursor: pointer;
-    pointer-events: all;
-    transition: background-color 0.3s;
-    margin: 0 5vw;
-  }
-  
-  .timeline-item.active {
-      background-color: #ffffff;
-  }
-  /* Text darunter*/
-  .timeline-item .label {
-    position: absolute;
-    top: 25px; /* Abstand zum Punkt */
-    left: 50%;
-    transform: translateX(-50%);
-    font-size: 0.9rem;
-    white-space: nowrap;
-    color: rgba(255, 255, 255, 0.51);
-    pointer-events: none;
-  }
-  
-  .timeline-item.active .label {
-    color: white; /* Aktiv: weiß */
-  }
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.timeline-container {
+  position: absolute;
+  top: 50%;
+  height: 4px;
+  background-color: #ccc;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%);
+}
+
+.timeline-item {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  background-image: url('./images/stone.png');
+  background-color: #ccc;
+  background-size: 50px 50px;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin: 0 5vw;
+  border: none;
+  box-shadow: 3px 4px #444;
+  cursor: pointer;
+  pointer-events: all;
+}
+
+.timeline-item.active {
+  background-color: #fff;
+  width: 50px;
+  height: 50px;
+  background-size: 80px 80px;
+}
+
+.timeline-item .label {
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.7rem;
+  white-space: nowrap;
+  color: rgba(255, 255, 255, 0.51);
+  pointer-events: none;
+  text-align: center;
+}
+
+.timeline-item.active .label {
+  color: white;
+  zoom: 1.3;
+  text-shadow: 1px 2px #444;
+  top: 50px;
+}
+
+/* intro text */
+.intro-text {
+  position: absolute;
+  bottom: 10vh;
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-size: 1.5rem;
+  z-index: 10;
+}
+
+.scroll-down1 {
+  margin-top: 20px;
+  animation: scrollDown1 1.5s ease infinite;
+}
+
+.scroll-down1 i {
+  color: white;
+  font-size: 30px;
+}
+
+@keyframes scrollDown1 {
+  0%   { transform: translateY(-15px); opacity: 0; }
+  50%  { transform: translateY(0);     opacity: 1; }
+  100% { transform: translateY(15px);  opacity: 0; }
+}

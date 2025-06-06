@@ -1,59 +1,163 @@
-<!DOCTYPE html>
-<html lang="en">
+ <!DOCTYPE html>
+<html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Evolution Parallax</title>
 
-    <link rel="stylesheet" href="style.css">
-
-    <title>Document</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
 </head>
 <body>
-    <div class="parallax" id="sky">
-        <img src="./images/cloud.webp" alt="cloud" class="cloud1">
-        <img src="./images/cloud.webp" alt="cloud" class="cloud2">
-        <img src="./images/cloud.webp" alt="cloud" class="cloud3">
-        <img src="./images/cloud.webp" alt="cloud" class="cloud4"> 
+
+  <!-- Himmel -->
+  <div id="sky">
+    <img src="./images/cloud.png" class="cloud1" />
+    <img src="./images/cloud.png" class="cloud2" />
+    <img src="./images/cloud.png" class="cloud3" />
+    <img src="./images/cloud.png" class="cloud4" />
+  </div>
+
+  <!-- Ursprung (Zoom-Section) -->
+  <section class="zoom-section" id="ursprung">
+    <div class="zoom-content">
+      <img src="./images/mountains.png" class="layer jungle-layer-mountains" />
+      <img src="./images/background.png" class="layer jungle-layer-ground" />
+      <img src="./images/bushes.png" class="layer jungle-layer-bushes" />
+      <img src="./images/trees.png" class="layer jungle-layer-trees" />
+      <img src="./images/cave.png" class="layer jungle-layer-cave zoom-target" />
+      <img src="./images/character.png" alt="Character" class="jungle-character" />
+
+      <div class="ursprung-sprechblase">
+        Uga uga! Wir nutzen nur Steine Werkzeuge kennen wir noch nicht.
+      </div>
+
+      <div class="infobox ursprung-info1">
+        <h3>Wie lebten unsere Urahnen?</h3>
+        <ul>
+          <li>Keine Sprache, nur Laute und Gesten.</li>
+          <li>Sie lebten in Höhlen oder unter Bäumen.</li>
+          <li>Zum Jagen und Sammeln wurden einfache Steine benutzt.</li>
+          <li>Feuer, Werkzeuge und Kleidung kamen erst später.</li>
+        </ul>
+      </div>
+
+      <div class="infobox ursprung-info2">
+        <h3>Was änderte sich später?</h3>
+        <p>Die Menschen begannen Werkzeuge zu bauen, Sprache zu entwickeln und Dörfer zu gründen – der Beginn der Zivilisation!</p>
+      </div>
     </div>
-    <div class="container">
-        <div class="parallax" id="description">
-            <div>
-                SCROLL-DOWN
-            </div>
+  </section>
+
+  <!-- Horizontale Scroll-Section -->
+  <div class="horizontal-wrapper">
+    <div class="horizontal-scroll-section">
+
+      <!-- steinzeit -->
+      <section class="horizontal-slide panel" id="steinzeit">
+        <h2>Steinzeit</h2>
+
+            <div class="runner"></div>
+
+            <div class="STP-layer"></div>
+
+            <div class="axt"></div>
+
+            <div class="lagerFeuer"></div>
+
+            <div class="truhe"></div>
+            <div class="transition1"></div>
+
+            <div class="textfeld"></div>
+
+            <div class="textfeld2"></div>
+
+      </section>
+
+      <!-- antike -->
+      <section class="horizontal-slide panel" id="antike">
+        <div class="hintergrund"></div>
+        <div class="vordergrund"></div>
+        <div class="column"></div>
+        <div class="column2"></div>
+
+        <div class="sky-antike">
+          <img src="./images/cloud.png" alt="cloud" class="cloud1">
+          <img src="./images/cloud.png" alt="cloud" class="cloud2">
+          <img src="./images/cloud.png" alt="cloud" class="cloud3">
+          <img src="./images/cloud.png" alt="cloud" class="cloud4">
         </div>
-        <section class="parallax" id="steinzeit">
-            <div class="item"></div>
-        </section>
-        <section class="parallax" id="antike">
-            <div class="item2"></div>
-        </section>
-        <section class="parallax" id="mittelalter">
-            <div class="item3"></div>
-        </section>
-        <section class="parallax" id="industriallisierung">
-            <div class="item4"></div>
-            <!--<img src="./images/train.png" id="train" alt="">-->
-        </section>
-        <section class="parallax" id="20Centuary">
-            <div class="item5"></div>
-        </section>
-        <section class="parallax" id="digitaler Mensch">
-            <div class="item"></div>
-        </section>
-        <section class="parallax" id="zukunft">
-            <div class="item"></div>
-        </section>
+
+        <div class="griechische-figur"></div>
+
+        <div class="antike-sprechblase">
+          Salve! Ich bin ein Römer aus der Antike.
+        </div>
+
+        <div class="infobox antike-info1">
+          <h3>Wie wurde im alten Rom gewählt?</h3>
+          <ul>
+            <li>Nur römische Männer durften wählen.</li>
+            <li>Es gab Versammlungen auf dem Forum Romanum.</li>
+            <li>Gewählt wurde mit kleinen Stimmzetteln – den <strong>tabellae</strong>.</li>
+            <li>Reiche hatten mehr Stimmen als Arme – das war nicht ganz fair.</li>
+          </ul>
+        </div>
+
+        <div class="infobox antike-info2">
+          <h3>Was ist heute anders?</h3>
+          <p>Heute dürfen <strong>alle Menschen</strong> wählen – egal ob Mann oder Frau, arm oder reich. Das ist eine richtige Demokratie!</p>
+        </div>
+      </section>
+
+      <!-- Weitere Epochen -->
+      <section class="horizontal-slide panel" id="mittelalter">
+        <h2>Mittelalter</h2>
+      </section>
+
+      <section class="horizontal-slide panel" id="industrialisierung">
+        <h2>Industrialisierung</h2>
+      </section>
+
+      <section class="horizontal-slide panel" id="20jh">
+        <h2>20. Jahrhundert</h2>
+      </section>
+
+      <section class="horizontal-slide panel" id="heute">
+        <h2>Heute</h2>
+      </section>
+
+      <section class="horizontal-slide panel" id="zukunft">
+        <h2>Zukunft</h2>
+      </section>
     </div>
-</ection>
-<!-- Timline -->
-<div class="timeline">
-  <div class="timeline-container"></div>
+  </div>
+
+  <!-- Timeline -->
+  <div class="timeline">
+    <div class="timeline-container"></div>
     <div class="timeline-item active" data-index="0"><span class="label">Ursprung</span></div>
     <div class="timeline-item" data-index="1"><span class="label">Steinzeit</span></div>
     <div class="timeline-item" data-index="2"><span class="label">Antike</span></div>
     <div class="timeline-item" data-index="3"><span class="label">Mittelalter</span></div>
-</div> 
+    <div class="timeline-item" data-index="4"><span class="label">Industrialisierung</span></div>
+    <div class="timeline-item" data-index="5"><span class="label">20. Jahrhundert</span></div>
+    <div class="timeline-item" data-index="6"><span class="label">Heute</span></div>
+    <div class="timeline-item" data-index="7"><span class="label">Zukunft</span></div>
+  </div>
 
-    <script src="script.js"></script>
+  <!-- Intro -->
+  <div class="intro-text">
+    <p>Reise durch die Zeit beginnt – scroll runter</p>
+    <div class="scroll-down1">
+      <i class="fa fa-angle-down"></i>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
 </body>
 </html>
