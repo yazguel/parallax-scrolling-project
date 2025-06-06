@@ -10,13 +10,6 @@ body{
     height: unset;
 }
 
-.timeline{
-    position: absolute;
-    z-index: 5;
-    top: 15px;
-    left: 40%;
-}
-
 .parallax{
     height: 100vh;
     width: 100%;
@@ -83,91 +76,106 @@ body{
 }
 
 /* horizontale Timeline */
-        .timeline {
-            position: fixed; /* bleibt beim scrollen */
-            top: 0; /* oben positioniert*/
-            width: 100%; /*gesm. breite */
-            height: 80px;
-            z-index: 1000; /* über alle anderen elemente*/
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            pointer-events: none; /*nicht klickbar*/
-        }
+.timeline {
+    position: fixed; /* bleibt beim scrollen */
+    top: 0; /* oben positioniert*/
+    width: 100%; /*gesm. breite */
+    height: 80px;
+    z-index: 1000; /* über alle anderen elemente*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none; /*nicht klickbar*/
+}
 
-        /* linie*/
-        .timeline-container {
-            position: absolute;
-            top: 50%;
-            left: 0;
-            right: 0;
-            height: 4px;
-            background-color: #ccc;
-            transform: translateY(-50%);
-            z-index: 0;
-        }
+/* linie*/
+.timeline-container {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background-color: #ccc;
+    transform: translateY(-50%);
+    z-index: 0;
+}
 
-        /*icon werkzeug*/
-        .timeline-item {
-            position: relative;
-            width: 20px;
-            height: 20px;
-            background-color: #ccc; /* Standardfarbe für die Punkte */
-            z-index: 2;
-            background-size: 50px 50px;
-            background-repeat: no-repeat;
-            background-position: center;
-            cursor: pointer;
-            pointer-events: all;
-            margin: 0 5vw;
-            border: none;
-            box-shadow: 3px 4px #444;
-        }
+/*icon werkzeug*/
+.timeline-item {
+    position: relative;
+    width: 20px;
+    height: 20px;
+    background-color: #ccc; /* Standardfarbe für die Punkte */
+    z-index: 2;
+    background-size: 50px 50px;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+    pointer-events: all;
+    margin: 0 5vw;
+    border: none;
+    box-shadow: 3px 4px #444;
+}
 
-        .timeline-item[data-index="2"] {
-            position: relative;
-            width: 20px;
-            height: 20px;
-            background-image: url('./images/schwert.png'); /* Pfad zum Schwert-Bild */
-            background-color: #ccc; /* Standardfarbe für die Punkte */
-            z-index: 2;
-            background-size: 50px 50px;
-            background-repeat: no-repeat;
-            background-position: center;
-            cursor: pointer;
-            pointer-events: all;
-            margin: 0 5vw;
-            border: none;
-            box-shadow: 3px 4px #444;
-        }
+.timeline-item[data-index="0"] { /* timeline icon für ursprung*/
+}
+.timeline-item[data-index="1"] {/* timeline icon für Steinzeit*/
+}
+.timeline-item[data-index="2"] {
+    position: relative;
+    width: 20px;
+    height: 20px;
+    background-image: url('./images/schwert.png'); /* Pfad zum Schwert-Bild */
+    background-color: #ccc; /* Standardfarbe für die Punkte */
+    z-index: 2;
+    background-size: 50px 50px;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+    pointer-events: all;
+    margin: 0 5vw;
+    border: none;
+    box-shadow: 3px 4px #444;
+}
 
-        .timeline-item.active {
-            background-color: #ffffff;
-            width: 50px; /* Größere Breite für das Schwert */
-            height: 50px;
-            background-size: 80px 80px;
-        }
+.timeline-item[data-index="3"] {/* timeline icon für Mittelalter*/
+}
+.timeline-item[data-index="4"] {/* timeline icon für Industrialisierung*/
+}
+.timeline-item[data-index="5"] {/* timeline icon für 20.jahrh.*/
+}
+.timeline-item[data-index="6"] {/* timeline icon für Heute*/
+}
+.timeline-item[data-index="7"] {/* timeline icon für Zukunft*/
+}
 
-        .timeline-item.active {
-            background-color: #ffffff;
-        }
+.timeline-item.active {
+    background-color: #ffffff;
+    width: 50px; /* Größere Breite für das Schwert */
+    height: 50px;
+    background-size: 80px 80px;
+}
 
-        /* Text darunter*/
-        .timeline-item .label {
-            position: absolute;
-            top: 30px; /* Abstand zum Punkt */
-            left: 50%;
-            transform: translateX(-50%);
-            font-size: 0.7rem;
-            white-space: nowrap;
-            color: rgba(255, 255, 255, 0.51);
-            pointer-events: none;
-            text-align: center;
-        }
+.timeline-item.active {
+    background-color: #ffffff;
+}
 
-        .timeline-item.active .label {
-            color: white; /* Aktiv: weiß */
-            zoom: 1.3; /*timeline zoom */
-            text-shadow: 1px 2px #4444449f;
-            top: 50px;
-        }
+/* Text darunter*/
+.timeline-item .label {
+    position: absolute;
+    top: 30px; /* Abstand zum Punkt */
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.7rem;
+    white-space: nowrap;
+    color: rgba(255, 255, 255, 0.51);
+    pointer-events: none;
+    text-align: center;
+}
+
+.timeline-item.active .label {
+    color: white; /* Aktiv: weiß */
+    zoom: 1.3; /*timeline zoom */
+    text-shadow: 1px 2px #4444449f;
+    top: 50px;
+}
