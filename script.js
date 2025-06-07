@@ -35,6 +35,7 @@ function getScrollAmount() {
 const tween = gsap.to (container, {
                 x: () => `-${getScrollAmount()}px`, //negativ, da nach links verschieben
                 ease: "none",
+                paused: true,
                 scrollTrigger: {
                   trigger: ".Wrapper",
                   //es soll in dem Bereich gescrollt werden
@@ -53,18 +54,23 @@ function getCityScrollAmount() {
   return (stadt.scrollWidth - window.innerWidth);
 }
 
-//Jede Ebene scrollt unterschiedlich schnell
+//Jede Ebene scrollt unterschiedlich schnell: 
+//je kleiner die Zahl, desto kleiner die Verschiebung, desto langsamer
+
+//Array mit selector-Elementen, die jeweils eine eigene Geschwindigkeit haben
 const settings = [
-  {selector: ".z1", speed: 0.1 },
-  {selector: ".z2", speed: 0.25 },
+  {selector: ".z1", speed: 0.1 }, //vgl Verschiebung um -10%
+  {selector: ".z2", speed: 0.3 },
   {selector: ".z3", speed: 0.5 },
   {selector: ".z4", speed: 0.7 },
 ];
 
+//Für jedes Selector-Element mache gsap.to(...)
 settings.forEach(({selector,speed}) => {
-  const element = document.querySelector(selector);
+  const element = document.querySelector(selector); //Element holen
   gsap.to (element, {
-    backgroundPosition: () =>`-${getCityScrollAmount()*speed}px 100%`,
+    //default ist left top. Ich will left bottom also "...% 100%".
+    backgroundPosition: () =>`-${getCityScrollAmount()*speed}px 100%`, 
     ease: "none",
     scrollTrigger: {
       trigger: container,
@@ -142,6 +148,64 @@ settings.forEach(({selector,speed}) => {
 //   }
 // );
 
+
+//=== TIMELINE.AUTO ==========================================
+let timeline = gsap.timeline({});
+
+//Einfahrt-Animation abspielen wenn:
+ScrollTrigger.create({
+  trigger: container,
+  containerAnimation: tween,
+  start: "left left",
+  onEnter: () => gsap.to(".auto", { left: "5vw", duration: 2, ease: "power1.out" }),
+  onLeaveBack: () => gsap.to(".auto", {left: "5vw", duration:0}),
+});
+
+//Auto Spritesheet-Animation
+//startet NACH Einfahren 
+  timeline.to (".auto_spritesheet", {
+    x: "-100%",             //Bild bewegen
+    ease: "steps(20)",      //in 20 Schritten, da 20 Frames
+    scrollTrigger: {
+      trigger: "#container",
+      start: "left left",
+      end: "right+=50 right+=50",
+      containerAnimation: tween,
+      scrub: 1,  
+      toggleActions: "play pause resume reset",
+      id: "auto",
+    }
+  });
+
+  //Ausfahrt-Animation abspielen wenn:
+  ScrollTrigger.create({
+    trigger: container,
+    containerAnimation: tween,
+    start: "right-=50 right",
+    end: "right-=100 right",
+    onEnter: () => gsap.to(".auto", { left: "100vw", duration: 2, ease: "power1.out" }),
+    onLeaveBack: () => gsap.to(".auto", {left: "5vw", duration:2}),
+  });
+
+  
+//Auto korrekt auf der Straße positionieren
+//Man kann auf die einzelnen Eigenschaften width, height, top, left ... zugreifen 
+const straße = stadt.getBoundingClientRect();
+const auto = document.querySelector(".auto");
+
+//Auto höher auf die Straße setzen
+const autoHeight = auto.offsetHeight*0.1;  //relativ zur Bildschirmgröße
+auto.style.bottom = `${window.innerHeight-straße.bottom-autoHeight}px`
+//!!!! hier nochmal ran
+
+//Autogröße an die Fensterbreite anpassen
+auto.style.width = `${straße.width*0.15}px`
+
+
+
+
+
+//=== DEBUG ==========================================
 console.log("container: "+container.scrollWidth);
 console.log("stadt: "+stadt.scrollWidth);
 console.log("skyline: "+skyline.scrollWidth);
@@ -149,4 +213,19 @@ console.log("window: "+window.innerWidth);
 console.log("scroll: "+getScrollAmount());
 console.log("image: "+getImageWidth());
 
-//Syntax: x: ()
+console.log("--------------");
+console.log("straße: "+ straße.top);
+console.log("auto positioniert: "+ auto.offsetWidth);
+
+/* Syntax: Arrow function 
+    alte vs neue Syntax
+    function name() {...} vs const name = () => {...}
+                              ^ Rückgabewert steht rechts nach "=> wert"
+    - BSP. ---------------------------------------------------------
+    ()=> `-${getCityScrollAmount()}px`,
+    ----------------------------------------------------------------
+    ()=> Funktion, die zurück gibt, was rechts steht
+         Dynamischer Wert, sodass die Funktion bei jeder Resize-Aktualisierung aufgerufen wird
+    `...` für eine Zeichenkette
+    $ steht für den Wert, der "hier" eingesetzt werden soll
+*/

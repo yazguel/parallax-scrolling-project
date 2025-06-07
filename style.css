@@ -23,7 +23,6 @@ body {
     height: 100vh;   
 
     image-rendering: pixelated;
-    border: solid 7px chartreuse;
 }
 
 
@@ -33,7 +32,6 @@ body {
     width: 100%; /*!!!muss relativ zur Bildschirmgröße bestimmt werden. skylineWidth = stadtWidth*/
     height: 100vh;
     /*korrekt Breite mit JS berechnen*/
-    border: solid 7px skyblue;
 
     position: absolute; /*nehmen keinen Platz im Layoutfluss ein. Können alos übereinander platziert werden.*/
     bottom: 10%;        /*hochsetzen, wegen der Straße unten*/
@@ -74,8 +72,6 @@ body {
     width: 100%;
     background-position: left bottom;
     background-repeat: repeat-x;
-    
-    border: solid 7px sandybrown;
 }
 
 .z4 {
@@ -83,3 +79,39 @@ body {
     background-size: auto 100%; 	/*fixe Bildhöhe (100%). Bildbreite wird proportional angepasst.*/
     z-index: 4;
 }
+
+
+/*--------Auto---------------------------------------------------*/
+.auto {
+    position: absolute;
+    overflow: hidden;
+    z-index: 6;
+
+    /*width: 356px; und height: 356px;
+    SeitenVerhältnis ist 1:1*/
+    aspect-ratio: 1/1;
+    width: 30vw;
+    height: auto;
+    bottom: 1vh;
+    left: -45vw; /*ganz links. Dann wird es nach rechts*/
+}
+
+.auto_spritesheet {
+    /*width: 7200px;*/
+    width: 2000%;   /*20 Frames*100%*/
+    height: auto;
+    margin: auto;
+
+    position: absolute;
+    z-index: 6;
+    image-rendering: pixelated;
+}
+
+.autoWrapper {
+    position: relative;
+}
+
+/*.animieren {
+    animation: moveSpritesheet 1s steps(9) infinite; //9 Frames, also neun Schritte
+    animation-play-state: paused; Standard pausiert;
+}*/
