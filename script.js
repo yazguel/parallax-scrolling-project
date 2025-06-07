@@ -17,7 +17,7 @@ function getImageWidth() {
   return aktuelleBreite;
 }
 
-stadt.style.width = `${getImageWidth()+window.innerWidth}px`;
+stadt.style.width = `${getImageWidth()}px`;
 skyline.style.width = `${getImageWidth()}px`;
 container.style.width = `${getImageWidth()}px`;
 
@@ -32,107 +32,115 @@ function getScrollAmount() {
 }
 
 
-gsap.to (container, {
-    x: () => `-${getScrollAmount()}px`, //negativ, da nach links verschieben
-  ease: "none",
-  scrollTrigger: {
-    trigger: ".Wrapper",
-    //es soll in dem Bereich gescrollt werden
-    pin: true,
-    scrub: true,
-    start: "top top", //trigger scroller(viewport)
-    end: () => `+=${getScrollAmount()}`,
-    invalidateOnRefresh: true,
-    id: "stadt-scroll",
-  }
-});
+const tween = gsap.to (container, {
+                x: () => `-${getScrollAmount()}px`, //negativ, da nach links verschieben
+                ease: "none",
+                scrollTrigger: {
+                  trigger: ".Wrapper",
+                  //es soll in dem Bereich gescrollt werden
+                  pin: true,
+                  scrub: true,
+                  start: "top top", //trigger scroller(viewport)
+                  end: () => `+=${getScrollAmount()}`,
+                  invalidateOnRefresh: true,
+                  id: "stadt-scroll",
+                }
+            });
 
 
 //=== Parallax Effekt ==========================================
+function getCityScrollAmount() {
+  return (stadt.scrollWidth - window.innerWidth);
+}
+
 //Jede Ebene scrollt unterschiedlich schnell
+const settings = [
+  {selector: ".z1", speed: 0.1 },
+  {selector: ".z2", speed: 0.25 },
+  {selector: ".z3", speed: 0.5 },
+  {selector: ".z4", speed: 0.7 },
+];
 
-//Skyline 
-gsap.fromTo (".z1", //hinten
-        {
-            backgroundPosition: "0% 100%", //default ist left top. Ich will left bottom also 0 100.
-        } , { 
-            backgroundPosition: "-10% 100%", //je kleiner die Zahl, desto kleiner die Verschiebung, desto langsamer
-            ease: "none",
-            scrollTrigger: {
-                trigger: ".z1",
-                start: "top top",
-                end: () => `+=${getScrollAmount()+50}`,
-                scrub: true,
-                id: "z1",
-            }
-        });
-
-gsap.fromTo(".z2", 
-        {
-            backgroundPosition: "0% 100%",
-        } , {
-            backgroundPosition: "-25% 100%",
-            ease: "none",
-            scrollTrigger: {
-                trigger: ".z2",
-                start: "top top",
-                end: () => `+=${getScrollAmount()+50}`,
-                scrub: true,
-                id: "z2",
-            }
-        });
-
-gsap.fromTo(".z3", 
-        {
-            backgroundPosition: "0% 100%",
-        } , {
-            backgroundPosition: "-50% 100%",
-            ease: "none",
-            scrollTrigger: {
-                trigger: ".z3",
-                start: "top top",
-                end: () => `+=${getScrollAmount()+50}`,
-                scrub: true,
-                id: "z3",
-            }
-        });
-
-//Stadtgebäude bewegen sich am schnellsten im Vordergrund 
-gsap.fromTo(".z4",
-  { 
-    backgroundPosition: "0% 100%",
-  } , {
-    backgroundPosition: "-70% 100%",
+settings.forEach(({selector,speed}) => {
+  const element = document.querySelector(selector);
+  gsap.to (element, {
+    backgroundPosition: () =>`-${getCityScrollAmount()*speed}px 100%`,
     ease: "none",
     scrollTrigger: {
-      trigger: ".z4", // wichtig: dieselbe Scrollfläche wie der Container
-      start: "top top",
-      end: () => `+=${getScrollAmount()-window.innerWidth}`,
+      trigger: container,
+      start: "left left",
+      end: "right right",
       scrub: true,
-      id: "stadt-parallax"
+      containerAnimation: tween,
+      invalidateOnRefresh: true,
+      markers: true,
     }
-  }
-);
+  });
+});
 
-// [".z1", ".z2", ".z3", ".z4"].forEach((selector, index) => {
-//   const speedFactor = [100, 75, 50, 50][index]; // passt nicht wirklich
-//   gsap.fromTo(selector,
-//     { backgroundPosition: "0% 100%" },
-//     {
-//       backgroundPosition: `-${speedFactor}% 100%`,
-//       ease: "none",
-//       scrollTrigger: {
-//         trigger: selector,
-//         start: "top top",
-//         end: () => `+=${getScrollAmount()}`, // <-- Einheitlich!
-//         scrub: true,
-//         id: selector,
-//       }
+
+//Skyline 
+// gsap.fromTo (".z1", //hinten
+//         {
+//             backgroundPosition: "0% 100%", //default ist left top. Ich will left bottom also 0 100.
+//         } , { 
+//             backgroundPosition: "-10% 100%", //je kleiner die Zahl, desto kleiner die Verschiebung, desto langsamer
+//             ease: "none",
+//             scrollTrigger: {
+//                 trigger: ".z1",
+//                 start: "top top",
+//                 end: () => `+=${getScrollAmount()+50}`,
+//                 scrub: true,
+//                 id: "z1",
+//             }
+//         });
+
+// gsap.fromTo(".z2", 
+//         {
+//             backgroundPosition: "0% 100%",
+//         } , {
+//             backgroundPosition: "-25% 100%",
+//             ease: "none",
+//             scrollTrigger: {
+//                 trigger: ".z2",
+//                 start: "top top",
+//                 end: () => `+=${getScrollAmount()+50}`,
+//                 scrub: true,
+//                 id: "z2",
+//             }
+//         });
+
+// gsap.fromTo(".z3", 
+//         {
+//             backgroundPosition: "0% 100%",
+//         } , {
+//             backgroundPosition: "-50% 100%",
+//             ease: "none",
+//             scrollTrigger: {
+//                 trigger: ".z3",
+//                 start: "top top",
+//                 end: () => `+=${getScrollAmount()+50}`,
+//                 scrub: true,
+//                 id: "z3",
+//             }
+//         });
+
+// //Stadtgebäude bewegen sich am schnellsten im Vordergrund 
+// gsap.fromTo(".z4",
+//   { 
+//     backgroundPosition: "0% 100%",
+//   } , {
+//     backgroundPosition: "-70% 100%",
+//     ease: "none",
+//     scrollTrigger: {
+//       trigger: ".z4", // wichtig: dieselbe Scrollfläche wie der Container
+//       start: "top top",
+//       end: () => `+=${getScrollAmount()-window.innerWidth}`,
+//       scrub: true,
+//       id: "stadt-parallax"
 //     }
-//   );
-// });
-
-
+//   }
+// );
 
 console.log("container: "+container.scrollWidth);
 console.log("stadt: "+stadt.scrollWidth);
