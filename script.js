@@ -169,7 +169,7 @@ ScrollTrigger.create({
     scrollTrigger: {
       trigger: "#container",
       start: "left left",
-      end: "right+=50 right+=50",
+      end: "right+=500 right",
       containerAnimation: tween,
       scrub: 1,  
       toggleActions: "play pause resume reset",
@@ -183,7 +183,7 @@ ScrollTrigger.create({
     containerAnimation: tween,
     start: "right-=50 right",
     end: "right-=100 right",
-    onEnter: () => gsap.to(".auto", { left: "100vw", duration: 2, ease: "power1.out" }),
+    onEnter: () => gsap.to(".auto", { left: "100vw", duration: 1, ease: "power1.out" }),
     onLeaveBack: () => gsap.to(".auto", {left: "5vw", duration:2}),
   });
 
