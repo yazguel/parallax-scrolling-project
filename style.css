@@ -6,6 +6,7 @@
 }
 
 body {
+    position: relative;
   width: auto;
   height: 100vh; /*voller Bildschirm. 1 Mal, da man nur horizontal scrollt*/ 
   overflow-x: hidden;
@@ -40,9 +41,18 @@ body {
     background-repeat: repeat-x;   
 }
 
-.z0 { /*Hintergrund*/
+.back {
     background-color: rgb(177, 229, 245);
+    height: 60vh;
+    width: auto;
+    left: 0;
+    top: 100px;
     z-index: 0;
+}
+
+.z0 { /*Hintergrund*/
+    background-color: rgba(108, 178, 199, 0.762);
+    z-index: -10;
 }
 
 .z1 { /*hinten*/
@@ -62,6 +72,8 @@ body {
     background-size: auto 50%; /*die Verhältnisse manuell angepasst*/
     z-index: 3;
 }
+
+
 
 
 
@@ -114,4 +126,34 @@ body {
 /*.animieren {
     animation: moveSpritesheet 1s steps(9) infinite; //9 Frames, also neun Schritte
     animation-play-state: paused; Standard pausiert;
+}*/
+
+/*--------Werbesäule---------------------------------------------------
+.werbesäule {
+    position: fixed;
+    border: 10px solid rebeccapurple;
+    z-index: 6000;
+    /*width: 128; und height: 128px;
+    SeitenVerhältnis ist 1:1
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    width: 220px;
+    height: 220px;
+
+    top: 69vw;
+    left: 50vw;
+}*/
+
+/*.werbesäule_spritesheet {
+    width: 6000%;   60 Frames*100%
+    height: auto;
+    margin: auto;
+    z-index: 6000;
+    image-rendering: pixelated;
+}
+
+.werbesäuleWrapper {
+  position: fixed;
+  z-index: 6000;
+ 
 }*/

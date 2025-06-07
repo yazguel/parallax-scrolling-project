@@ -181,8 +181,8 @@ ScrollTrigger.create({
   ScrollTrigger.create({
     trigger: container,
     containerAnimation: tween,
-    start: "right-=50 right",
-    end: "right-=100 right",
+    start: "right right",
+    end: "right right",
     onEnter: () => gsap.to(".auto", { left: "100vw", duration: 1, ease: "power1.out" }),
     onLeaveBack: () => gsap.to(".auto", {left: "5vw", duration:2}),
   });
@@ -201,8 +201,15 @@ auto.style.bottom = `${window.innerHeight-straße.bottom-autoHeight}px`
 //Autogröße an die Fensterbreite anpassen
 auto.style.width = `${straße.width*0.15}px`
 
-
-
+//=== ZOOM ==========================================
+/*ScrollTrigger.create({
+  trigger: container,
+    containerAnimation: tween,
+    start: "left+=100 left",
+    end: "right right",
+    onEnter: () => gsap.to(".a", {backgroundSize: "+=50%", duration:2,}),
+});
+*/
 
 
 //=== DEBUG ==========================================
