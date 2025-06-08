@@ -84,21 +84,28 @@ const auto = document.querySelector("#auto");
 const auto2 = document.querySelector("#auto2");
 const typ = document.querySelector("#typ");
 const zukunft = document.querySelector("#zukunft");
+const auto3 = document.querySelector("#auto3");
+
+const totalVH = 20000;
+const totalDuration = 200; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
+const vhToSec = totalDuration / totalVH;
 
 const tlzukunft = gsap.timeline({
     scrollTrigger: {
       trigger: zukunft,
       start: "top top",
-      end: "+=10000vh", // wie lange der Scrollbereich sein soll
+      end: `+=${totalVH}vh`, // wie lange der Scrollbereich sein soll
       pin: true,
       scrub: true,
       markers: true, // nur zur visuellen Kontrolle
     }
   });
   
-  tlzukunft.to(auto, { left: "-40vw" , duration: 2000 },"+=50vh") 
-          .to(auto2, { right: "-40vw" , duration: 3000 },"+=50vh")
-       .to(hg2, { opacity: 1, duration: 1000 }, "+=200vh") 
-        .to(uni, { opacity: 1, duration: 1000 },"+=400vh");
+  tlzukunft
+  .to(auto, { left: "-40vw", duration: 2000 * vhToSec }, 2200 * vhToSec)
+  .to(auto3, { left: "-40vw", duration: 4000  * vhToSec}, 4320 * vhToSec)
+  .to(auto2, { right: "-40vw", duration: 4500  * vhToSec}, 6140 * vhToSec)
+  .to(hg2, { opacity: 1, duration: 2000  * vhToSec}, 12000 * vhToSec)
+  .to(uni, { opacity: 1, duration: 2000  * vhToSec}, 18000 * vhToSec);
     
 
