@@ -219,11 +219,14 @@ auto.style.width = `${straße.width*0.15}px`
 
 //=== TEXTBOX.ANIMATION ==========================================
 //Größe der Textbox je nach Fenstergröße skalieren
-const box = document.querySelector(".infobox");
+const box = document.querySelectorAll(".infobox");
 const boxWidth = straße.width * 0.25;
 //NUR Schriftgröße proportional zur Box skalieren
 //und nicht die Breite. Sie passt sich automatisch an den Inhalt an :)
-box.style.fontSize = `${boxWidth*0.015}px`;
+box.forEach(box => {
+  box.style.fontSize = `${boxWidth*0.015}px`;
+})
+
 
 
 //Ab hier taucht die nächste Box auf
@@ -231,11 +234,12 @@ box.style.fontSize = `${boxWidth*0.015}px`;
 
 //>>TEXT1
 function getFirstTarget() {
-  const posProzent1 = 200 / straße.width;
+  const posProzent1 = 500 / straße.width;
       const target1 = getCityScrollAmount() * posProzent1;
       return target1;
 }
 
+//Ausblenden
 gsap.to(".box1", {
   opacity: 0,
   scrollTrigger: {
@@ -253,25 +257,95 @@ gsap.to(".box1", {
 
 //>>TEXT2
 function getSecondTarget() {
-  const posProzent2 = 200 / straße.width;
+  const posProzent2 = 600 / straße.width;
       const target2 = getCityScrollAmount() * posProzent2;
       return target2;
 }
+const secondTarget = getSecondTarget();
 
+//Einblenden
+gsap.to(".box2", {
+  opacity: 1,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${secondTarget}px left`,
+    end:() => `+=${secondTarget+150}px left`,
+    invalidateOnRefresh: true,
+  }
+});
+
+//Ausblenden
 gsap.to(".box2", {
   opacity: 0,
   scrollTrigger: {
     trigger: container,
     containerAnimation: scroll,
     scrub: true,
-    start:  () => `+=${getSecondTarget()}px left`,
-    end:() => `+=${getSecondTarget()}+10px left`,
+    start:  () => `+=${secondTarget+150}px left`,
+    end: "right right",
     invalidateOnRefresh: true,
-    markers: true,
-    id: "box",
   }
 });
 
+
+//>>TEXT3
+
+//Einblenden
+gsap.to(".box3", {
+  opacity: 1,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${secondTarget+20}px left`,
+    end:() => `+=${secondTarget+170}px left`,
+    invalidateOnRefresh: true,
+  }
+});
+
+//Ausblenden
+gsap.to(".box3", {
+  opacity: 0,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${secondTarget+170}px left`,
+    end: "right right",
+    invalidateOnRefresh: true,
+  }
+});
+
+
+//>>TEXT4
+
+//Einblenden
+gsap.to(".box4", {
+  opacity: 1,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${secondTarget+40}px left`,
+    end:() => `+=${secondTarget+190}px left`,
+    invalidateOnRefresh: true,
+  }
+});
+
+//Ausblenden
+gsap.to(".box4", {
+  opacity: 0,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${secondTarget+190}px left`,
+    end: "right right",
+    invalidateOnRefresh: true,
+  }
+});
 
 //=== DEBUG ==========================================
 console.log("container: "+container.scrollWidth);
@@ -294,6 +368,7 @@ console.log("Schriftart: "+ boxWidth*0.01);
 console.log("--------------");
 console.log("ScrollBreite der Stadt: "+ getCityScrollAmount());
 console.log("Ziel liegt hier: "+ getFirstTarget());
+console.log("Ziel liegt hier: "+ getSecondTarget());
 
 
 /* Syntax: Arrow function 

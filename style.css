@@ -90,7 +90,7 @@ body {
 }
 
 .z4 {
-    background-image: url('bilder/neueStadtneu.png');
+    background-image: url('bilder/stadt.png');
     background-size: auto 100%; 	/*fixe Bildhöhe (100%). Bildbreite wird proportional angepasst.*/
     z-index: 4;
 }
@@ -179,10 +179,34 @@ body {
   margin-top: -50px;
 }
 
-.box1 {
+.box1 { /*Willkommen*/
     position: absolute;
     left: -100vw;
     bottom: 40vh; 
     opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.box2 { /*Rundfunk*/
+    position: absolute;
+    left: 15vw;
+    bottom: 67vh; 
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.box3 { /*Telefon*/
+    position: absolute;
+    left: 17vw;
+    bottom: 55vh; 
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.box4 { /*Computer*/
+    position: absolute;
+    left: 20vw;
+    bottom: 43vh; 
+    opacity: 0;
     transition: opacity 0.3s ease;
 }
