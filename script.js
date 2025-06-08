@@ -159,11 +159,11 @@ ScrollTrigger.create({  //nicht in der Timeline
   invalidateOnRefresh: true,
   onEnter: () => {
     gsap.to(".auto", {left: "5vw", duration: 2, ease: "power1.out" }); //Auto fährt ein
-    gsap.to(".box1", {left: "15vw", opacity: 1, duration: 2, ease: "power1.out" }); //Text einblenden
+    gsap.to(".box1", {left: "15vw", duration: 2, ease: "power1.out" }); //Text einblenden
   },
   onLeaveBack: () => {
     gsap.to(".auto", {left: "5vw", duration:0});
-    gsap.to(".box1", {left: "15vw", duration:0, opacity: 0});
+    gsap.to(".box1", {left: "15vw"});
   }
 });
 
@@ -193,7 +193,7 @@ ScrollTrigger.create({  //nicht in der Timeline
     invalidateOnRefresh: true,
     onEnter: () => {
       gsap.to(".auto", {left: "100vw", duration: 1, ease: "power1.out" });
-      gsap.to(".box1", {left: "100vw", opacity: 1, duration: 2, ease: "power1.out" });
+      gsap.to(".box1", {left: "100vw", duration: 1, ease: "power1.out" });
     },
     onLeaveBack: () => {
       gsap.to(".auto", {left: "5vw", duration:2});
@@ -216,30 +216,6 @@ auto.style.bottom = `${window.innerHeight-straße.bottom-autoHeight}px`
 auto.style.width = `${straße.width*0.15}px`
 
 
-//=== ZOOM.TIMELINE ==========================================
-//Zoom-Bereich und -Trigger definieren:
-//Die Scroll-Animation soll gestoppt werden, sobald man zoomt.
-// let zoomTL = gsap.timeline({
-//   scrollTrigger: {
-//     trigger: container,
-//     containerAnimation: scroll,
-//     start: "left+=100 left",
-//     end: "left+=200 left",
-//     scrub: true,
-//     invalidateOnRefresh: true,
-//     onEnter: () => scroll.pause(),
-//     //onLeaveBack: () => scroll.play(),
-//     //onEnterBack: () => scroll.pause(),
-//     //onLeave: () => scroll.play(),
-//   }
-// });
-
-// //Zoom-Animation
-// zoomTL.to(".Wrapper", {
-//   scale: 1.5,
-//   ease: "none",
-// },0);
- 
 
 //=== TEXTBOX.ANIMATION ==========================================
 //Größe der Textbox je nach Fenstergröße skalieren
@@ -249,6 +225,52 @@ const boxWidth = straße.width * 0.25;
 //und nicht die Breite. Sie passt sich automatisch an den Inhalt an :)
 box.style.fontSize = `${boxWidth*0.015}px`;
 
+
+//Ab hier taucht die nächste Box auf
+//Das sind die realen Pixelwerte 
+
+//>>TEXT1
+function getFirstTarget() {
+  const posProzent1 = 200 / straße.width;
+      const target1 = getCityScrollAmount() * posProzent1;
+      return target1;
+}
+
+gsap.to(".box1", {
+  opacity: 0,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${getFirstTarget()}px left`,
+    end:() => `+=${getFirstTarget()}+10px left`,
+    invalidateOnRefresh: true,
+    markers: true,
+    id: "box",
+  }
+});
+
+
+//>>TEXT2
+function getSecondTarget() {
+  const posProzent2 = 200 / straße.width;
+      const target2 = getCityScrollAmount() * posProzent2;
+      return target2;
+}
+
+gsap.to(".box2", {
+  opacity: 0,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${getSecondTarget()}px left`,
+    end:() => `+=${getSecondTarget()}+10px left`,
+    invalidateOnRefresh: true,
+    markers: true,
+    id: "box",
+  }
+});
 
 
 //=== DEBUG ==========================================
@@ -268,6 +290,11 @@ console.log("--------------");
 console.log("Breite der Straße: "+ straße.width);
 console.log("Breite der Box: "+ boxWidth);
 console.log("Schriftart: "+ boxWidth*0.01);
+
+console.log("--------------");
+console.log("ScrollBreite der Stadt: "+ getCityScrollAmount());
+console.log("Ziel liegt hier: "+ getFirstTarget());
+
 
 /* Syntax: Arrow function 
     alte vs neue Syntax

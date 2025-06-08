@@ -181,7 +181,8 @@ body {
 
 .box1 {
     position: absolute;
-    left: -45vw;
+    left: -100vw;
     bottom: 40vh; 
-    opacity: 0;
+    opacity: 1;
+    transition: opacity 0.3s ease;
 }
