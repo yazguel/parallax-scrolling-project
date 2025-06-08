@@ -96,7 +96,8 @@ const tlzukunft = gsap.timeline({
     }
   });
   
-  tlzukunft.to(auto, { left: -400 , duration: 3000 },"+=50vh") 
+  tlzukunft.to(auto, { left: "-40vw" , duration: 2000 },"+=50vh") 
+          .to(auto2, { right: "-40vw" , duration: 3000 },"+=50vh")
        .to(hg2, { opacity: 1, duration: 1000 }, "+=200vh") 
         .to(uni, { opacity: 1, duration: 1000 },"+=400vh");
     
