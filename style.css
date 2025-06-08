@@ -1,8 +1,11 @@
+  /* Pixel-Style Schrift */
+    @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');   
+
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box; /*The box-sizing property include the padding and border in an element's total width and height.*/
-    font-family: Verdana, Tahoma, sans-serif;
+    font-family: 'Press Start 2P', cursive;
 }
 
 body {
@@ -157,3 +160,28 @@ body {
   z-index: 6000;
  
 }*/
+
+
+/*--------Infotexte---------------------------------------------------*/
+.infobox {
+  background-color: #fffde7;
+  color: #000;
+  border: 4px solid #333;
+  padding:  0.8rem 0.9rem;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  max-width: 500px;
+  line-height: 1.5;
+  box-shadow: 8px 8px 0 #000;
+  image-rendering: pixelated;
+  z-index: 50;
+  margin-left: 100px;
+  margin-top: -50px;
+}
+
+.box1 {
+    position: absolute;
+    left: -45vw;
+    bottom: 40vh; 
+    opacity: 0;
+}

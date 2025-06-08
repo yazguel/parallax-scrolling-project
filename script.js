@@ -32,7 +32,7 @@ function getScrollAmount() {
 }
 
 
-const tween = gsap.to (container, {
+const scroll = gsap.to (container, {
                 x: () => `-${getScrollAmount()}px`, //negativ, da nach links verschieben
                 ease: "none",
                 paused: true,
@@ -77,7 +77,7 @@ settings.forEach(({selector,speed}) => {
       start: "left left",
       end: "right right",
       scrub: true,
-      containerAnimation: tween,
+      containerAnimation: scroll,
       invalidateOnRefresh: true,
       markers: true,
     }
@@ -149,30 +149,37 @@ settings.forEach(({selector,speed}) => {
 // );
 
 
-//=== TIMELINE.AUTO ==========================================
-let timeline = gsap.timeline({});
+//=== AUTO.ANIMATIION ==========================================
 
 //Einfahrt-Animation abspielen wenn:
-ScrollTrigger.create({
+ScrollTrigger.create({  //nicht in der Timeline
   trigger: container,
-  containerAnimation: tween,
+  containerAnimation: scroll,
   start: "left left",
-  onEnter: () => gsap.to(".auto", { left: "5vw", duration: 2, ease: "power1.out" }),
-  onLeaveBack: () => gsap.to(".auto", {left: "5vw", duration:0}),
+  invalidateOnRefresh: true,
+  onEnter: () => {
+    gsap.to(".auto", {left: "5vw", duration: 2, ease: "power1.out" }); //Auto fährt ein
+    gsap.to(".box1", {left: "15vw", opacity: 1, duration: 2, ease: "power1.out" }); //Text einblenden
+  },
+  onLeaveBack: () => {
+    gsap.to(".auto", {left: "5vw", duration:0});
+    gsap.to(".box1", {left: "15vw", duration:0, opacity: 0});
+  }
 });
 
 //Auto Spritesheet-Animation
 //startet NACH Einfahren 
-  timeline.to (".auto_spritesheet", {
+  gsap.to (".auto_spritesheet", {
     x: "-100%",             //Bild bewegen
     ease: "steps(20)",      //in 20 Schritten, da 20 Frames
     scrollTrigger: {
       trigger: "#container",
       start: "left left",
       end: "right+=500 right",
-      containerAnimation: tween,
+      containerAnimation: scroll,
       scrub: 1,  
       toggleActions: "play pause resume reset",
+      invalidateOnRefresh: true,
       id: "auto",
     }
   });
@@ -180,11 +187,18 @@ ScrollTrigger.create({
   //Ausfahrt-Animation abspielen wenn:
   ScrollTrigger.create({
     trigger: container,
-    containerAnimation: tween,
+    containerAnimation: scroll,
     start: "right right",
     end: "right right",
-    onEnter: () => gsap.to(".auto", { left: "100vw", duration: 1, ease: "power1.out" }),
-    onLeaveBack: () => gsap.to(".auto", {left: "5vw", duration:2}),
+    invalidateOnRefresh: true,
+    onEnter: () => {
+      gsap.to(".auto", {left: "100vw", duration: 1, ease: "power1.out" });
+      gsap.to(".box1", {left: "100vw", opacity: 1, duration: 2, ease: "power1.out" });
+    },
+    onLeaveBack: () => {
+      gsap.to(".auto", {left: "5vw", duration:2});
+      gsap.to(".box1", {left: "15vw", duration:1})
+    }
   });
 
   
@@ -201,15 +215,40 @@ auto.style.bottom = `${window.innerHeight-straße.bottom-autoHeight}px`
 //Autogröße an die Fensterbreite anpassen
 auto.style.width = `${straße.width*0.15}px`
 
-//=== ZOOM ==========================================
-/*ScrollTrigger.create({
-  trigger: container,
-    containerAnimation: tween,
-    start: "left+=100 left",
-    end: "right right",
-    onEnter: () => gsap.to(".a", {backgroundSize: "+=50%", duration:2,}),
-});
-*/
+
+//=== ZOOM.TIMELINE ==========================================
+//Zoom-Bereich und -Trigger definieren:
+//Die Scroll-Animation soll gestoppt werden, sobald man zoomt.
+// let zoomTL = gsap.timeline({
+//   scrollTrigger: {
+//     trigger: container,
+//     containerAnimation: scroll,
+//     start: "left+=100 left",
+//     end: "left+=200 left",
+//     scrub: true,
+//     invalidateOnRefresh: true,
+//     onEnter: () => scroll.pause(),
+//     //onLeaveBack: () => scroll.play(),
+//     //onEnterBack: () => scroll.pause(),
+//     //onLeave: () => scroll.play(),
+//   }
+// });
+
+// //Zoom-Animation
+// zoomTL.to(".Wrapper", {
+//   scale: 1.5,
+//   ease: "none",
+// },0);
+ 
+
+//=== TEXTBOX.ANIMATION ==========================================
+//Größe der Textbox je nach Fenstergröße skalieren
+const box = document.querySelector(".infobox");
+const boxWidth = straße.width * 0.25;
+//NUR Schriftgröße proportional zur Box skalieren
+//und nicht die Breite. Sie passt sich automatisch an den Inhalt an :)
+box.style.fontSize = `${boxWidth*0.015}px`;
+
 
 
 //=== DEBUG ==========================================
@@ -221,8 +260,14 @@ console.log("scroll: "+getScrollAmount());
 console.log("image: "+getImageWidth());
 
 console.log("--------------");
-console.log("straße: "+ straße.top);
+console.log("straßetop: "+ straße.top);
+console.log("straßebottom: "+ straße.bottom);
 console.log("auto positioniert: "+ auto.offsetWidth);
+
+console.log("--------------");
+console.log("Breite der Straße: "+ straße.width);
+console.log("Breite der Box: "+ boxWidth);
+console.log("Schriftart: "+ boxWidth*0.01);
 
 /* Syntax: Arrow function 
     alte vs neue Syntax
@@ -236,3 +281,7 @@ console.log("auto positioniert: "+ auto.offsetWidth);
     `...` für eine Zeichenkette
     $ steht für den Wert, der "hier" eingesetzt werden soll
 */
+
+/*Timeline: 
+  - scrollabhängige Animationen mit scrub gehören nicht(!) in die Timeline
+  - sie kann man stoppen und fortsetzen */
