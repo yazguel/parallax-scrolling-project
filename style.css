@@ -308,6 +308,20 @@ body {
     right: 28vw; 
     top: 19vh;
 }
+#rom {
+     width: 100vw;
+    height: 100vh;
+    background-size: 45vw 90vh;
+    background-image: url("images/yazguel.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 501;
+    position: absolute;
+    right: -17.5vw; 
+    top: 15vh;
+    opacity: 0;
+}
 #stuhl {
     top: 0;
     left: 0;
@@ -398,6 +412,11 @@ body {
 #lasse{
     left: 13.5%;
   bottom: 61.5%;
+  opacity: 0;
+}
+#yazguel{
+    left: 64.5%;
+  bottom: 65.5%;
   opacity: 0;
 }
 
