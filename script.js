@@ -91,6 +91,7 @@ const sb3 = document.querySelector("#sb3");
 const sb4 = document.querySelector("#sb4");
 const sb5 = document.querySelector("#sb5");
 const sb6 = document.querySelector("#sb6");
+const stuhl = document.querySelector("#stuhl");
 
 const totalVH = 40000;
 const totalDuration = 400; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
@@ -124,6 +125,8 @@ const tlzukunft = gsap.timeline({
   .to(hg2, { opacity: 1, duration: 1500  * vhToSec}, 28000 * vhToSec)
    .to(sb6, { opacity: 1, duration: 1000  * vhToSec}, 30000 * vhToSec)
    .to(sb6, { opacity: 0, duration: 800  * vhToSec}, 34500 * vhToSec)
-  .to(uni, { opacity: 1, duration: 2000  * vhToSec}, 35500 * vhToSec);
+  .to(uni, { opacity: 1, duration: 2000  * vhToSec}, 35500 * vhToSec)
+  .to(stuhl, { opacity: 1, duration: 2000  * vhToSec}, 35500 * vhToSec)
+  .to(typ, { top:"21vh",right:"33vw", duration: 2000  * vhToSec}, 35500 * vhToSec);
     
 

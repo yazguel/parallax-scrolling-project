@@ -308,6 +308,20 @@ body {
     right: 28vw; 
     top: 19vh;
 }
+#stuhl {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url("images/stuhl_uni.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 501;
+    opacity: 0;
+    position: absolute;
+}
 .pixel-sprechblase {
   position: absolute;
   left: 23%;
