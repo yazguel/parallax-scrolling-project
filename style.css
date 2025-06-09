@@ -322,3 +322,16 @@ body {
   z-index: 501;
 }
 
+.pixel-sprechblase::after {
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  left: 30px;
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-top: 20px solid #ffffff;
+  z-index: 3;
+}
+
