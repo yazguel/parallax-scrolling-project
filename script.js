@@ -193,11 +193,11 @@ ScrollTrigger.create({  //nicht in der Timeline
     invalidateOnRefresh: true,
     onEnter: () => {
       gsap.to(".auto", {left: "100vw", duration: 1, ease: "power1.out" });
-      gsap.to(".box1", {left: "100vw", duration: 1, ease: "power1.out" });
+      gsap.to(".box8", {left: "100vw", duration: 1, ease: "power1.out" });
     },
     onLeaveBack: () => {
       gsap.to(".auto", {left: "5vw", duration:2});
-      gsap.to(".box1", {left: "15vw", duration:1})
+      gsap.to(".box8", {left: "15vw", duration:1})
     }
   });
 
@@ -247,7 +247,7 @@ gsap.to(".box1", {
     containerAnimation: scroll,
     scrub: true,
     start:  () => `+=${getFirstTarget()}px left`,
-    end:() => `+=${getFirstTarget()}+10px left`,
+    end:() => `+=${getFirstTarget()}px left`,
     invalidateOnRefresh: true,
     markers: true,
     id: "box",
@@ -271,7 +271,7 @@ gsap.to(".box2", {
     containerAnimation: scroll,
     scrub: true,
     start:  () => `+=${secondTarget}px left`,
-    end:() => `+=${secondTarget+150}px left`,
+    end:() => `+=${secondTarget+125}px left`,
     invalidateOnRefresh: true,
   }
 });
@@ -283,7 +283,7 @@ gsap.to(".box2", {
     trigger: container,
     containerAnimation: scroll,
     scrub: true,
-    start:  () => `+=${secondTarget+150}px left`,
+    start:  () => `+=${secondTarget+125}px left`,
     end: "right right",
     invalidateOnRefresh: true,
   }
@@ -300,7 +300,7 @@ gsap.to(".box3", {
     containerAnimation: scroll,
     scrub: true,
     start:  () => `+=${secondTarget+20}px left`,
-    end:() => `+=${secondTarget+170}px left`,
+    end:() => `+=${secondTarget+145}px left`,
     invalidateOnRefresh: true,
   }
 });
@@ -312,7 +312,7 @@ gsap.to(".box3", {
     trigger: container,
     containerAnimation: scroll,
     scrub: true,
-    start:  () => `+=${secondTarget+170}px left`,
+    start:  () => `+=${secondTarget+145}px left`,
     end: "right right",
     invalidateOnRefresh: true,
   }
@@ -329,7 +329,7 @@ gsap.to(".box4", {
     containerAnimation: scroll,
     scrub: true,
     start:  () => `+=${secondTarget+40}px left`,
-    end:() => `+=${secondTarget+190}px left`,
+    end:() => `+=${secondTarget+165}px left`,
     invalidateOnRefresh: true,
   }
 });
@@ -341,11 +341,145 @@ gsap.to(".box4", {
     trigger: container,
     containerAnimation: scroll,
     scrub: true,
-    start:  () => `+=${secondTarget+190}px left`,
+    start:  () => `+=${secondTarget+165}px left`,
     end: "right right",
     invalidateOnRefresh: true,
   }
 });
+
+
+//>>TEXT5
+function getFifthTarget() {
+  const posProzent1 = 1200 / straße.width;
+      const target1 = getCityScrollAmount() * posProzent1;
+      return target1;
+}
+const fifthTarget = getFifthTarget();
+
+//Einblenden
+gsap.to(".box5", {
+  opacity: 1,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${fifthTarget}px left`,
+    end:() => `+=${fifthTarget+105}px left`,
+    invalidateOnRefresh: true,
+  }
+});
+
+//Ausblenden
+gsap.to(".box5", {
+  opacity: 0,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${fifthTarget+105}px left`,
+    end: "right right",
+    invalidateOnRefresh: true,
+  }
+});
+
+
+//>>TEXT6
+
+//Einblenden
+gsap.to(".box6", {
+  opacity: 1,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${fifthTarget+20}px left`,
+    end:() => `+=${fifthTarget+125}px left`,
+    invalidateOnRefresh: true,
+  }
+});
+
+//Ausblenden
+gsap.to(".box6", {
+  opacity: 0,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${fifthTarget+125}px left`,
+    end: "right right",
+    invalidateOnRefresh: true,
+  }
+});
+
+
+//>>TEXT7
+function getSeventhTarget() {
+  const posProzent1 = 1700 / straße.width;
+      const target1 = getCityScrollAmount() * posProzent1;
+      return target1;
+}
+const seventhTarget = getSeventhTarget();
+
+//Einblenden
+gsap.to(".box7", {
+  opacity: 1,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${seventhTarget}px left`,
+    end:() => `+=${seventhTarget+125}px left`,
+    invalidateOnRefresh: true,
+  }
+});
+
+//Ausblenden
+gsap.to(".box7", {
+  opacity: 0,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${seventhTarget+125}px left`,
+    end: "right right",
+    invalidateOnRefresh: true,
+  }
+});
+
+
+//>>TEXT8
+function getLastTarget() {
+  const posProzent1 = 2100 / straße.width;
+      const target1 = getCityScrollAmount() * posProzent1;
+      return target1;
+}
+const lastTarget = getLastTarget();
+
+//Einblenden
+gsap.to(".box8", {
+  opacity: 1,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${lastTarget}px left`,
+    end:() => `+=${lastTarget+150}px left`,
+    invalidateOnRefresh: true,
+  }
+});
+
+// //Ausblenden
+// gsap.to(".box8", {
+//   opacity: 0,
+//   scrollTrigger: {
+//     trigger: container,
+//     containerAnimation: scroll,
+//     scrub: true,
+//     start:  () => `+=${lastTarget+150}px left`,
+//     end: "right right",
+//     invalidateOnRefresh: true,
+//   }
+// });
 
 //=== DEBUG ==========================================
 console.log("container: "+container.scrollWidth);

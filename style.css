@@ -210,3 +210,39 @@ body {
     opacity: 0;
     transition: opacity 0.3s ease;
 }
+
+.box5 { /*Internet*/
+    position: absolute;
+    left: 18vw;
+    bottom: 60vh; 
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.box6 { /*APARNET*/
+    position: absolute;
+    left: 20vw;
+    bottom: 41vh; 
+    max-width: 400px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.box7 { /*WWW*/
+    position: absolute;
+    left: 20vw;
+    bottom: 41vh;
+    max-width: 400px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.box8 { /*Ende*/
+    position: absolute;
+    left: 15vw;
+    bottom: 40vh; 
+    max-width: 400px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    width: 400px;
+}
