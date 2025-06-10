@@ -44,13 +44,13 @@ function getIndustrieScrollAmount() {
 
 const settings = [
   { selector: "#ebene1", speed: -1},
-  { selector: "#ebene2", speed: -1.1189},
+  { selector: "#ebene2", speed: -0.995},
   { selector: "#ebene3", speed: 0},
   { selector: "#ebene4", speed: 0},
   { selector: "#ebene5", speed: 0 },
   { selector: "#ebene6", speed: 0 },
-  { selector: "#ebene7", speed: -1.1189},
-  { selector: "#ebene8", speed: -1.1189},
+  { selector: "#ebene7", speed: -0.995},
+  { selector: "#ebene8", speed: -0.995},
   { selector: "#ebene9", speed: 0 },
 ];
 
@@ -62,7 +62,7 @@ settings.forEach(({ selector, speed }) => {
     scrollTrigger: {
         trigger: "#trigger",
         start: "left right",
-        end: "right #trigger",
+        end: "right left",
         scrub: true,
         containerAnimation: tween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
         invalidateOnRefresh: true,
@@ -129,39 +129,42 @@ gsap.to(".ebene", {
     }
 });
 */
+const sb1 = document.querySelector("#sb1"); // Ersetze "#sb1" mit dem korrekten Selektor für sb1
+const sb2 = document.querySelector("#sb2");
+const sb3 = document.querySelector("#sb3");
+const sb4 = document.querySelector("#sb4");
+const sb5 = document.querySelector("#sb5");
+const sb6 = document.querySelector("#sb6");
+const sb7 = document.querySelector("#sb7");
+const totalVH = 40000;
+const totalDuration = 400;
+const vhToSec = totalDuration / totalVH;
 
-gsap.registerPlugin(ScrollTrigger);
-
-// Alle Sprechblasen initial ausblenden
-for (let i = 1; i <= 7; i++) {
-  gsap.set(`#sprechblase_${i}`, { autoAlpha: 0 });
-}
-
-// Konfiguration: Scroll-Bereiche für jede Sprechblase (horizontal, in px)
-const sprechblasenConfig = [
-  { id: "#sprechblase_1", start: 1000, end: 1600 },
-  { id: "#sprechblase_2", start: 1600, end: 2200 },
-  { id: "#sprechblase_3", start: 2200, end: 2800 },
-  { id: "#sprechblase_4", start: 2800, end: 3400 },
-  { id: "#sprechblase_5", start: 3400, end: 4000 },
-  { id: "#sprechblase_6", start: 4000, end: 4600 },
-  { id: "#sprechblase_7", start: 4600, end: 5200 }
-];
-
-// ScrollTrigger für jede Sprechblase erstellen
-sprechblasenConfig.forEach(({ id, start, end }) => {
-  gsap.to(id, {
+const tlmittelalter = gsap.timeline({
     scrollTrigger: {
-      trigger: ".erasWrapper",
-      start: `${start}px center`,
-    end: `${end}px center`,
+      trigger:'#trigger',
+      start: 'left right',
+      end:'right left',
+      pin: true,
       scrub: true,
+      markers: true,
       containerAnimation: tween,
-      markers: false, // markers: true für Debug
-    },
-    autoAlpha: 1,
-    ease: "none"
-  });
+    }
 });
 
+tlmittelalter
+.to(sb1, {opacity: 1, duration: 10 * vhToSec}, 1 * vhToSec)
+.to(sb1, {opacity: 0, duration: 5 * vhToSec}, 51 * vhToSec)
+.to(sb2, {opacity: 1, duration: 10 * vhToSec}, 51 * vhToSec)
+.to(sb2, {opacity: 0, duration: 5 * vhToSec}, 101 * vhToSec)
+.to(sb3, {opacity: 1, duration: 10 * vhToSec}, 101 * vhToSec)
+.to(sb3, {opacity: 0, duration: 5 * vhToSec}, 151 * vhToSec)
+.to(sb4, {opacity: 1, duration: 10 * vhToSec}, 151 * vhToSec)
+.to(sb4, {opacity: 0, duration: 5 * vhToSec}, 201 * vhToSec)
+.to(sb5, {opacity: 1, duration: 10 * vhToSec}, 201 * vhToSec)
+.to(sb5, {opacity: 0, duration: 5 * vhToSec}, 251 * vhToSec)
+.to(sb6, {opacity: 1, duration: 10 * vhToSec}, 251 * vhToSec)
+.to(sb6, {opacity: 0, duration: 5 * vhToSec}, 301 * vhToSec)
+.to(sb7, {opacity: 1, duration: 10 * vhToSec}, 301 * vhToSec)
+.to(sb7, {opacity: 0, duration: 5 * vhToSec}, 351 * vhToSec);
 

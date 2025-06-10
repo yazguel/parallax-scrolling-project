@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap'); 
 /* Allgemeines Styling */
 body {
     margin: 0;
@@ -45,13 +46,12 @@ body {
     white-space: nowrap;
     margin: 0;
     flex-shrink: 0;
-    border: 10px solid black;
     height: 100%;
 }
 
 #mittelalter {
     position: relative;
-    width: 500vw;
+    width: 800vw;
     height: 100%;
     border: none;
     overflow: hidden;
@@ -73,18 +73,18 @@ body {
     background-size: auto 100%;
     border: none;
     z-index: 1;
-    width: 500vw;
+    width: 800vw;
 }
 
 #ebene2 {
     background-image: url("./images/mittelaltermark_pixelart_final.png");
     background-repeat: no-repeat;
     background-position: left bottom;
-    background-size: 20% 100%;
+    background-size: 13% 100%;
     border: none;
     z-index: 2;
     right: 10px;
-    width: 500vw;
+    width: 800vw;
 }
 
 #ebene3 {
@@ -132,7 +132,7 @@ body {
     border: none;
     z-index: 9;
     left: 300px;
-    width: 500vw;
+    width: 780vw;
 }
 
 #ebene8 {
@@ -144,7 +144,7 @@ body {
     top: 28px;
     z-index: 8;
     left: 600px;
-    width: 500vw;
+    width: 751vw;
 }
 
 #charecter {
@@ -165,8 +165,9 @@ body {
     z-index: 9;
     position: absolute;
     left: 1280px;
-    width: 5100px;
+    width: 7659px;
     top: 0;
+    opacity: 0;
 }
 /* horizontale Timeline */
 .timeline {
@@ -269,7 +270,7 @@ body {
   border-left: 15px solid transparent;
   border-right: 15px solid transparent;
   border-top: 20px solid #ffffff;
-  z-index: 10;
+  z-index: 99;
 }
 
 .pixel-sprechblase_m::before {
@@ -282,7 +283,7 @@ body {
   border-left: 16px solid transparent;
   border-right: 16px solid transparent;
   border-top: 24px solid #000000;
-  z-index: 10;
+  z-index: 99;
 }
 
 /*Dreieck unten*/
@@ -325,7 +326,7 @@ body {
   border-left: 15px solid transparent;
   border-right: 15px solid transparent;
   border-top: 20px solid #ffffff;
-  z-index: 10;
+  z-index: 99;
 }
 
 .pixel-sprechblase_c::before {
@@ -338,7 +339,7 @@ body {
   border-left: 16px solid transparent;
   border-right: 16px solid transparent;
   border-top: 24px solid #000000;
-  z-index: 10;
+  z-index: 99;
 }
 
 /*Dreieck unten*/
@@ -352,9 +353,54 @@ body {
   border: 25px solid transparent;
   border-top-color: white;
 }
-/*
-.pixel-sprechblase_m,
-.pixel-sprechblase_c {
-  opacity: 0;
-  visibility: hidden;
+
+.pixel-sprechblase {
+  position: absolute;
+  left: 23%;
+  bottom: 65%;
+  background: #ffffff;
+  border: 4px solid #000000;
+  padding: 20px 15px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 17px;
+  color: #000;
+  max-width: 300px;
+  image-rendering: pixelated;
+  box-shadow: 5px 5px 0px #000000;
+  z-index: 501;
 }
+
+.pixel-sprechblase::after {
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  left: 30px;
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-top: 20px solid #ffffff;
+  z-index: 3;
+}
+#sb1{
+    opacity: 0;
+}
+#sb2{
+    opacity: 0;
+}
+#sb3{
+    opacity: 0;
+}
+#sb4{
+    opacity: 0;
+}
+#sb5{
+    opacity: 0;
+}
+#sb6{
+    opacity: 0;
+}
+#sb7{
+  opacity: 0;
+}
+
