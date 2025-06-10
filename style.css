@@ -1,0 +1,583 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    font-family: 'Press Start 2P', cursive;
+    overflow-x: hidden;
+    background: skyblue;
+}
+
+/* Himmel */
+#sky {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    background: skyblue;
+}
+
+#sky img {
+    position: absolute;
+    width: 200px;
+    opacity: 0.8;
+    animation: float 10s linear infinite;
+}
+
+.cloud1 { top: 10%; left: 10%; }
+.cloud2 { top: 20%; left: 40%; }
+.cloud3 { top: 30%; left: 70%; }
+.cloud4 { top: 15%; left: 80%; }
+
+@keyframes float {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(200px); }
+}
+
+/* Zoom Content */
+.zoom-section {
+    position: relative;
+    height: 100vh;
+}
+
+
+.layer {
+    position: absolute;
+    top: 55%;
+    left: 0;
+    width: 100vw;
+    transform: translateY(-50%);
+    pointer-events: none;
+    image-rendering: pixelated;
+}
+
+.jungle-character {
+    position: absolute;
+    bottom: -30px;
+    left: 51%;
+    transform: translateX(-50%);
+    width: 400px;
+    max-width: 50vw;
+    z-index: 5; /* Höher als .zoom-target und trees */
+    pointer-events: none;
+}
+.char2 {
+    position: absolute;
+    bottom: -30px;
+    left: 51%;
+    transform: translateX(-50%);
+    width: 400px;
+    max-width: 50vw;
+    z-index: 5; /* Höher als .zoom-target und trees */
+    pointer-events: none;
+}
+
+.char3 {
+    position: absolute;
+    bottom: -30px;
+    left: 51%;
+    transform: translateX(-50%);
+    width: 400px;
+    max-width: 50vw;
+    z-index: 5; /* Höher als .zoom-target und trees */
+    pointer-events: none;
+}
+
+
+.jungle-layer-trees {
+    z-index: 1; /* niedriger */
+}
+
+.jungle-layer-cave {
+    z-index: 2; /* höher, also sichtbar VOR trees */
+}
+
+
+/* Horizontaler Bereich */
+.horizontal-wrapper {
+    height: 100vh;
+    background: #2596be;
+    overflow: hidden;
+}
+
+.horizontal-scroll-section {
+    display: flex;
+    height: 100%;
+    width: 700vw;
+}
+
+.horizontal-slide {
+    width: 100vw;
+    height: 100vh;
+    flex-shrink: 0;
+    background: lightgray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
+
+/* Intro */
+.intro-text {
+    position: absolute;
+    bottom: 10vh;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 1.5rem;
+    z-index: 10;
+}
+
+.scroll-down1 {
+    margin-top: 20px;
+    animation: scrollDown1 1.5s ease infinite;
+}
+
+.scroll-down1 i {
+    color: white;
+    font-size: 30px;
+}
+
+@keyframes scrollDown1 {
+    0% { transform: translateY(-15px); opacity: 0; }
+    50% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(15px); opacity: 0; }
+}
+
+/* Timeline */
+.timeline {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 80px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.timeline-container {
+    position: absolute;
+    top: 50%;
+    height: 4px;
+    background-color: #ccc;
+    left: 0;
+    right: 0;
+    transform: translateY(-50%);
+}
+
+/*icon werkzeug*/
+.timeline-item {
+    position: relative;
+    width: 20px;
+    height: 20px;
+    background-image: url('./images/stone.png'); /* Pfad zum Stein-Bild */
+    background-color: #ccc; /* Standardfarbe für die Punkte */
+    z-index: 2;
+    background-size: 50px 50px;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+    pointer-events: all;
+    margin: 0 5vw;
+    border: none;
+    box-shadow: 3px 4px #444;
+}
+
+.timeline-item.active {
+    background-color: #ffffff;
+    width: 50px;
+    height: 50px;
+    background-size: 80px 80px;
+}
+
+.timeline-item.active {
+    background-color: #ffffff;
+}
+
+
+/* Text darunter*/
+.timeline-item .label {
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.7rem;
+    white-space: nowrap;
+    color: rgba(255, 255, 255, 0.51);
+    pointer-events: none;
+    text-align: center;
+}
+
+.timeline-item.active .label {
+    color: white;
+    zoom: 1.3; /*timeline zoom */
+    text-shadow: 1px 2px #4444449f;
+    top: 50px;
+}
+
+.ursprung-sprechblase {
+    position: absolute;
+    left: 50%;
+    bottom: 45%;
+    transform: translateX(-50%);
+    background: #ffffff;
+    border: 4px solid #000000;
+    padding: 20px 15px;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 12px;
+    color: #000;
+    max-width: 300px;
+    image-rendering: pixelated;
+    box-shadow: 5px 5px 0px #000000;
+    z-index: 3;
+}
+
+.ursprung-sprechblase::after {
+    content: "";
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-top: 20px solid #ffffff;
+    z-index: 3;
+}
+
+.ursprung-sprechblase::before {
+    content: "";
+    position: absolute;
+    bottom: -24px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 16px solid transparent;
+    border-right: 16px solid transparent;
+    border-top: 24px solid #000000;
+    z-index: 2;
+}
+
+.ursprung-info1 {
+    position: absolute;
+    bottom: 10%;
+    left: 10%;
+    background-color: white;
+    color: #000;
+    border: 4px solid #333;
+    padding: 0.8rem 0.9rem;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+    max-width: 300px;
+    line-height: 1.5;
+    box-shadow: 8px 8px 0 #000;
+    image-rendering: pixelated;
+    z-index: 10;
+    opacity: 1;
+}
+
+.ursprung-info2 {
+    position: absolute;
+    bottom: 30%;
+    left: 65%;
+    background-color: white;
+    color: #000;
+    border: 4px solid #333;
+    padding: 0.8rem 0.9rem;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+    max-width: 300px;
+    line-height: 1.5;
+    box-shadow: 8px 8px 0 #000;
+    image-rendering: pixelated;
+    z-index: 10;
+    opacity: 1;
+}
+
+
+/* -----------------------------------Steinzeit----------------------------- */
+#steinzeit{  background-image: url(bilder/back3.png) ; background-size: 17%;}
+#steinzeit{
+    width: 600vh;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.STP-layer {
+    position: absolute;
+    top: -64%; left: 0; right: -70%; bottom: 0;
+    background-image: url('bilder/o.png');
+    background-repeat: repeat-x;
+    background-size: auto 30%;
+    background-position: left center;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.runner {
+    position: absolute;
+    bottom: 1%;
+    left: -10%;
+    width: 500px;
+    height: 500px;
+    background: url('bilder/figur.png') no-repeat center/contain;
+    pointer-events: none;
+    z-index: 10;
+}
+
+/* Axt im Steinzeit-Panel */
+#steinzeit .axt {
+    position: absolute;
+    bottom: -50px;
+    left: 20%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 200px;
+    background: url('bilder/axt.png') no-repeat center/contain;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 3;
+}
+
+
+
+#steinzeit .truhe {
+    position: absolute;
+    bottom: 80px;
+    left: 17.5%;
+    width: 400px;
+    height: 400px;
+    background: url('bilder/truhe.png') no-repeat center/contain;
+    z-index: 2;
+
+}
+#steinzeit .textfeld {
+    position: absolute;
+    bottom: 400px;
+    left: 25%;
+    width: 700px;
+    height: 700px;
+    background: url('bilder/textfeld.png') no-repeat center/contain;
+    z-index: 4;
+
+
+}
+
+#steinzeit .lagerFeuer {
+    position: absolute;
+    bottom: 70px;
+    left: 46%;
+    width: 350px;
+    height: 350px;
+    background: url('bilder/feuer.png') no-repeat center/contain;
+
+
+}
+
+#steinzeit .textfeld2{
+    position: absolute;
+    bottom: 400px;
+    left: 50%;
+    width: 900px;
+    height: 900px;
+    background: url('bilder/textfeld2.png') no-repeat center/contain;
+    z-index: 4;
+
+}
+
+.transition1{
+    position: absolute;
+    top: 50%; right: -33%;
+    width: 300vh;            /* gewünschte Grafikgröße */
+    height: 300vh;
+    background: url('bilder/uhr.png') center/contain no-repeat;
+    opacity: 0;
+    transform: translate(-50%, -50%) ;
+    pointer-events: none;
+    z-index: 10;
+    overflow: auto;
+}
+
+/* -----------------------------------Steinzeit----------------------------- */
+
+
+
+
+
+
+
+
+@media screen and (max-width: 2023px) {
+    /* -----------------------------------Steinzeit----------------------------- */
+  .runner {
+    position: absolute;
+    bottom: -1%;
+    left: -10%;
+    width: 500px;
+    height: 500px;
+    background: url('bilder/figur.png') no-repeat center/contain;
+    pointer-events: none;
+    z-index: 10;
+  }
+
+  #steinzeit{  background-image: url(bilder/back3.png) ; background-size: 15%;}
+
+  #steinzeit{
+
+    width: 700vh;
+    position: relative;
+    overflow: hidden;
+  }
+  #steinzeit .axt{
+    position: absolute;
+    bottom: 60px;
+    left: 24%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 200px;
+    background: url('bilder/axt.png') no-repeat center/contain;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 3;
+  }
+  #steinzeit .truhe {
+    position: absolute;
+    bottom: 50px;
+    left: 20%;
+    width: 400px;
+    height: 400px;
+    background: url('bilder/truhe.png') no-repeat center/contain;
+    z-index: 2;
+
+  }
+
+  #steinzeit .lagerFeuer {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    width: 350px;
+    height: 350px;
+    background: url('bilder/feuer.png') no-repeat center/contain;
+
+
+  }
+
+  #steinzeit .textfeld2{
+    position: absolute;
+    bottom: 20%;
+    left: 55%;
+    width: 800px;
+    height: 800px;
+    background: url('bilder/textfeld2.png') no-repeat center/contain;
+    z-index: 4;
+
+  }
+    .transition1{
+        position: absolute;
+        top: 50%; right: -28%;
+        width: 300vh;            /* gewünschte Grafikgröße */
+        height: 300vh;
+        background: url('bilder/uhr2.gif') center/contain no-repeat;
+        opacity: 0;
+        transform: translate(-50%, -50%) ;
+        pointer-events: none;
+        z-index: 10;
+        overflow: auto;
+    }
+    /* -----------------------------------Steinzeit----------------------------- */
+
+}
+
+
+
+
+@media screen and (max-width: 3700px) {
+    /* -----------------------------------Steinzeit----------------------------- */
+    .runner {
+        position: absolute;
+        bottom: -1%;
+        left: -10%;
+        width: 500px;
+        height: 500px;
+        background: url('bilder/figur.png') no-repeat center/contain;
+        pointer-events: none;
+        z-index: 10;
+    }
+
+    #steinzeit{  background-image: url(bilder/back3.png) ; background-size: 15%;}
+
+    #steinzeit{
+
+        width: 700vh;
+        position: relative;
+        overflow: hidden;
+    }
+    #steinzeit .axt{
+        position: absolute;
+        bottom: 60px;
+        left: 24%;
+        transform: translateX(-50%);
+        width: 200px;
+        height: 200px;
+        background: url('bilder/axt.png') no-repeat center/contain;
+        opacity: 0;
+        pointer-events: none;
+        z-index: 3;
+    }
+    #steinzeit .truhe {
+        position: absolute;
+        bottom: 50px;
+        left: 20%;
+        width: 400px;
+        height: 400px;
+        background: url('bilder/truhe.png') no-repeat center/contain;
+        z-index: 2;
+
+    }
+
+    #steinzeit .lagerFeuer {
+        position: absolute;
+        bottom: 25px;
+        left: 50%;
+        width: 350px;
+        height: 350px;
+        background: url('bilder/feuer.png') no-repeat center/contain;
+
+
+    }
+
+    #steinzeit .textfeld2{
+        position: absolute;
+        bottom: 20%;
+        left: 55%;
+        width: 800px;
+        height: 800px;
+        background: url('bilder/textfeld2.png') no-repeat center/contain;
+        z-index: 4;
+
+    }
+    .transition1{
+        position: absolute;
+        top: 50%; right: -28%;
+        width: 300vh;            /* gewünschte Grafikgröße */
+        height: 300vh;
+        background: url('bilder/uhr2.gif') center/contain no-repeat;
+        opacity: 0;
+        transform: translate(-50%, -50%) ;
+        pointer-events: none;
+        z-index: 10;
+        overflow: auto;
+    }
+    /* -----------------------------------Steinzeit----------------------------- */
+
+
+}
+
+
+
+
+
