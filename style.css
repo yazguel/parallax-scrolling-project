@@ -150,6 +150,15 @@ body {
 }
 
 #lok {
+    background-image: url("images/Lok_gif_version1.gif");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: auto 100%;
+    border: none;
+    z-index: 9;
+}
+/*
+#lok {
   position: fixed;
   height: 100%;
   width: 100%;
@@ -163,3 +172,12 @@ body {
   opacity: 0;
   
 }
+*/
+
+/*
+#lokGif img {
+    z-index: 20;
+    height: 100%;
+    position: absolute;
+}
+*/

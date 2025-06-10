@@ -71,6 +71,40 @@ settings.forEach(({ selector, speed }) => {
   });
 }); 
 
+//Lok
+const lok = document.querySelector("#lok");
+gsap.to(lok, {
+    backgroundPosition: () => `${getIndustrieScrollAmount() * -1.5}px bottom`,
+    ease: "none",
+    scrollTrigger: {
+        trigger: "#industrialisierung",
+        start: "left left",
+        end: "right left",
+        scrub: true,
+        containerAnimation: tween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
+        invalidateOnRefresh: true,
+        markers: true
+    }
+  });
+
+/*Lok*/
+/*
+const lok1 = document.querySelector("#lokGif");
+gsap.to(lok1, {
+  x: () => `${getIndustrieScrollAmount() * 1}`,
+  ease: "none",
+  scrollTrigger: {
+      trigger: "#industrialisierung",
+      start: "left left",
+      end: "right left",
+      scrub: true,
+      containerAnimation: tween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
+      invalidateOnRefresh: true,
+      markers: true
+  }
+}); 
+*/
+
 /*  
   gsap.to(el, {
     x: () => getIndustrieScrollAmount() * speed,
@@ -131,6 +165,7 @@ gsap.to(".ebene", {
 */
 
 //Lok
+/*
 const lok = document.querySelector("#lok");
 
 ScrollTrigger.create({
@@ -144,3 +179,4 @@ ScrollTrigger.create({
     onLeaveBack: () => lok.style.opacity = 0,
     markers: true
 });
+*/
