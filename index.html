@@ -1,14 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Evolution Parallax</title>
 
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <title>Document</title>
 </head>
 <body>
+
+  <!-- Himmel -->
+  <div id="sky">
+    <img src="./images/cloud.png" class="cloud1" />
+    <img src="./images/cloud.png" class="cloud2" />
+    <img src="./images/cloud.png" class="cloud3" />
+    <img src="./images/cloud.png" class="cloud4" />
+  </div>
+
+  <!-- Zoom-Abschnitt -->
+  <section class="zoom-section">
+    <div class="zoom-content">
+      <img src="./images/mountains.png" class="layer jungle-layer-mountains" />
+      <img src="./images/background.png" class="layer jungle-layer-ground" />
+      <img src="./images/bushes.png" class="layer jungle-layer-bushes" />
+      <img src="./images/trees.png" class="layer jungle-layer-trees" />
+      <img src="./images/cave.png" class="layer jungle-layer-cave zoom-target" />
+      <img src="./images/character.png" class="jungle-character char1" />
+      <img src="./images/character_tool.png" class="jungle-character char3" style="opacity: 0" />
+      <img src="./images/character_stone.png" class="jungle-character char2" style="opacity: 0" />
+
+
+      <div class="ursprung-sprechblase">
+      </div>
+
+      <div class="infobox ursprung-info1">
+        <h3>Wie lebten unsere Urahnen?</h3>
+        <ul>
+          <li>Keine Sprache, nur Laute und Gesten.</li>
+          <li>Sie lebten in Höhlen oder unter Bäumen.</li>
+          <li>Zum Jagen und Sammeln wurden einfache Steine benutzt.</li>
+          <li>Feuer, Werkzeuge und Kleidung kamen erst später.</li>
+        </ul>
+      </div>
+
+      <div class="infobox ursprung-info2">
+        <h3>Was änderte sich später?</h3>
+        <p>Die Menschen begannen Werkzeuge zu bauen, Sprache zu entwickeln und Dörfer zu gründen – Wie es dazu kam, erklären wir dir jetzt!</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Horizontale Scroll-Section -->
+  <div class="horizontal-wrapper">
+    <div class="horizontal-scroll-section">
+      <section class="horizontal-slide panel" id="steinzeit">Steinzeit</section>
+      <section class="horizontal-slide panel" id="antike">Antike</section>
+      <section class="horizontal-slide panel" id="mittelalter">Mittelalter</section>
+      <section class="horizontal-slide panel" id="Industrialisierung">Industrialisierung</section>
+      <section class="horizontal-slide panel" id="20jahrhundert">20. Jahrhundert</section>
+      <section class="horizontal-slide panel" id="heute">Heute</section>
+      <section class="horizontal-slide panel" id="zukunft">Zukunft</section>
 
 <!-- Himmel -->
 <div id="sky">
@@ -47,6 +106,11 @@
         </div>
 
     </div>
+  </div>
+
+  <!-- Timeline -->
+  <div class="timeline">
+    <div class="timeline-container"></div>
 </section>
 
 <!-- Timeline -->
@@ -107,7 +171,21 @@
 
 
 
+    <div class="timeline-item" data-index="4"><span class="label">Industrialisierung</span></div>
+    <div class="timeline-item" data-index="5"><span class="label">20. Jahrhundert</span></div>
+    <div class="timeline-item" data-index="6"><span class="label">Heute</span></div>
+    <div class="timeline-item" data-index="7"><span class="label">Zukunft</span></div>
+  </div>
 
+  <!-- Intro -->
+  <div class="intro-text">
+    <p>Reise durch die Zeit beginnt – scroll runter</p>
+    <div class="scroll-down1">
+      <i class="fa fa-angle-down"></i>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
