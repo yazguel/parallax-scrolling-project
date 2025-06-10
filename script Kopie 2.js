@@ -1,7 +1,7 @@
 
 
 gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
-
+//--------------------------Ursprung--------------------------------
 window.addEventListener("DOMContentLoaded", () => {
     // Himmel bewegt sich nach oben
     gsap.to("#sky", {
@@ -43,6 +43,8 @@ window.addEventListener("DOMContentLoaded", () => {
             scrub: true
         }
     });
+
+//--------------------------Ursprung--------------------------------
 
 
     // horizontale scroll-logik vorbereiten
@@ -95,6 +97,7 @@ window.addEventListener("DOMContentLoaded", () => {
 
 
 
+//----------------------------Steinzeit anfang----------------------------------
 
 //Parallax Layer
 const layer = document.querySelector('#steinzeit .STP-layer');
@@ -276,7 +279,7 @@ ScrollTrigger.create({
         ease: 'power1.in'
     })
 });
-
+//---------------------------Steinzeit ende ------------------------------
 
     // Spacer unten
     const spacer = document.createElement("div");
