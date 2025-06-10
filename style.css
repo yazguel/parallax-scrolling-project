@@ -385,7 +385,19 @@ body, html {
 
 
 @media screen and (max-width: 2023px) {
-    #steinzeit{  background-image: url(bilder/back3.png) ; background-size: 15%;}
+  .runner {
+    position: absolute;
+    bottom: -1%;
+    left: -10%;
+    width: 500px;
+    height: 500px;
+    background: url('bilder/figur.png') no-repeat center/contain;
+    pointer-events: none;
+    z-index: 10;
+  }
+
+  #steinzeit{  background-image: url(bilder/back3.png) ; background-size: 15%;}
+
   #steinzeit{
 
     width: 700vh;
@@ -428,7 +440,7 @@ body, html {
 
   #steinzeit .textfeld2{
     position: absolute;
-    bottom: 30%;
+    bottom: 20%;
     left: 55%;
     width: 800px;
     height: 800px;
@@ -441,7 +453,88 @@ body, html {
         top: 50%; right: -28%;
         width: 300vh;            /* gewünschte Grafikgröße */
         height: 300vh;
-        background: url('bilder/uhr.png') center/contain no-repeat;
+        background: url('bilder/uhr2.gif') center/contain no-repeat;
+        opacity: 0;
+        transform: translate(-50%, -50%) ;
+        pointer-events: none;
+        z-index: 10;
+        overflow: auto;
+    }
+
+
+}
+
+
+@media screen and (max-width: 3700px) {
+    .runner {
+        position: absolute;
+        bottom: -1%;
+        left: -10%;
+        width: 500px;
+        height: 500px;
+        background: url('bilder/figur.png') no-repeat center/contain;
+        pointer-events: none;
+        z-index: 10;
+    }
+
+    #steinzeit{  background-image: url(bilder/back3.png) ; background-size: 15%;}
+
+    #steinzeit{
+
+        width: 700vh;
+        position: relative;
+        overflow: hidden;
+    }
+    #steinzeit .axt{
+        position: absolute;
+        bottom: 60px;
+        left: 24%;
+        transform: translateX(-50%);
+        width: 200px;
+        height: 200px;
+        background: url('bilder/axt.png') no-repeat center/contain;
+        opacity: 0;
+        pointer-events: none;
+        z-index: 3;
+    }
+    #steinzeit .truhe {
+        position: absolute;
+        bottom: 50px;
+        left: 20%;
+        width: 400px;
+        height: 400px;
+        background: url('bilder/truhe.png') no-repeat center/contain;
+        z-index: 2;
+
+    }
+
+    #steinzeit .lagerFeuer {
+        position: absolute;
+        bottom: 25px;
+        left: 50%;
+        width: 350px;
+        height: 350px;
+        background: url('bilder/feuer.png') no-repeat center/contain;
+
+
+    }
+
+    #steinzeit .textfeld2{
+        position: absolute;
+        bottom: 20%;
+        left: 55%;
+        width: 800px;
+        height: 800px;
+        background: url('bilder/textfeld2.png') no-repeat center/contain;
+        z-index: 4;
+
+    }
+    .transition1{
+        position: absolute;
+        top: 50%; right: -28%;
+        width: 300vh;            /* gewünschte Grafikgröße */
+        height: 300vh;
+        background: url('bilder/uhr2.gif') center/contain no-repeat;
         opacity: 0;
         transform: translate(-50%, -50%) ;
         pointer-events: none;
