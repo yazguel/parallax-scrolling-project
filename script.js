@@ -45,28 +45,37 @@ window.addEventListener("DOMContentLoaded", () => {
     });
 
 
-    // Horizontal Scroll
+    // horizontale scroll-logik vorbereiten
     const horizontalSection = document.querySelector(".horizontal-scroll-section");
+    // alle slides (also epochen) in ein array holen
     const slides = document.querySelectorAll(".horizontal-slide");
+    // gesamter scrollweg berechnen: (anzahl - 1) * bildschirmbreite
     const totalScroll = window.innerWidth * (slides.length - 1);
 
-    const horiz = gsap.to(horizontalSection, {
-        x: `-${totalScroll}px`,
-        ease: "none",
+    // animiere die horizontale bewegung beim scrollen
+    gsap.to(horizontalSection, {
+        x: `-${totalScroll}px`,            // bewege container nach links
+        ease: "none",                      // keine easing kurve
         scrollTrigger: {
-            trigger: ".horizontal-scroll-section",
-            start: "top top",
-            end: `+=${totalScroll}`,
-            scrub: true,
-            pin: true,
+            trigger: ".horizontal-wrapper",  // startet wenn horizontale section beginnt
+            start: "top top",                // oben im viewport
+            end: `+=${totalScroll}`,         // so lang wie gesamter scrollbereich
+            scrub: true,                     // bewegt sich mit dem scrollen
+            pin: true,                       // fixiert den bereich beim scrollen
+
+            // aktualisiert den aktiven punkt in der timeline
             onUpdate: self => {
+                // berechne, welcher slide gerade aktiv ist basierend auf scrollfortschritt
                 const index = Math.round(self.progress * (slides.length - 1));
+                // für jeden punkt in der timeline:
                 document.querySelectorAll(".timeline-item").forEach((el, i) => {
+                    // setze die klasse "active", wenn aktueller index übereinstimmt
                     el.classList.toggle("active", i === index);
                 });
             }
         }
     });
+
 
     // Scroll zu Abschnitt bei Klick auf Timeline
     document.querySelectorAll(".timeline-item").forEach(item => {
