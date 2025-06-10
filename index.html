@@ -29,13 +29,15 @@
       <img src="./images/bushes.png" class="layer jungle-layer-bushes" />
       <img src="./images/trees.png" class="layer jungle-layer-trees" />
       <img src="./images/cave.png" class="layer jungle-layer-cave zoom-target" />
-      <img src="./images/character.png" alt="Character" class="jungle-character" />
+      <img src="./images/character.png" class="jungle-character char1" />
+      <img src="./images/character_tool.png" class="jungle-character char3" style="opacity: 0" />
+      <img src="./images/character_stone.png" class="jungle-character char2" style="opacity: 0" />
 
-      <div class="pixel-sprechblase">
-        Uga uga! Wir nutzen nur Steine Werkzeuge kennen wir noch nicht.
+
+      <div class="ursprung-sprechblase">
       </div>
 
-      <div class="infobox info1">
+      <div class="infobox ursprung-info1">
         <h3>Wie lebten unsere Urahnen?</h3>
         <ul>
           <li>Keine Sprache, nur Laute und Gesten.</li>
@@ -45,9 +47,9 @@
         </ul>
       </div>
 
-      <div class="infobox info2">
+      <div class="infobox ursprung-info2">
         <h3>Was änderte sich später?</h3>
-        <p>Die Menschen begannen Werkzeuge zu bauen, Sprache zu entwickeln und Dörfer zu gründen – der Beginn der Zivilisation!</p>
+        <p>Die Menschen begannen Werkzeuge zu bauen, Sprache zu entwickeln und Dörfer zu gründen – Wie es dazu kam, erklären wir dir jetzt!</p>
       </div>
 
     </div>
@@ -57,12 +59,12 @@
   <div class="horizontal-wrapper">
     <div class="horizontal-scroll-section">
       <section class="horizontal-slide panel" id="steinzeit">Steinzeit</section>
-      <section class="horizontal-slide panel">Antike</section>
-      <section class="horizontal-slide panel">Mittelalter</section>
-      <section class="horizontal-slide panel">Industrialisierung</section>
-      <section class="horizontal-slide panel">20. Jahrhundert</section>
-      <section class="horizontal-slide panel">Heute</section>
-      <section class="horizontal-slide panel">Zukunft</section>
+      <section class="horizontal-slide panel" id="antike">Antike</section>
+      <section class="horizontal-slide panel" id="mittelalter">Mittelalter</section>
+      <section class="horizontal-slide panel" id="Industrialisierung">Industrialisierung</section>
+      <section class="horizontal-slide panel" id="20jahrhundert">20. Jahrhundert</section>
+      <section class="horizontal-slide panel" id="heute">Heute</section>
+      <section class="horizontal-slide panel" id="zukunft">Zukunft</section>
     </div>
   </div>
 
@@ -87,95 +89,6 @@
     </div>
   </div>
 
-  <script>
-    gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
-
-    window.addEventListener("DOMContentLoaded", () => {
-      // Himmel bewegt sich nach oben
-      gsap.to("#sky", {
-        scrollTrigger: {
-          trigger: "#sky",
-          start: "top top",
-          end: "bottom top",
-          scrub: true,
-          pin: true
-        },
-        y: "-100vh"
-      });
-
-      // Zoom auf Höhle
-      gsap.to(".zoom-target", {
-      scale: 4,
-      x: 300,     // weiter nach rechts
-      y: -150,    // nach oben verschieben (negativer Wert!)
-      transformOrigin: "center center",
-      ease: "power2.out",
-      scrollTrigger: {
-        trigger: ".zoom-section",
-        start: "top+=150 top",
-        end: "+=1000",
-        scrub: true,
-        pin: true,
-        anticipatePin: 1
-      }
-    });
-
-    // Elemente am Ende des Zooms ausblenden
-      gsap.to([".jungle-character", ".pixel-sprechblase", ".info1", ".info2"], {
-        opacity: 0,
-        ease: "power2.out",
-        scrollTrigger: {
-          trigger: ".zoom-section",
-          start: "center center", // << früherer Startpunkt
-          end: "bottom top",
-          scrub: true
-        }
-      });
-
-
-      // Horizontal Scroll
-      const horizontalSection = document.querySelector(".horizontal-scroll-section");
-      const slides = document.querySelectorAll(".horizontal-slide");
-      const totalScroll = window.innerWidth * (slides.length - 1);
-
-      gsap.to(horizontalSection, {
-        x: `-${totalScroll}px`,
-        ease: "none",
-        scrollTrigger: {
-          trigger: ".horizontal-wrapper",
-          start: "top top",
-          end: `+=${totalScroll}`,
-          scrub: true,
-          pin: true,
-          onUpdate: self => {
-            const index = Math.round(self.progress * (slides.length - 1));
-            document.querySelectorAll(".timeline-item").forEach((el, i) => {
-              el.classList.toggle("active", i === index);
-            });
-          }
-        }
-      });
-
-      // Scroll zu Abschnitt bei Klick auf Timeline
-      document.querySelectorAll(".timeline-item").forEach(item => {
-        item.addEventListener("click", () => {
-          const index = parseInt(item.dataset.index);
-          const panelWidth = window.innerWidth;
-          const scrollTo = document.querySelector(".horizontal-wrapper").offsetTop + index * panelWidth;
-
-          gsap.to(window, {
-            scrollTo: scrollTo,
-            duration: 1.2,
-            ease: "power2.inOut"
-          });
-        });
-      });
-
-      // Spacer unten
-      const spacer = document.createElement("div");
-      spacer.style.height = `${totalScroll + 1500}px`;
-      document.body.appendChild(spacer);
-    });
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
