@@ -1,5 +1,4 @@
 
-
 gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 //--------------------------Ursprung--------------------------------
 window.addEventListener("DOMContentLoaded", () => {
