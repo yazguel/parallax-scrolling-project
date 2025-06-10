@@ -44,7 +44,7 @@ function getIndustrieScrollAmount() {
 
 const settings = [
   { selector: "#ebene1", speed: 0 },
-  { selector: "#ebene2", speed: 0.3 },
+  { selector: "#ebene2", speed: -0.5 },
   { selector: "#ebene3", speed: 0.1 },
   { selector: "#ebene4", speed: 0.5 },
   { selector: "#ebene5", speed: 0.8 },
