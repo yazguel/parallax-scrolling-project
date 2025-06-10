@@ -263,6 +263,7 @@ function getSecondTarget() {
 }
 const secondTarget = getSecondTarget();
 
+
 //Einblenden
 gsap.to(".box2", {
   opacity: 1,
