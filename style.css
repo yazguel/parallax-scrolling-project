@@ -9,7 +9,7 @@
 }
 
 body {
-    position: relative;
+  position: relative;
   width: auto;
   height: 100vh; /*voller Bildschirm. 1 Mal, da man nur horizontal scrollt*/ 
   overflow-x: hidden;
@@ -351,7 +351,7 @@ body {
 .box7 { /*WWW*/
     position: absolute;
     left: 20vw;
-    bottom: 41vh;
+    bottom: 51vh;
     max-width: 400px;
     opacity: 0;
     transition: opacity 0.3s ease;
@@ -367,3 +367,47 @@ body {
     width: 400px;
 }
 
+.box9 { /*WWW*/
+    position: absolute;
+    left: 15vw;
+    bottom: 40vh;
+    max-width: 400px;
+    opacity: 0;
+}
+
+/*--------PopUp---------------------------------------------------*/
+.popup {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /*zentrieren*/
+  background: white;
+  padding: 1em;
+  padding-left: 1.7em;
+  border: 2px solid black;
+  z-index: 999;
+
+  aspect-ratio: 1/1;
+  width: 60vw;
+  height: auto;
+  overflow: auto;
+}
+
+.popup img {
+  width: 100%;
+}
+
+#closePopup {
+  position: absolute;
+  left: 2.5em;
+  top: 1.5em;
+  aspect-ratio: 1/1;
+  width: 6.7vw;
+  height: auto;
+  background-color: rgb(220, 84, 84);
+}
+
+#openPopup {
+  z-index: 99;
+}

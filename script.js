@@ -470,6 +470,35 @@ gsap.to(".box7", {
 });
 
 
+//>>TEXT9
+
+//Einblenden
+gsap.to(".box9", {
+  opacity: 1,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${seventhTarget}px left`,
+    end:() => `+=${seventhTarget+125}px left`,
+    invalidateOnRefresh: true,
+  }
+});
+
+//Ausblenden
+gsap.to(".box9", {
+  opacity: 0,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start:  () => `+=${seventhTarget+125}px left`,
+    end: "right right",
+    invalidateOnRefresh: true,
+  }
+});
+
+
 //>>TEXT8
 function getLastTarget() {
   const posProzent1 = 2100 / straße.width;
@@ -503,6 +532,32 @@ gsap.to(".box8", {
 //     invalidateOnRefresh: true,
 //   }
 // });
+
+
+//=== POPUP ==========================================
+//Wenn man auf die box9 klickt, dann wird das Fenster sichtbar.
+document.getElementById("openPopup").addEventListener("click", () => {
+  document.getElementById("popup").style.display = "block";
+});
+
+//Wenn man auf den Button klickt, dann wird das Fenster geschlossen.
+document.getElementById("closePopup").addEventListener("click", () => {
+  document.getElementById("popup").style.display = "none";
+});
+
+//Fenster skalieren
+const img = document.querySelector(".popup");
+const button = document.getElementById("closePopup");
+
+if(window.innerWidth > 1000) {
+  img.style.width = `${window.innerWidth * 0.3}px`;
+  button.style.width = `${window.innerWidth * 0.03}px`;
+} else {
+  img.style.width = `${window.innerWidth * 0.6}px`;
+}
+
+
+
 
 //=== DEBUG ==========================================
 console.log("container: "+container.scrollWidth);
@@ -538,6 +593,8 @@ console.log("--------------");
 console.log("Relative Zielposition von der ersten Box:" + getFirstTarget());
 console.log("Relative Zielposition:" + stadt.getBoundingClientRect().width);
 
+console.log("--------------");
+console.log("Popup:" + document.getElementById("openPopup"));
 
 
 
