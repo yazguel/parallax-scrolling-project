@@ -522,3 +522,9 @@ console.log("Ziel liegt hier: "+ getSecondTarget());
 /*Timeline: 
   - scrollabhängige Animationen mit scrub gehören nicht(!) in die Timeline
   - sie kann man stoppen und fortsetzen */
+
+/* - Größe skalieren
+
+30min vorstellung 
+orientierurung an doku 
+ziel, projektmanangement, bibliothek + gründe, grafik, welche tools wurden verwendet, */
