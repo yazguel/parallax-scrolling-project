@@ -477,3 +477,21 @@
         .cloud2 {top: 15%; left: -65%; width: 100px;}
         .cloud3 {top: 30%; left: -54%; width: 150px;}
         .cloud4 {top: 24%; left: -83%; width: 150px;}/*das erste links*/
+
+        /* responsive */
+        @media (max-width: 768px) {
+    .infobox {
+        width: 80vw; /* Breiter auf kleineren Bildschirmen */
+        left: 10vw; /* Zentrierter */
+        font-size: 0.9rem;
+    }
+    .pixel-sprechblase {
+        top: 55%; /* Position anpassen */
+        font-size: 0.8rem;
+    }
+        /* ... weitere Anpassungen für andere Elemente im Antike-Panel */
+    }
+
+    @media (max-width: 480px) {
+        /* Noch kleinere Anpassungen für sehr kleine Handys */
+    }
