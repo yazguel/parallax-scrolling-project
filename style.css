@@ -1,144 +1,162 @@
-  /* Pixel-Style Schrift */
-    @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');   
-    
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
+ /* Pixel-Style Schrift */
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 
-    body, html {
-      margin: 0;
-      padding: 0;
-      height: 100%;
-      font-family: 'Press Start 2P', cursive;
-    }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-    /* Abschnitt 1 – Grauer vertikaler Bereich */
-    .section-vertical {
-      height: 100vh;
-      background: #676666;
-      position: relative; /* wichtig für das Platzieren der intro-text */
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Press Start 2P', cursive;
+            scroll-behavior: smooth;
+        }
 
-    /* Abschnitt 2 – Horizontal Scroll */
-    .horizontal-wrapper {
-      height: 100vh;
-      background: #2596be;
-      overflow: hidden;
-      position: relative;
-    }
+        /* Abschnitt 1 – Grauer vertikaler Bereich */
+        .section-vertical {
+            height: 100vh;
+            background: #676666;
+            position: relative; /* wichtig für das Platzieren des intro-text */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
 
-    .horizontal-content {
-      display: flex;
-      height: 100%;
-      width: 200vw; /* 4 Seitenbreiten lang */
-    }
+        /* Abschnitt 2 – Horizontal Scroll */
+        .horizontal-wrapper {
+            height: 100vh;
+            background: #4a75a1;
+            overflow: hidden;
+            position: relative;
+        }
 
-    .panel {
-      flex: 0 0 100vw;
-      width: 100vw;
-      height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 3rem;
-      color: white;
-    }
+        .horizontal-content {
+            position: relative;
+            display: flex;
+            flex-direction: row;
+            height: 100%;
+            width: 1600vw; /* 8 Epochen à 200vw */
+        }
 
-    /* Intro-Textbereich */
-    .intro-text {
-        position: absolute;
-        bottom: 10vh;
-        width: 100%;
-        text-align: center;
-        color: white;
-        font-size: 1.5rem;
-        font-family: 'Press Start 2P', cursive;
-    }
+        .layer {
+            width: 200vw; /* Jede Epoche ist 2 Bildschirmbreiten breit */
+            display: flex; /* Panels nebeneinander anordnen */
+        }
 
-.intro-section {
-  height: 100vh;
-  background-color: #444; /* grau */
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  position: relative;
-}
+        .panel {
+            flex: 0 0 100vw;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: white;
+            /* Added for visual distinction for testing */
+            border-right: 2px dashed rgba(255, 255, 255, 0.5);
+        }
+
+        /* Intro-Textbereich */
+        .intro-text {
+            position: absolute;
+            bottom: 10vh;
+            width: 100%;
+            text-align: center;
+            color: white;
+            font-size: 1.5rem;
+            font-family: 'Press Start 2P', cursive;
+        }
+
+        .intro-section {
+            height: 100vh;
+            background-color: #444; /* grau */
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            position: relative;
+        }
 
 
-/* Scroll Animation 1 intro */
-.scroll-down1 {
-  width: 50px;
-  height: 50px;
-  font-size: 30px;
-  overflow: hidden;
-  cursor: default;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 1.5rem auto 0 auto;
-  margin-top: 50px;
-}
+        /* Scroll Animation 1 intro */
+        .scroll-down1 {
+            width: 50px;
+            height: 50px;
+            font-size: 30px;
+            overflow: hidden;
+            cursor: default;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 1.5rem auto 0 auto;
+            margin-top: 50px;
+        }
 
-.scroll-down1 i {
-  color: rgb(255, 255, 255);
-  animation: scrollDown1 1.5s ease infinite;
-}
+        .scroll-down1 i {
+            color: rgb(255, 255, 255);
+            animation: scrollDown1 1.5s ease infinite;
+        }
 
-@keyframes scrollDown1 {
-  0%   { transform: translateY(-15px); opacity: 0; }
-  50%  { transform: translateY(0px);  opacity: 1; }
-  100% { transform: translateY(15px); opacity: 0; }
-}
+        @keyframes scrollDown1 {
+            0% {
+                transform: translateY(-15px);
+                opacity: 0;
+            }
+            50% {
+                transform: translateY(0px);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(15px);
+                opacity: 0;
+            }
+        }
 
-/* horizontale Timeline */
-.timeline {
-  position: fixed; /* bleibt beim scrollen */ 
-  top: 0; /* oben positioniert*/ 
-  width: 100%; /*gesm. breite */
-  height: 80px;
-  z-index: 1000; /* über alle anderen elemente*/
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  pointer-events: none; /*nicht klickbar*/
-}
-/* linie*/
-.timeline-container {
-  position: absolute;
-  top: 50%;
-  left: 0;
-  right: 0;
-  height: 4px;
-  background-color: #ccc;
-  transform: translateY(-50%);
-  z-index: 0;
-}
+        /* horizontale Timeline */
+        .timeline {
+            position: fixed; /* bleibt beim scrollen */
+            top: 0; /* oben positioniert*/
+            width: 100%; /*gesm. breite */
+            height: 80px;
+            z-index: 1000; /* über alle anderen elemente*/
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            pointer-events: none; /*nicht klickbar*/
+        }
 
-/*icon werkzeug*/
-.timeline-item {
-  position: relative;
-  width: 20px;
-  height: 20px;
-  background-image: url('./images/schwert.png'); /* Pfad zum Schwert-Bild */
-  background-color: #ccc; /* Standardfarbe für die Punkte */
-  z-index: 2;
-  background-size: 50px 50px;
-  background-repeat: no-repeat;
-  background-position: center;
-  cursor: pointer;
-  pointer-events: all;
-  margin: 0 5vw;
-  border: none; 
-  box-shadow: 3px 4px #444;
-}
-/* timeline icon für antike*/ 
-.timeline-item[data-index="2"] {
+        /* linie*/
+        .timeline-container {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background-color: #ccc;
+            transform: translateY(-50%);
+            z-index: 0;
+        }
+
+        /*icon werkzeug*/
+        .timeline-item {
+            position: relative;
+            width: 20px;
+            height: 20px;
+            background-color: #ccc; /* Standardfarbe für die Punkte */
+            z-index: 2;
+            background-size: 50px 50px;
+            background-repeat: no-repeat;
+            background-position: center;
+            cursor: pointer;
+            pointer-events: all;
+            margin: 0 5vw;
+            border: none;
+            box-shadow: 3px 4px #444;
+        }
+
+        .timeline-item[data-index="2"] {
             position: relative;
             width: 20px;
             height: 20px;
@@ -155,275 +173,320 @@
             box-shadow: 3px 4px #444;
         }
 
-.timeline-item[data-index="0"] { /* timeline icon für ursprung*/
-}
-.timeline-item[data-index="1"] {/* timeline icon für Steinzeit*/
-}
-.timeline-item[data-index="3"] {/* timeline icon für Mittelalter*/
-}
-.timeline-item[data-index="4"] {/* timeline icon für Industrialisierung*/
-}
-.timeline-item[data-index="5"] {/* timeline icon für 20.jahrh.*/
-}
-.timeline-item[data-index="6"] {/* timeline icon für Heute*/
-}
-.timeline-item[data-index="7"] {/* timeline icon für Zukunft*/
-}
+        .timeline-item.active {
+            background-color: #ffffff;
+            width: 50px; /* Größere Breite für das Schwert */
+            height: 50px;
+            background-size: 80px 80px;
+        }
 
+        .timeline-item.active {
+            background-color: #ffffff;
+        }
 
+        /* Text darunter*/
+        .timeline-item .label {
+            position: absolute;
+            top: 30px; /* Abstand zum Punkt */
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 0.7rem;
+            white-space: nowrap;
+            color: rgba(255, 255, 255, 0.51);
+            pointer-events: none;
+            text-align: center;
+        }
 
+        .timeline-item.active .label {
+            color: white; /* Aktiv: weiß */
+            zoom: 1.3; /*timeline zoom */
+            text-shadow: 1px 2px #4444449f;
+            top: 50px;
+        }
 
-.timeline-item.active {
-    background-color: #ffffff;
-    width: 50px; /* Größere Breite für das Schwert */
-    height: 50px;
-    background-size: 80px 80px;
-  }
+        #antike {
+            position: relative; /* Container für absolute Positionierung */
+        }
 
-.timeline-item.active {
-    background-color: #ffffff;
-}
+        .hintergrund1 {
+            position: absolute;
+            bottom: -50px;
+            width: 90%;
+            height: 100%;
+            background-image: url('./images/layer_full_buildings.png');
+            background-size: auto; /* Höhe auf 40% der Viewport-Höhe, Breite proportional */
+            background-repeat: no-repeat;
+            background-position: center top;
+            z-index: -1;
+            image-rendering: pixelated;
+        }
 
-/* Text darunter*/
-.timeline-item .label {
-  position: absolute;
-  top: 30px; /* Abstand zum Punkt */
-  left: 50%;
-  transform: translateX(-50%);
-  font-size: 0.7rem;
-  white-space: nowrap;
-  color: rgba(255, 255, 255, 0.51);
-  pointer-events: none;
-  text-align: center;
-}
+        .stimmzettel {
+            position: absolute;
+            left: 40%;
+            bottom: 0;
+            top: 60%;
+            width: 30%;
+            height: 30%;
+            background-image: url("./images/stimmzettel.png");
+            background-size: contain;
+            background-repeat: no-repeat; /* repeat */
+            image-rendering: pixelated;
+            z-index: 7;
+        }
 
-.timeline-item.active .label {
-  color: white; /* Aktiv: weiß */
-  zoom: 1.3; /*timeline zoom */
-  text-shadow: 1px 2px #4444449f;
-  top: 50px;
-}
+        .hintergrund_berg {
+            position: absolute;
+            bottom: -50px;
+            width: 90%;
+            height: 100%;
+            background-image: url('./images/');
+            background-size: auto; /* Höhe auf 40% der Viewport-Höhe, Breite proportional */
+            background-repeat: no-repeat;
+            background-position: center top;
+            z-index: -2;
+            image-rendering: pixelated;
+        }
 
-#antike {
-  position: relative; /* Container für absolute Positionierung */
-}
+        .vordergrund_boden {
+            position: absolute;
+            bottom: -90px;
+            width: 90%;
+            height: 100%;
+            background-image: url('./images/layer_ground.png');
+            background-attachment: fixed;
+            /*background-size: 1580px 790px;*/
+            background-size: auto 40vh;
+            background-repeat: no-repeat;
+            background-position: bottom center;
+            z-index: -1;
+            image-rendering: pixelated;
+        }
 
-.römer-figur {
-  position: absolute;
-  left: -20px;
-  bottom: -2px;
-  width: 415px;
-  height: 415px;
-  background-image: url("./images/grieche_figur.png");
-  background-size: contain;
-  background-repeat: no-repeat; /* repeat */
-  image-rendering: pixelated;
-  z-index: 3;
-  transform: scaleX(-1);
-}
+        .vordergrund_boden_links {
+            position: absolute;
+            bottom: -100px;
+            right: 100%;
+            width: 100%;
+            height: 100%;
+            background-image: url('./images/layer_ground.png');
+            background-attachment: fixed;
+            background-size: auto 40vh;
+            background-repeat: no-repeat;
+            background-position: bottom center;
+            z-index: -1;
+            image-rendering: pixelated;
+        }
 
-.hintergrund {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;  
-  background-image: url('./images/hintergrund_blau.png'); 
-  background-size: auto 40vh; /* Höhe auf 40% der Viewport-Höhe, Breite proportional */
-  background-repeat: no-repeat;
-  background-position: center; 
-  z-index: -1;
-}
+        .hintergrund2 {
+            position: absolute;
+            right: 100%;
+            bottom: 25%;
+            width: 100%;
+            height: 100%;
+            background-image: url('./images/antike_links_hintergrund.png');
+            background-size: cover;            
+            background-repeat: no-repeat;
+            background-position: center top;
+            z-index: -1;
+            image-rendering: pixelated;
+        }
 
-.vordergrund{
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-image: url('./images/rom_antike_hintergrund.png'); 
-  transform: translate(-50%, -50%); /* Zentriert das Bild */
-  background-size: 1580px 790px;
-  background-repeat: no-repeat;
-  background-position: center; 
-  z-index: 1;
-  transform: translateZ(0);
-}
-.column {
-  position: absolute;
-  top: 50%;
-  left: 0;
-  width: 100%;
-  height: 100vh;
-  background-size: 980px;
-  background-image: url('./images/column_transparent.png');
-  background-repeat: no-repeat;
-  background-position: center;
-  z-index: 6;
-  transform: translate(-50%, -50%);
-  pointer-events: none;
-}
-.column2 {
-  position: absolute;
-  top: 50%;
-  left: 100%;
-  width: 100%;
-  height: 100vh;
-  background-size: 980px;
-  background-image: url('./images/column_transparent.png');
-  background-repeat: no-repeat;
-  background-position: center;
-  z-index: 6;
-  transform: translate(-50%, -50%);
-  pointer-events: none;
-}
-/*sprechbalse*/
-.pixel-sprechblase {
-  position: absolute;
-  left: 15%;
-  bottom: 45%;
-  background: #ffffff;
-  border: 4px solid #000000;
-  padding: 20px 15px;
-  font-family: 'Press Start 2P', monospace;
-  font-size: 12px;
-  color: #000;
-  max-width: 300px;
-  image-rendering: pixelated;
-  box-shadow: 5px 5px 0px #000000;
-  z-index: 3;
-}
+        .pferd {
+            position: absolute;
+            left: -100vw;  /* Startposition weit links */
+            bottom: 0;
+            top: 50%;
+            width: 40%;
+            height: auto;
+            background-image: url("./images/pferdRömer.png");
+            background-size: contain;
+            background-repeat: no-repeat; /* repeat */
+            image-rendering: pixelated;
+            z-index: 4;
+            transform: scaleX(-1);
+            opacity: 1;
+        }
 
-.pixel-sprechblase::after {
-  content: "";
-  position: absolute;
-  bottom: -20px;
-  left: 30px;
-  width: 0;
-  height: 0;
-  border-left: 15px solid transparent;
-  border-right: 15px solid transparent;
-  border-top: 20px solid #ffffff;
-  z-index: 3;
-}
+        .schwert {
+            position: absolute;
+            left: -83%; 
+            top: 0%;
+            bottom: 0;
+            transform: rotate(10deg);
+            width: 15%;
+            height: auto;
+            background-image: url("./images/schwert.png");
+            background-size: contain;
+            background-repeat: no-repeat; /* repeat */
+            image-rendering: pixelated;
+            z-index: 7;
+            opacity: 1;
+        }
 
-.pixel-sprechblase::before {
-  content: "";
-  position: absolute;
-  bottom: -24px;
-  left: 29px;
-  width: 0;
-  height: 0;
-  border-left: 16px solid transparent;
-  border-right: 16px solid transparent;
-  border-top: 24px solid #000000;
-  z-index: 2;
-}
+        .column {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background-size: 980px;
+            background-image: url('./images/säule\ neu.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            z-index: 6;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            image-rendering: pixelated;
+        }
 
-/*Dreieck unten*/
-.sprechblase::after {
-  content: "";
-  position: absolute;
-  bottom: -40px;
-  left: 30px;
-  width: 0;
-  height: 0;
-  border: 25px solid transparent;
-  border-top-color: white;
-}
+        .column2 {
+            position: absolute;
+            top: 50%;
+            left: 100%;
+            width: 100%;
+            height: 100vh;
+            background-size: 980px;
+            background-image: url('./images/säule\ neu.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            z-index: 6;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            image-rendering: pixelated;
+        } 
 
-.infobox {
-  background-color: #fffde7;
-  color: #000;
-  border: 4px solid #333;
-  padding:  0.8rem 0.9rem;
-  font-family: 'Press Start 2P', monospace;
-  font-size: 10px;
-  max-width: 500px;
-  line-height: 1.5;
-  box-shadow: 8px 8px 0 #000;
-  image-rendering: pixelated;
-  z-index: 5;
-  margin-left: 100px;
-  margin-top: -50px;
-}
+        .column3 {
+            position: absolute;
+            top: 50%;
+            right: 100%;
+            width: 100%;
+            height: 100vh;
+            background-size: 980px;
+            background-image: url('./images/säule\ neu.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            z-index: 6;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+        } 
 
-.infobox h3 {
-  font-size: 13px;
-  margin-bottom: 20px;
-}
+        /*sprechbalse*/
+        .pixel-sprechblase {
+            position: absolute;
+            left: -1200px; /* Startet außerhalb des Bildschirms links */
+            bottom: 43%;
+            background: #ffffff;
+            border: 4px solid #000000;
+            padding: 20px 15px;
+            font-family: 'Press Start 2P', monospace;
+            font-size: 11px;
+            color: #000;
+            max-width: 300px;
+            image-rendering: pixelated;
+            box-shadow: 5px 5px 0px #000000;
+            z-index: 5;
+            opacity: 1; /* Anfangs unsichtbar */
+        }
 
-.infobox ul {
-  padding-left: 20px;
-}
+        .pixel-sprechblase::after {
+            content: "";
+            position: absolute;
+            bottom: -20px;
+            left: 30px;
+            width: 0;
+            height: 0;
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-top: 20px solid #ffffff;
+            z-index: 3;
+        }
 
-.infobox li {
-  margin-bottom: 5px;
-}
+        .pixel-sprechblase::before {
+            content: "";
+            position: absolute;
+            bottom: -24px;
+            left: 29px;
+            width: 0;
+            height: 0;
+            border-left: 16px solid transparent;
+            border-right: 16px solid transparent;
+            border-top: 24px solid #000000;
+            z-index: 2;
+        }
 
-.info1 {
-  position: absolute;
-  bottom: 45px;
-  left: 350px;
-  opacity: 0;
-  animation: fadeIn 1s ease-in forwards;
-  animation-delay: 0.3s; 
-}
+        /*Dreieck unten*/
+        .sprechblase::after {
+            content: "";
+            position: absolute;
+            bottom: -40px;
+            left: 30px;
+            width: 0;
+            height: 0;
+            border: 25px solid transparent;
+            border-top-color: white;
+        }
 
-.info2 {
-  position: relative;
-  bottom: -30px;
-  left: 340px;
-  opacity: 0;
-  animation: fadeIn 1s ease-in forwards;
-  animation-delay: 1.2s;
-}
+        .infobox {
+            background-color: #fffde7;
+            color: #000;
+            border: 4px solid #333;
+            padding: 0.8rem 0.9rem;
+            font-family: 'Press Start 2P', monospace;
+            font-size: 9px;
+            max-width: 500px;
+            line-height: 1.5;
+            box-shadow: 8px 8px 0 #000;
+            image-rendering: pixelated;
+            z-index: 5;
+            margin-left: 100px;
+            margin-top: -50px;
+        }
 
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
+        .infobox h3 {
+            font-size: 11px;
+            margin-bottom: 15px;
+        }
 
-/* wolken antike */
-.sky-antike img {
-  position: absolute;
-  opacity: 0.8;
-  animation: floatAntike 20s linear infinite;
-  z-index: -1;
-}
-.cloud1 {
-  top: 20%;
-  left: 60%;
-  width: 150px;
-}
-.cloud2 {
-  top: 20%;
-  left: 75%;
-  width: 100px;
-}
-.cloud3 {
-  top: 45%;
-  right: 20%;
-  width: 150px;
-}
-.cloud4 {
-  bottom: 70%;
-  left: 70%;
-  width: 150px;
-}
+        .info1 {
+            position: absolute;
+            /*bottom: 60px;*/
+            top: 30%;
+            left: 350px;
+            opacity: 1;
+        }
 
-.sky-antike .cloud1 { top: 15%; left: 10%; }
-.sky-antike .cloud2 { top: 20%; left: 45%; }
-.sky-antike .cloud3 { top: 35%; left: 50%; }
+        .info2 {
+            position: relative;
+            bottom: -10px;
+            left: 315px;
+            opacity: 1;
+        }
 
+        .info3 {
+            position: absolute;
+            bottom: 57%;
+            left: -1050px;
+            opacity: 1;
+        }
 
-@keyframes floatAntike {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(100px); }
-}
+        .info4 {
+            position: absolute;
+            bottom: 40%;
+            left: -700px;
+            opacity: 1;
+        }
+
+        /* wolken antike */
+        .sky-antike img {
+            position: absolute;
+            opacity: 0.7;
+            z-index: -3;
+        }
+
+        .cloud5 { top: 15%; left: 25%; width: 150px;} 
+        .cloud6 { top: 25%; left: 40%; width: 150px;} 
+        .cloud1 { top: 15%; left: -20%; width: 150px;} 
+        .cloud2 {top: 15%; left: -65%; width: 100px;}
+        .cloud3 {top: 30%; left: -54%; width: 150px;}
+        .cloud4 {top: 24%; left: -83%; width: 150px;}/*das erste links*/
