@@ -193,11 +193,11 @@ ScrollTrigger.create({  //nicht in der Timeline
     invalidateOnRefresh: true,
     onEnter: () => {
       gsap.to(".auto", {left: "100vw", duration: 1, ease: "power1.out" });
-      gsap.to(".box8", {left: "100vw", duration: 1, ease: "power1.out" });
+      gsap.to(".box8", {left: "100vw", duration: 0.5, ease: "power1.out" });
     },
     onLeaveBack: () => {
       gsap.to(".auto", {left: "5vw", duration:2});
-      gsap.to(".box8", {left: "15vw", duration:1})
+      gsap.to(".box8", {left: "15vw", duration:2})
     }
   });
 
@@ -216,10 +216,24 @@ auto.style.bottom = `${window.innerHeight-straße.bottom-autoHeight}px`
 auto.style.width = `${straße.width*0.15}px`
 
 
+//=== WOLKEN.ANIMATIION ==========================================
+//Die Größe der Wolken je nach Fenstergröße skalieren
+const clouds = document.querySelectorAll(".sky");
+clouds.forEach(cloud => {
+  const cloudWidth = cloud.offsetWidth;  
+
+  // Nur skalieren, wenn Fenster kleiner 500px ist
+  if (window.innerHeight < 500) {
+    cloud.style.width  = `${cloudWidth*0.5}px`;
+  } else {
+    cloud.style.width = ""; //Originalgröße aus CSS bleibt
+  }
+});
+
 
 //=== TEXTBOX.ANIMATION ==========================================
 //Größe der Textbox je nach Fenstergröße skalieren
-const box = document.querySelectorAll(".infobox");
+const box = document.querySelectorAll(".text");
 const boxWidth = straße.width * 0.25;
 //NUR Schriftgröße proportional zur Box skalieren
 //und nicht die Breite. Sie passt sich automatisch an den Inhalt an :)
@@ -227,6 +241,12 @@ box.forEach(box => {
   box.style.fontSize = `${boxWidth*0.015}px`;
 })
 
+
+/*---------------------------------------------------------------------------------------------------------------------------------------------*/ 
+//Arrays für die korrekte Positionierung definieren. Die Position richtet sich je nach Fenstergröße
+
+
+/*---------------------------------------------------------------------------------------------------------------------------------------------*/
 
 
 //Ab hier taucht die nächste Box auf
@@ -239,6 +259,8 @@ function getFirstTarget() {
       return target1;
 }
 
+
+
 //Ausblenden
 gsap.to(".box1", {
   opacity: 0,
@@ -246,8 +268,8 @@ gsap.to(".box1", {
     trigger: container,
     containerAnimation: scroll,
     scrub: true,
-    start:  () => `+=${getFirstTarget()}px left`,
-    end:() => `+=${getFirstTarget()}px left`,
+    start: () => `${getFirstTarget()}px left`,
+    end:() => `${getFirstTarget()}px left`,
     invalidateOnRefresh: true,
     markers: true,
     id: "box",
@@ -504,6 +526,19 @@ console.log("--------------");
 console.log("ScrollBreite der Stadt: "+ getCityScrollAmount());
 console.log("Ziel liegt hier: "+ getFirstTarget());
 console.log("Ziel liegt hier: "+ getSecondTarget());
+
+console.log("--------------");
+console.log("Fensterhöhe x Fensterbreite: "+ window.innerHeight + " x " + window.innerWidth);
+
+console.log("--------------");
+console.log("Containerbreite: "+ container.scrollWidth);
+console.log("Straßenbreite: "+ straße.width);
+
+console.log("--------------");
+console.log("Relative Zielposition von der ersten Box:" + getFirstTarget());
+console.log("Relative Zielposition:" + stadt.getBoundingClientRect().width);
+
+
 
 
 /* Syntax: Arrow function 
