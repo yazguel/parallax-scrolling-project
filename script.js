@@ -88,8 +88,10 @@ gsap.to(lok, {
   });
 
   //Schalterbutton Lok
+
+  const button = document.getElementById("toggleButton");
+
   function toggleLok() {
-  let button = document.getElementById("toggleButton");
   let bgimage = lok.style.backgroundImage;
 
   if (bgimage.includes("aussen")) {
@@ -100,6 +102,20 @@ gsap.to(lok, {
     button.textContent = "Innenansicht Dampfmaschine";
   }
 }
+
+gsap.to(button, {
+    x: () => getIndustrieScrollAmount() * -1.5,
+    ease: "none",
+    scrollTrigger: {
+        trigger: "#industrialisierung",
+        start: "left left",
+        end: "right left",
+        scrub: true,
+        containerAnimation: tween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
+        invalidateOnRefresh: true,
+        markers: true
+    }
+  });
 
 /*Lok*/
 /*

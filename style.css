@@ -102,6 +102,9 @@ body {
 /*Button Lok*/
 #toggleButton{
     position: absolute;
+    background-color: #fffde7;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 9px;
     top: 67vh;
     left: 15vw;
     z-index: 11;
@@ -113,6 +116,7 @@ body {
     height: 100%;
     border: none;
     overflow: hidden;
+    image-rendering: pixelated;
 
 }
 
