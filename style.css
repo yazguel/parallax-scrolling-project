@@ -374,7 +374,7 @@ body, html {
     left: 46%;
     width: 350px;
     height: 350px;
-    background: url('bilder/feuer.png') no-repeat center/contain;
+    background: url('bilder/feuer1.gif') no-repeat center/contain;
 
 
 }
@@ -421,7 +421,7 @@ body, html {
     left: -10%;
     width: 500px;
     height: 500px;
-    background: url('bilder/figur1.gif') no-repeat center/contain;
+    background: url('bilder/figur.png') no-repeat center/contain;
     pointer-events: none;
     z-index: 10;
   }
@@ -522,11 +522,11 @@ body, html {
     /* -----------------------------------Steinzeit----------------------------- */
     .runner {
         position: absolute;
-        bottom: -1%;
-        left: -10%;
+        bottom: -10%;
+        left: -4%;
         width: 500px;
         height: 500px;
-        background: url('bilder/figur1.gif') no-repeat center/contain;
+        background: url('bilder/figur.png') no-repeat center/contain;
         pointer-events: none;
         z-index: 10;
     }
@@ -553,7 +553,7 @@ body, html {
     }
     #steinzeit .truhe {
         position: absolute;
-        bottom: 50px;
+        bottom: 25px;
         left: 20%;
         width: 400px;
         height: 400px;
@@ -564,7 +564,7 @@ body, html {
 
     #steinzeit .lagerFeuer {
         position: absolute;
-        bottom: 90px;
+        bottom: 80px;
         left: 50%;
         width: 350px;
         height: 350px;
