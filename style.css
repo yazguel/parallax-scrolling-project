@@ -105,8 +105,10 @@ body {
     background-color: #fffde7;
     font-family: 'Press Start 2P', monospace;
     font-size: 9px;
-    top: 67vh;
-    left: 15vw;
+    top: 65.3vh;
+    left: 25vh;
+    height: 6vh;
+    width: 22vh;
     z-index: 11;
 }
 
@@ -209,6 +211,7 @@ body {
     border: none;
     z-index: 9;
 }
+    
 /*
 #lok {
   position: fixed;

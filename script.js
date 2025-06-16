@@ -92,14 +92,14 @@ gsap.to(lok, {
   const button = document.getElementById("toggleButton");
 
   function toggleLok() {
-  let bgimage = lok.style.backgroundImage;
+  let bgimage = getComputedStyle(lok).backgroundImage;
 
   if (bgimage.includes("aussen")) {
     lok.style.backgroundImage = "url('images/Lok_gif_innen.gif')";
-    button.textContent = "Außenansicht Lok";
+    button.innerHTML = "Außenansicht<br>Lok";
   } else {
     lok.style.backgroundImage = "url('images/Lok_gif_aussen.gif')";
-    button.textContent = "Innenansicht Dampfmaschine";
+    button.innerHTML = "Innenansicht<br>Dampfmaschine";
   }
 }
 
