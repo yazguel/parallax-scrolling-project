@@ -306,9 +306,9 @@ body {
 #character {
     background-image: url("images/character.png");
     background-repeat: no-repeat;
-    background-position-x: 14%;
-    background-position-y: 93%;
-    background-size: 30vw 60vh;
+    background-position-x: 5%;
+    background-position-y: 100%;
+    background-size: 45vw 84vh;
     width: 100vw;
     height: 100vh;
     border: none;

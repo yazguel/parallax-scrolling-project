@@ -116,4 +116,16 @@ ScrollTrigger.create({
     markers: false
 });
 
+const totalVH = 40000;
+const present = document.querySelector('#present')
 
+const tlPresent = gsap.timeline({
+    scrollTrigger: {
+      trigger: present,
+      start: "top top",
+      end: `+=${totalVH}vh`, // wie lange der Scrollbereich sein soll
+      pin: true,
+      scrub: true,
+      markers: true, // nur zur visuellen Kontrolle
+    }
+})
