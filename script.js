@@ -402,3 +402,4 @@ ScrollTrigger.create({
     spacer.style.height = `${totalScroll + 1500}px`;
     document.body.appendChild(spacer);
 });
+

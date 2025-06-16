@@ -531,15 +531,19 @@ body, html {
         z-index: 10;
     }
 
-    #steinzeit{  background-image: url(bilder/back3.png) ; background-size: 15%;}
+    #steinzeit {
+        background-image: url(bilder/back3.png);
+        background-size: 15%;
+    }
 
-    #steinzeit{
+    #steinzeit {
 
         width: 700vh;
         position: relative;
         overflow: hidden;
     }
-    #steinzeit .axt{
+
+    #steinzeit .axt {
         position: absolute;
         bottom: 60px;
         left: 24%;
@@ -551,6 +555,7 @@ body, html {
         pointer-events: none;
         z-index: 3;
     }
+
     #steinzeit .truhe {
         position: absolute;
         bottom: 25px;
@@ -573,7 +578,7 @@ body, html {
 
     }
 
-    #steinzeit .textfeld2{
+    #steinzeit .textfeld2 {
         position: absolute;
         bottom: 20%;
         left: 55%;
@@ -583,24 +588,21 @@ body, html {
         z-index: 4;
 
     }
-    .transition1{
+
+    .transition1 {
         position: absolute;
-        top: 50%; right: -28%;
-        width: 300vh;            /* gewünschte Grafikgröße */
+        top: 50%;
+        right: -28%;
+        width: 300vh; /* gewünschte Grafikgröße */
         height: 300vh;
         background: url('bilder/uhr2.gif') center/contain no-repeat;
         opacity: 0;
-        transform: translate(-50%, -50%) ;
+        transform: translate(-50%, -50%);
         pointer-events: none;
         z-index: 10;
         overflow: auto;
     }
+
     /* -----------------------------------Steinzeit----------------------------- */
 
-
 }
-
-
-
-
-
