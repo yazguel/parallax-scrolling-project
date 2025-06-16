@@ -26,27 +26,7 @@ body {
     background-color: #8b8b8b;
 }
 
-/* Infobox Yazgül*/
-.infobox {
-    background-color: #fffde7;
-    color: #000;
-    border: 4px solid #333;
-    padding: 0.8rem 0.9rem;
-    font-family: 'Press Start 2P', monospace;
-    font-size: 9px;
-    max-width: 500px;
-    line-height: 1.5;
-    box-shadow: 8px 8px 0 #000;
-    image-rendering: pixelated;
-    z-index: 5;
-    margin-left: 100px;
-    margin-top: -50px;
-}
 
-.infobox h3 {
-    font-size: 11px;
-    margin-bottom: 15px;
-}
 
 /* Wrapper für horizontales Scrollen */
 .erasWrapper {
@@ -78,6 +58,47 @@ body {
 
 
 /* Industrialisierung */
+
+/* Infobox Yazgül*/
+.infobox {
+    background-color: #fffde7;
+    color: #000;
+    border: 4px solid #333;
+    padding: 0.8rem 0.9rem;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 9px;
+    /*max-width: 500px;*/
+    line-height: 1.5;
+    box-shadow: 8px 8px 0 #000;
+    image-rendering: pixelated;
+    z-index: 5;
+    margin-left: 100px;
+    margin-top: -50px;
+}
+
+.infobox h3 {
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+#industrialisierung_info1 {
+    position: absolute;
+    font-size: 9px;
+    z-index: 8;
+    height: 100px;
+    top: 20vh;
+    left: 10vw;
+}
+
+#industrialisierung_info2 {
+    position: absolute;
+    font-size: 9px;
+    z-index: 8;
+    height: 100px;
+    top: 20vh;
+    right: 10vw;
+}
+
 #industrialisierung {
     position: relative;
     width: 300vw;
