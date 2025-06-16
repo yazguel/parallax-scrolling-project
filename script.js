@@ -121,7 +121,7 @@ window.addEventListener("DOMContentLoaded", () => {
             trigger: horizontalWrapper,
             start: "top top",
             end: `+=${totalScroll}`,
-            scrub: true,
+            scrub:true,
             pin: true,
             onUpdate: self => {
                 if (ScrollTrigger.isInViewport(horizontalWrapper)) {
@@ -232,7 +232,7 @@ gsap.to(layer, {
 const runner    = document.querySelector('#steinzeit .runner');
 
 gsap.fromTo(runner, { x: 0 }, {
-    x: totalScroll,
+    x: totalScroll ,
     ease: 'none',
     scrollTrigger: {
         trigger: '#steinzeit ',
@@ -330,7 +330,9 @@ ScrollTrigger.create({
     ScrollTrigger.create({
         trigger: '#steinzeit',
         start:  'bottom+=250 center+=-60',
-        end:    'bottom+=250 center+=-60',
+        end:    'bottom+=300 center+=-60',
+        toggleActions: 'play none none reverse',
+        invalidateOnRefresh:true,
         markers: {
             id: "Textfeld",
             startColor:  "#517ae0",  // Farbe für "start"-Label (oben/links)
@@ -364,7 +366,8 @@ ScrollTrigger.create({
 
     trigger: '#steinzeit',
     start:  'bottom+=2000 center+=-200',
-    end:    'bottom+=2000 center+=-200',
+    end:    '+=1',
+    toggleActions: 'play none none reverse',
     markers: {
         startColor:  "#edf2ff",  // Farbe für "start"-Label (oben/links)
         endColor:    "#887a7a", // Farbe für "end"-Label (unten/rechts)

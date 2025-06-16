@@ -49,6 +49,7 @@ body, html {
     top: 55%;
     left: 0;
     width: 100vw;
+    height: 100%;
     transform: translateY(-50%);
     pointer-events: none;
     image-rendering: pixelated;
@@ -386,6 +387,8 @@ body, html {
     height: 900px;
     background: url('bilder/textfeld2.png') no-repeat center/contain;
     z-index: 4;
+    opacity: 0;
+    pointer-events: none;
 
 }
 
@@ -399,7 +402,6 @@ body, html {
     transform: translate(-50%, -50%) ;
     pointer-events: none;
     z-index: 10;
-    overflow: auto;
 }
 
 /* -----------------------------------Steinzeit----------------------------- */
@@ -419,7 +421,7 @@ body, html {
     left: -10%;
     width: 500px;
     height: 500px;
-    background: url('bilder/figur.png') no-repeat center/contain;
+    background: url('bilder/figur1.gif') no-repeat center/contain;
     pointer-events: none;
     z-index: 10;
   }
@@ -454,6 +456,20 @@ body, html {
     z-index: 2;
 
   }
+    #steinzeit .textfeld {
+        position: absolute;
+        bottom: 400px;
+        left: 30%;
+        width: 700px;
+        height: 700px;
+        background: url('bilder/textfeld.png') no-repeat center/contain;
+        z-index: 4;
+        transform: translateX(-50%);
+        opacity: 0;
+        pointer-events: none;
+
+
+    }
 
   #steinzeit .lagerFeuer {
     position: absolute;
@@ -475,6 +491,7 @@ body, html {
     background: url('bilder/textfeld2.png') no-repeat center/contain;
     z-index: 4;
 
+
   }
     .transition1{
         position: absolute;
@@ -489,6 +506,12 @@ body, html {
         overflow: auto;
     }
     /* -----------------------------------Steinzeit----------------------------- */
+    jungle-layer-cave {
+        z-index: 2; /* höher, also sichtbar VOR trees */
+        position: absolute;
+        top: 40%;
+
+    }
 
 }
 
@@ -503,7 +526,7 @@ body, html {
         left: -10%;
         width: 500px;
         height: 500px;
-        background: url('bilder/figur.png') no-repeat center/contain;
+        background: url('bilder/figur1.gif') no-repeat center/contain;
         pointer-events: none;
         z-index: 10;
     }
@@ -541,11 +564,11 @@ body, html {
 
     #steinzeit .lagerFeuer {
         position: absolute;
-        bottom: 25px;
+        bottom: 90px;
         left: 50%;
         width: 350px;
         height: 350px;
-        background: url('bilder/feuer.png') no-repeat center/contain;
+        background: url('bilder/feuer1.gif') no-repeat center/contain;
 
 
     }
