@@ -194,26 +194,6 @@ body {
 }
 
 
-#zukunfth {
-  position: fixed;
-  height: 100%;
-  width: 100%;
-  top: 0;
-  left: 0;
-  background-repeat: no-repeat;
-  z-index: 1000;
-  opacity: 0;
-}
-#jetzth {
-    position: fixed;
-  height: 100%;
-  width: 100%;
-  top: 0;
-  left: 0;
-  background-repeat: no-repeat;
-  z-index: 1000;
-  opacity: 0;
-}
 #scroll {
      background-image: url("images/scroll.png");
     background-repeat: no-repeat;
@@ -284,25 +264,38 @@ body {
     border: none;
     z-index: 6;
 }
+
+
 #city {
     background-image: url("images/citiy.png");
     background-repeat: no-repeat;
     background-position: left bottom;
+    background-attachment: fixed;
     background-size: 100vw 100%;
+    position: absolute;
     border: none;
     z-index: 1;
 }
 #cloud {
     background-image: url("images/cloud.webp");
     background-repeat: no-repeat;
-    background-position-x: 14%;
-    background-position-y: 93%;
-    background-size: 22% 50%;
+    background-position-x: 10%;
+    background-position-y: 50%;
+    background-size: 20% 20%;
+    border: none;
+    z-index: 2;
+}
+#cloud2 {
+    background-image: url("images/cloud.webp");
+    background-repeat: no-repeat;
+    background-position-x: 60%;
+    background-position-y: 30%;
+    background-size: 20% 20%;
     border: none;
     z-index: 2;
 }
 #office {
-    background-image: url("images/office_withoutDesk2.png");
+    background-image: url("images/office_transparent.png");
     background-repeat: no-repeat;
     background-position: left bottom;
     background-size: 100vw 100%;
@@ -310,24 +303,57 @@ body {
     z-index: 5;
    
 }
-#desk {
-    background-image: url("images/desk.png");
-    background-repeat: no-repeat;
-    background-position-x: 14%;
-    background-position-y: 93%;
-    background-size: 22% 50%;
-    border: none;
-    z-index: 6;
-}
-#typZ {
+#character {
     background-image: url("images/character.png");
     background-repeat: no-repeat;
     background-position-x: 14%;
     background-position-y: 93%;
-    background-size: 22% 50%;
+    background-size: 30vw 60vh;
+    width: 100vw;
+    height: 100vh;
     border: none;
     z-index: 7;
 }
+/*.sprechblase{
+    position: absolute;
+    left: 15%;
+    bottom: 45%;
+    background: #ffffff;
+    border: 4px solid #000000;
+    padding: 20px 15px;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 12px;
+    color: #000;
+    max-width: 300px;
+    image-rendering: pixelated;
+    box-shadow: 5px 5px 0px #000000;
+    z-index: 7;
+}
+.sprechblase::after {
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  left: 30px;
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-top: 20px solid #ffffff;
+  z-index: 7;
+}
+.sprechblase::before {
+  content: "";
+  position: absolute;
+  bottom: -24px;
+  left: 29px;
+  width: 0;
+  height: 0;
+  border-left: 16px solid transparent;
+  border-right: 16px solid transparent;
+  border-top: 24px solid #000000;
+  z-index: 7;
+}*/
+
 #cityr {
     background-image: url("images/citiy.png");
     background-repeat: no-repeat;
@@ -337,7 +363,7 @@ body {
     z-index: 1;
 }
 #officer {
-    background-image: url("images/office_withoutDesk2.png");
+    background-image: url("images/office_transparent.png");
     background-repeat: no-repeat;
     background-position: right bottom;
     background-size: 100vw 100%;
