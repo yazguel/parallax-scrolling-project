@@ -146,7 +146,7 @@ if (antikePanel) {
 
 
     gsap.to(".pferd", {
-        left: "100vw", // Bewegung nach rechts
+        left: "200vw", // Bewegung nach rechts
         opacity: 0, 
         ease: "power1.inOut",
         scrollTrigger: {
