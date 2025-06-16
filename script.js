@@ -118,6 +118,7 @@ ScrollTrigger.create({
 
 const totalVH = 40000;
 const present = document.querySelector('#present')
+const sb1 = document.querySelector('#sb1')
 
 const tlPresent = gsap.timeline({
     scrollTrigger: {
@@ -129,3 +130,6 @@ const tlPresent = gsap.timeline({
       markers: true, // nur zur visuellen Kontrolle
     }
 })
+
+tlPresent
+.to(sb1, {})
