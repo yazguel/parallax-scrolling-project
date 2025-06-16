@@ -286,7 +286,7 @@
             top: 50%;
             width: 40%;
             height: auto;
-            background-image: url("./images/antike/pferdRömer.png");
+            background-image: url("./images/antike/pferd.gif");
             background-size: contain;
             background-repeat: no-repeat; /* repeat */
             image-rendering: pixelated;
@@ -481,17 +481,23 @@
         /* responsive */
         @media (max-width: 768px) {
     .infobox {
-        width: 80vw; /* Breiter auf kleineren Bildschirmen */
+        width: 30vw; /* Breiter auf kleineren Bildschirmen */
         left: 10vw; /* Zentrierter */
-        font-size: 0.9rem;
+        font-size: 0.5rem;
+
     }
     .pixel-sprechblase {
-        top: 55%; /* Position anpassen */
-        font-size: 0.8rem;
-    }
-        /* ... weitere Anpassungen für andere Elemente im Antike-Panel */
+        top: 60; /* Position anpassen */
+        font-size: 0.6rem;
     }
 
-    @media (max-width: 480px) {
-        /* Noch kleinere Anpassungen für sehr kleine Handys */
+    .pferd {
+        width: 60%;
+    }
+
+    .hintergrund2 {
+        top: 0;
+        z-index: -2;
+    }
+        /* ... weitere Anpassungen für andere Elemente im Antike-Panel */
     }
