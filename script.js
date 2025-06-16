@@ -87,6 +87,20 @@ gsap.to(lok, {
     }
   });
 
+  //Schalterbutton Lok
+  function toggleLok() {
+  let button = document.getElementById("toggleButton");
+  let bgimage = lok.style.backgroundImage;
+
+  if (bgimage.includes("aussen")) {
+    lok.style.backgroundImage = "url('images/Lok_gif_innen.gif')";
+    button.textContent = "Außenansicht Lok";
+  } else {
+    lok.style.backgroundImage = "url('images/Lok_gif_aussen.gif')";
+    button.textContent = "Innenansicht Dampfmaschine";
+  }
+}
+
 /*Lok*/
 /*
 const lok1 = document.querySelector("#lokGif");

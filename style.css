@@ -99,6 +99,14 @@ body {
     right: 10vw;
 }
 
+/*Button Lok*/
+#toggleButton{
+    position: absolute;
+    top: 67vh;
+    left: 15vw;
+    z-index: 11;
+}
+
 #industrialisierung {
     position: relative;
     width: 300vw;
@@ -190,7 +198,7 @@ body {
 }
 
 #lok {
-    background-image: url("images/Lok_gif_version3.gif");
+    background-image: url("images/Lok_gif_aussen.gif");
     background-repeat: no-repeat;
     background-position: left bottom;
     background-size: auto 100%;
