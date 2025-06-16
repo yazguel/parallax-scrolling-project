@@ -311,7 +311,7 @@ body {
 #rom {
      width: 100vw;
     height: 100vh;
-    background-size: 45vw 90vh;
+    background-size: 40vw 80vh;
     background-image: url("images/yazguel.png");
     background-repeat: no-repeat;
     background-position: center;
@@ -319,6 +319,48 @@ body {
     z-index: 501;
     position: absolute;
     right: -17.5vw; 
+    top: 17vh;
+    opacity: 0;
+}
+#steinzeit{
+     width: 100vw;
+    height: 100vh;
+    background-size: 24vw 50vh;
+    background-image: url("images/samedcan.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 501;
+    position: absolute;
+    right: -43vw; 
+    top: 23vh;
+    opacity: 0;
+}
+#mittelalter{
+      width: 100vw;
+    height: 100vh;
+    background-size: 41vw 82vh;
+    background-image: url("images/nils.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 501;
+    position: absolute;
+    right: -4vw; 
+    top: 21vh;
+    opacity: 0;
+}
+#nyc{
+      width: 100vw;
+    height: 100vh;
+    background-size: 30vw 45vh;
+    background-image: url("images/maria.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 501;
+    position: absolute;
+    right: 20vw; 
     top: 15vh;
     opacity: 0;
 }
@@ -416,7 +458,22 @@ body {
 }
 #yazguel{
     left: 64.5%;
-  bottom: 65.5%;
+  bottom: 60.5%;
+  opacity: 0;
+}
+#samedcan{
+    left: 88%;
+  bottom: 53%;
+  opacity: 0;
+}
+#nils{
+    left: 50%;
+  bottom: 53%;
+  opacity: 0;
+}
+#maria{
+    left: 26.5%;
+  bottom: 57%;
   opacity: 0;
 }
 
