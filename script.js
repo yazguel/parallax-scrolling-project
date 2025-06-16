@@ -294,7 +294,7 @@ gsap.to(".box2", {
     containerAnimation: scroll,
     scrub: true,
     start:  () => `+=${secondTarget}px left`,
-    end:() => `+=${secondTarget+125}px left`,
+    end:() => `+=${secondTarget+150}px left`,
     invalidateOnRefresh: true,
   }
 });
@@ -306,7 +306,7 @@ gsap.to(".box2", {
     trigger: container,
     containerAnimation: scroll,
     scrub: true,
-    start:  () => `+=${secondTarget+125}px left`,
+    start:  () => `+=${secondTarget+150}px left`,
     end: "right right",
     invalidateOnRefresh: true,
   }
@@ -323,7 +323,7 @@ gsap.to(".box3", {
     containerAnimation: scroll,
     scrub: true,
     start:  () => `+=${secondTarget+20}px left`,
-    end:() => `+=${secondTarget+145}px left`,
+    end:() => `+=${secondTarget+170}px left`,
     invalidateOnRefresh: true,
   }
 });
@@ -335,7 +335,7 @@ gsap.to(".box3", {
     trigger: container,
     containerAnimation: scroll,
     scrub: true,
-    start:  () => `+=${secondTarget+145}px left`,
+    start:  () => `+=${secondTarget+170}px left`,
     end: "right right",
     invalidateOnRefresh: true,
   }
@@ -352,7 +352,7 @@ gsap.to(".box4", {
     containerAnimation: scroll,
     scrub: true,
     start:  () => `+=${secondTarget+40}px left`,
-    end:() => `+=${secondTarget+165}px left`,
+    end:() => `+=${secondTarget+190}px left`,
     invalidateOnRefresh: true,
   }
 });
@@ -364,7 +364,7 @@ gsap.to(".box4", {
     trigger: container,
     containerAnimation: scroll,
     scrub: true,
-    start:  () => `+=${secondTarget+165}px left`,
+    start:  () => `+=${secondTarget+190}px left`,
     end: "right right",
     invalidateOnRefresh: true,
   }
@@ -373,7 +373,7 @@ gsap.to(".box4", {
 
 //>>TEXT5
 function getFifthTarget() {
-  const posProzent1 = 1200 / straße.width;
+  const posProzent1 = 1700 / straße.width;
       const target1 = getCityScrollAmount() * posProzent1;
       return target1;
 }
@@ -387,7 +387,7 @@ gsap.to(".box5", {
     containerAnimation: scroll,
     scrub: true,
     start:  () => `+=${fifthTarget}px left`,
-    end:() => `+=${fifthTarget+105}px left`,
+    end:() => `+=${fifthTarget+120}px left`,
     invalidateOnRefresh: true,
   }
 });
@@ -399,7 +399,7 @@ gsap.to(".box5", {
     trigger: container,
     containerAnimation: scroll,
     scrub: true,
-    start:  () => `+=${fifthTarget+105}px left`,
+    start:  () => `+=${fifthTarget+120}px left`,
     end: "right right",
     invalidateOnRefresh: true,
   }
@@ -416,7 +416,7 @@ gsap.to(".box6", {
     containerAnimation: scroll,
     scrub: true,
     start:  () => `+=${fifthTarget+20}px left`,
-    end:() => `+=${fifthTarget+125}px left`,
+    end:() => `+=${fifthTarget+140}px left`,
     invalidateOnRefresh: true,
   }
 });
@@ -428,7 +428,7 @@ gsap.to(".box6", {
     trigger: container,
     containerAnimation: scroll,
     scrub: true,
-    start:  () => `+=${fifthTarget+125}px left`,
+    start:  () => `+=${fifthTarget+140}px left`,
     end: "right right",
     invalidateOnRefresh: true,
   }
@@ -437,7 +437,7 @@ gsap.to(".box6", {
 
 //>>TEXT7
 function getSeventhTarget() {
-  const posProzent1 = 1700 / straße.width;
+  const posProzent1 = 2200 / straße.width;
       const target1 = getCityScrollAmount() * posProzent1;
       return target1;
 }
@@ -501,7 +501,7 @@ gsap.to(".box9", {
 
 //>>TEXT8
 function getLastTarget() {
-  const posProzent1 = 2100 / straße.width;
+  const posProzent1 = 2600 / straße.width;
       const target1 = getCityScrollAmount() * posProzent1;
       return target1;
 }

@@ -254,6 +254,7 @@ body {
   padding: 20px 15px;
   font-family: 'Press Start 2P', monospace;
   font-size: 12px;
+  line-height: 1.5;
   color: #000;
   max-width: 500px;
   image-rendering: pixelated;
@@ -342,7 +343,7 @@ body {
 .box6 { /*APARNET*/
     position: absolute;
     left: 20vw;
-    bottom: 55vh; 
+    bottom: 57vh; 
     max-width: 400px;
     opacity: 0;
     transition: opacity 0.3s ease;
@@ -410,4 +411,5 @@ body {
 
 #openPopup {
   z-index: 99;
+  pointer-events: auto;
 }
