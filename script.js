@@ -95,7 +95,15 @@ const stuhl = document.querySelector("#stuhl");
 const lasse = document.querySelector("#lasse");
 const yaz = document.querySelector("#yazguel");
 const rom = document.querySelector("#rom");
-const 
+const stuhl2 = document.querySelector("#stuhl2");
+const stuhl3 = document.querySelector("#stuhl3");
+const stuhl4 = document.querySelector("#stuhl4");
+const nils = document.querySelector("#nils");
+const emma = document.querySelector("#emma");
+const samedcan = document.querySelector("#samedcan");
+const maria = document.querySelector("#maria");
+const falco = document.querySelector("#falco");
+const adelia = document.querySelector("#adelia");
 
 const totalVH = 40000;
 const totalDuration = 400; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
@@ -131,6 +139,9 @@ const tlzukunft = gsap.timeline({
   .to(sb6, { opacity: 0, duration: 800  * vhToSec}, 34500 * vhToSec)
   .to(uni, { opacity: 1, duration: 2000  * vhToSec}, 35500 * vhToSec)
   .to(stuhl, { opacity: 1, duration: 2000  * vhToSec}, 35500 * vhToSec)
+  .to(stuhl2, { opacity: 1, duration: 2000  * vhToSec}, 35500 * vhToSec)
+  .to(stuhl3, { opacity: 1, duration: 2000  * vhToSec}, 35500 * vhToSec)
+  .to(stuhl4, { opacity: 1, duration: 2000  * vhToSec}, 35500 * vhToSec)
   .to(typ, { top:"27vh",right:"34vw",backgroundSize: "25vw 50vh", duration: 2000  * vhToSec}, 35500 * vhToSec)
   .to(lasse, { opacity: 1, duration: 1000  * vhToSec}, 36500 * vhToSec)
   .to(yaz, { opacity: 1, duration: 1000  * vhToSec}, 38000 * vhToSec)
