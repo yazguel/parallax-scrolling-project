@@ -160,7 +160,7 @@
             position: relative;
             width: 20px;
             height: 20px;
-            background-image: url('./images/schwert.png'); /* Pfad zum Schwert-Bild */
+            background-image: url('./images/antike/schwert.png'); /* Pfad zum Schwert-Bild */
             background-color: #ccc; /* Standardfarbe für die Punkte */
             z-index: 2;
             background-size: 50px 50px;
