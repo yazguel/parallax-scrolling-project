@@ -206,6 +206,7 @@
 
         #antike {
             position: relative; /* Container für absolute Positionierung */
+            margin-left: -100vw;
         }
 
         .hintergrund1 {
@@ -226,7 +227,7 @@
             position: absolute;
             left: 150%;
             bottom: 0;
-            top: 60%;
+            top: 70%; 
             width: 30%;
             height: 30%;
             background-image: url("./images/antike/stimmzettel.png");
@@ -281,7 +282,7 @@
             image-rendering: pixelated;
         }
 
-        .pferd {
+        .pferd-wrapper {
             position: absolute;
             /*left: -100vw;  /* Startposition weit links */
             left: 0vw;
@@ -289,7 +290,7 @@
             top: 50%;
             width: 40%;
             height: auto;
-            background-image: url("./images/antike/pferd.gif");
+            /* background-image: url("./images/antike/pferd.gif"); */
             background-size: contain;
             background-repeat: no-repeat; /* repeat */
             image-rendering: pixelated;
@@ -298,10 +299,26 @@
             opacity: 1;
         }
 
+        .pferd-stand, .pferd-anim {
+            position: absolute;
+            width: 100%;
+            top: 0;
+            left: 0;
+        }
+
+        .pferd-stand {
+            z-index: 4;
+        }
+
+        .pferd-anim {
+            z-index: 4;
+            opacity: 0;
+        }
+
         .schwert {
             position: absolute;
             /* left: -83%;  */
-            left: 50vw;
+            left: 12vw;
             top: 0%;
             bottom: 0;
             transform: rotate(10deg);
@@ -366,7 +383,7 @@
         .pixel-sprechblase {
             position: absolute;
            /* left: -1200px; /* Startet außerhalb des Bildschirms links */
-           left: 10vw;
+            left: 16vw;
             bottom: 43%;
             background: #ffffff;
             border: 4px solid #000000;
@@ -440,32 +457,32 @@
             margin-bottom: 15px;
         }
 
-        .info1 {
+         .info1 { /*wie wurde im alten */
             position: absolute;
             /*bottom: 60px;*/
-            top: 30%;
-            left: 100%;
+            top: 20%;
+            left: 120%;
             opacity: 1;
         }
 
         .info2 {
-            position: relative;
-            bottom: -10px;
-            left: 100%;
+            position: absolute;
+            top: 30%;
+            left: 140%;
             opacity: 1;
         }
 
-        .info3 {
+        .info3 { /*wie lwbten die römer?*/
             position: absolute;
             bottom: 57%;
-            left: 50%;
+            left: 40%;
             opacity: 1;
         }
 
         .info4 {
             position: absolute;
             bottom: 40%;
-            left: 70%;
+            left: 50%;
             opacity: 1;
         }
 
@@ -481,7 +498,7 @@
         .cloud1 { top: 15%; left: 20%; width: 150px;} 
         .cloud2 {top: 15%; left: 65%; width: 100px;}
         .cloud3 {top: 30%; left: 54%; width: 150px;}
-        .cloud4 {top: 24%; left: 83%; width: 150px;}/*das erste links*/
+        .cloud4 {top: 24%; left: 33%; width: 150px;}/*das erste links*/
 
         /* responsive */
         @media (max-width: 768px) {

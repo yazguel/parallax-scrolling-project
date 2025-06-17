@@ -106,6 +106,19 @@ ScrollTrigger.create({
     }
 });
 
+// ---------------------- PFERDEANIMATION
+    let timeout;
+    window.addEventListener("scroll", () => {
+    clearTimeout(timeout);
+    document.querySelector(".pferd-anim").style.opacity = 1;
+    document.querySelector(".pferd-stand").style.opacity = 0;
+
+    timeout = setTimeout(() => {
+        document.querySelector(".pferd-anim").style.opacity = 0;
+        document.querySelector(".pferd-stand").style.opacity = 1;
+  }, 180); // 150ms nach dem Scroll endet, wechseln zu Standbild
+});
+
 // Animationen für die Wolken in der Antike-Sektion
 const antikePanel = document.getElementById("antike");
 
@@ -127,36 +140,22 @@ if (antikePanel) {
     }
     );
 
-   gsap.fromTo(".pferd",
-    { x: -400, opacity: 1, duration: 0.1}, // Startet 100vw links vom Viewport, unsichtbar
+   gsap.fromTo(".pferd-wrapper",
+    { x: "-120vw", opacity: 1}, // Startet 100vw links vom Viewport, unsichtbar
     {
-        x: "200vw", // Scrollt bis 250vw rechts vom Viewport (sehr weit raus)
+        x: "180vw", // Scrollt bis 250vw rechts vom Viewport (sehr weit raus)
         opacity: 1, // Wird beim Hereinkommen sichtbar
         ease: "none",
         scrollTrigger: {
             trigger: "#antike",
             containerAnimation: horizontalScrollTween,
             start: "left right", // Startet die Animation früher
-            end: "right 50%",      // Endet, wenn #antike 150% seiner Breite links vom Viewport ist (verlängert die Scroll-Dauer)
+            end: "right+=100vw left",      // Endet, wenn #antike 150% seiner Breite links vom Viewport ist (verlängert die Scroll-Dauer)
             scrub: true,
-            // markers: true
+             markers: true
         }
     }
-).to(".pferd", {opacity: 0, duration: 0.1}, "<-=0.1"); // Fügt einen Fade-Out kurz vor Ende hinzu
-
-
-    gsap.to(".pferd", {
-        left: "200vw", // Bewegung nach rechts
-        opacity: 0, 
-        ease: "power1.inOut",
-        scrollTrigger: {
-            trigger: antikePanel,
-            containerAnimation: horizontalScrollTween,
-            start: "left right",
-            end: "right right",
-            scrub: 1
-        }
-    });  
+   )
 
     const pferdTimeline = gsap.timeline({
     scrollTrigger: {
@@ -168,6 +167,7 @@ if (antikePanel) {
         // markers: true
     }
     });
+ 
 
     gsap.fromTo(".schwert",
   {
@@ -188,17 +188,6 @@ if (antikePanel) {
     }
   }
 );
-       gsap.to(".stimmzettel", {
-        y: 100, // Bewegung nach oben
-        ease: "power1.inOut",
-        scrollTrigger: {
-            trigger: antikePanel,
-            containerAnimation: horizontalScrollTween,
-            start: "left 20%", // Startet, wenn das Panel zu 70% hereingescrollt ist
-            end: "left 90%", // Endet, wenn das Panel zu 30% hereingescrollt ist
-            scrub: 1
-        }
-    });
 
     // Timeline für Antike-Infoboxen und Sprechblase
     const antikeTimeline = gsap.timeline({
@@ -227,5 +216,4 @@ if (antikePanel) {
             gsap.to([".info1", ".info2", ".pixel-sprechblase"], { opacity: 0, y: 30, duration: 0.5 });
         }
     });
-
 }
