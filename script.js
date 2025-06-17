@@ -396,6 +396,131 @@ ScrollTrigger.create({
     })
 });
 //---------------------------Steinzeit ende ------------------------------
+//------------------Antike-------------------------------------------
+
+    // Animationen für die Wolken in der Antike-Sektion
+    const antikePanel = document.getElementById("antike");
+
+    if (antikePanel) {
+        gsap.fromTo(".sky-antike img",
+            { x: () => -200
+            },
+            {
+                x: () => 800,
+                ease: "none",
+                scrollTrigger: {
+                    trigger: antikePanel,
+                    containerAnimation: horizontalScrollTween,
+                    start: "left right",
+                    end: "right left",
+                    scrub: true,
+                    // markers: true
+                }
+            }
+        );
+
+        gsap.fromTo(".pferd",
+            { x: -400, opacity: 1, duration: 0.1}, // Startet 100vw links vom Viewport, unsichtbar
+            {
+                x: "200vw", // Scrollt bis 250vw rechts vom Viewport (sehr weit raus)
+                opacity: 1, // Wird beim Hereinkommen sichtbar
+                ease: "none",
+                scrollTrigger: {
+                    trigger: "#antike",
+                    containerAnimation: horizontalScrollTween,
+                    start: "left right", // Startet die Animation früher
+                    end: "right 50%",      // Endet, wenn #antike 150% seiner Breite links vom Viewport ist (verlängert die Scroll-Dauer)
+                    scrub: true,
+                    // markers: true
+                }
+            }
+        ).to(".pferd", {opacity: 0, duration: 0.1}, "<-=0.1"); // Fügt einen Fade-Out kurz vor Ende hinzu
+
+
+        gsap.to(".pferd", {
+            left: "100vw", // Bewegung nach rechts
+            opacity: 0,
+            ease: "power1.inOut",
+            scrollTrigger: {
+                trigger: antikePanel,
+                containerAnimation: horizontalScrollTween,
+                start: "left right",
+                end: "right right",
+                scrub: 1
+            }
+        });
+
+        const pferdTimeline = gsap.timeline({
+            scrollTrigger: {
+                trigger: antikePanel,
+                containerAnimation: horizontalScrollTween,
+                start: "left right", // Scroll beginnt, wenn Antike von rechts kommt
+                end: "right left",   // Scroll endet, wenn Antike ganz links ist
+                scrub: 1,
+                // markers: true
+            }
+        });
+
+        gsap.fromTo(".schwert",
+            {
+                top: "-30%",   // Startposition über dem Bildschirm
+                opacity: 0     // Unsichtbar am Anfang
+            },
+            {
+                top: "60%",    // Zielposition beim Pferd
+                opacity: 1,    // Wird eingeblendet
+                ease: "power2.out",
+                scrollTrigger: {
+                    trigger: "#antike",
+                    containerAnimation: horizontalScrollTween,
+                    start: "left 5%",      // Früh beim Eintreten
+                    end: "left 20%",       // Früh nach unten bewegen
+                    scrub: true,
+                    markers: true          // Marker zum Testen aktivieren
+                }
+            }
+        );
+        gsap.to(".stimmzettel", {
+            y: 100, // Bewegung nach oben
+            ease: "power1.inOut",
+            scrollTrigger: {
+                trigger: antikePanel,
+                containerAnimation: horizontalScrollTween,
+                start: "left 20%", // Startet, wenn das Panel zu 70% hereingescrollt ist
+                end: "left 90%", // Endet, wenn das Panel zu 30% hereingescrollt ist
+                scrub: 1
+            }
+        });
+
+        // Timeline für Antike-Infoboxen und Sprechblase
+        const antikeTimeline = gsap.timeline({
+            scrollTrigger: {
+                trigger: "#antike",
+                containerAnimation: horizontalScrollTween,
+                start: "left right",       // Früh anfangen
+                end: "right 70%",         // Spätestens hier fertig sein
+                scrub: false,            // Einmal abspielen statt mit scroll verknüpft
+                // markers: true
+            }
+        });
+
+        ScrollTrigger.create({
+            trigger: "#antike",
+            containerAnimation: horizontalScrollTween,
+            start: "left right",
+            end: "left 40%",
+            scrub: false,
+            onEnter: () => {
+                gsap.fromTo(".info1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5 });
+                gsap.fromTo(".info2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, delay: 0.3 });
+                gsap.fromTo(".pixel-sprechblase", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5 });
+            },
+            onLeaveBack: () => {
+                gsap.to([".info1", ".info2", ".pixel-sprechblase"], { opacity: 0, y: 30, duration: 0.5 });
+            }
+        });
+
+    }
 
     // Spacer unten
     const spacer = document.createElement("div");

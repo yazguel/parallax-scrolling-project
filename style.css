@@ -374,7 +374,7 @@ body, html {
     left: 46%;
     width: 350px;
     height: 350px;
-    background: url('bilder/feuer1.gif') no-repeat center/contain;
+    background: url('bilder/feuer.png') no-repeat center/contain;
 
 
 }
@@ -421,7 +421,7 @@ body, html {
     left: -10%;
     width: 500px;
     height: 500px;
-    background: url('bilder/figur.png') no-repeat center/contain;
+    background: url('bilder/figur1.gif') no-repeat center/contain;
     pointer-events: none;
     z-index: 10;
   }
@@ -522,28 +522,24 @@ body, html {
     /* -----------------------------------Steinzeit----------------------------- */
     .runner {
         position: absolute;
-        bottom: -10%;
-        left: -4%;
+        bottom: -1%;
+        left: -10%;
         width: 500px;
         height: 500px;
-        background: url('bilder/figur.png') no-repeat center/contain;
+        background: url('bilder/figur1.gif') no-repeat center/contain;
         pointer-events: none;
         z-index: 10;
     }
 
-    #steinzeit {
-        background-image: url(bilder/back3.png);
-        background-size: 15%;
-    }
+    #steinzeit{  background-image: url(bilder/back3.png) ; background-size: 15%;}
 
-    #steinzeit {
+    #steinzeit{
 
         width: 700vh;
         position: relative;
         overflow: hidden;
     }
-
-    #steinzeit .axt {
+    #steinzeit .axt{
         position: absolute;
         bottom: 60px;
         left: 24%;
@@ -555,10 +551,9 @@ body, html {
         pointer-events: none;
         z-index: 3;
     }
-
     #steinzeit .truhe {
         position: absolute;
-        bottom: 25px;
+        bottom: 50px;
         left: 20%;
         width: 400px;
         height: 400px;
@@ -569,7 +564,7 @@ body, html {
 
     #steinzeit .lagerFeuer {
         position: absolute;
-        bottom: 80px;
+        bottom: 90px;
         left: 50%;
         width: 350px;
         height: 350px;
@@ -578,7 +573,7 @@ body, html {
 
     }
 
-    #steinzeit .textfeld2 {
+    #steinzeit .textfeld2{
         position: absolute;
         bottom: 20%;
         left: 55%;
@@ -588,21 +583,326 @@ body, html {
         z-index: 4;
 
     }
-
-    .transition1 {
+    .transition1{
         position: absolute;
-        top: 50%;
-        right: -28%;
-        width: 300vh; /* gewünschte Grafikgröße */
+        top: 50%; right: -28%;
+        width: 300vh;            /* gewünschte Grafikgröße */
         height: 300vh;
         background: url('bilder/uhr2.gif') center/contain no-repeat;
         opacity: 0;
-        transform: translate(-50%, -50%);
+        transform: translate(-50%, -50%) ;
         pointer-events: none;
         z-index: 10;
         overflow: auto;
     }
-
     /* -----------------------------------Steinzeit----------------------------- */
 
+
 }
+
+
+/*-----------------------Antike-------------------------------*/
+
+
+#antike {
+    position: relative; /* Container für absolute Positionierung */
+    width: 600vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.hintergrund1 {
+    position: absolute;
+    bottom: -50px;
+    width: 90%;
+    height: 100%;
+    background-image: url('./images/antike/layer_full_buildings.png');
+    background-size: auto; /* Höhe auf 40% der Viewport-Höhe, Breite proportional */
+    background-repeat: no-repeat;
+    background-position: center top;
+    z-index: -1;
+    image-rendering: pixelated;
+}
+
+.stimmzettel {
+    position: absolute;
+    left: 40%;
+    bottom: 0;
+    top: 60%;
+    width: 30%;
+    height: 30%;
+    background-image: url("./images/antike/stimmzettel.png");
+    background-size: contain;
+    background-repeat: no-repeat; /* repeat */
+    image-rendering: pixelated;
+    z-index: 7;
+}
+
+.vordergrund_boden {
+    position: absolute;
+    bottom: -90px;
+    width: 90%;
+    height: 100%;
+    background-image: url('./images/antike/layer_ground.png');
+    background-attachment: fixed;
+    /*background-size: 1580px 790px;*/
+    background-size: auto 40vh;
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    z-index: -1;
+    image-rendering: pixelated;
+}
+
+.vordergrund_boden_links {
+    position: absolute;
+    bottom: -100px;
+    right: 100%;
+    width: 100%;
+    height: 100%;
+    background-image: url('./images/antike/layer_ground.png');
+    background-attachment: fixed;
+    background-size: auto 40vh;
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    z-index: -1;
+    image-rendering: pixelated;
+}
+
+.hintergrund2 {
+    position: absolute;
+    right: 100%;
+    bottom: 25%;
+    width: 100%;
+    height: 100%;
+    background-image: url('./images/antike/antike_links_hintergrund.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top;
+    z-index: -1;
+    image-rendering: pixelated;
+}
+
+.pferd {
+    position: absolute;
+    left: -100vw;  /* Startposition weit links */
+    bottom: 0;
+    top: 50%;
+    width: 40%;
+    height: auto;
+    background-image: url("./images/antike/pferd.gif");
+    background-size: contain;
+    background-repeat: no-repeat; /* repeat */
+    image-rendering: pixelated;
+    z-index: 4;
+    transform: scaleX(-1);
+    opacity: 1;
+}
+
+.schwert {
+    position: absolute;
+    left: -83%;
+    top: 0%;
+    bottom: 0;
+    transform: rotate(10deg);
+    width: 15%;
+    height: auto;
+    background-image: url("./images/antike/schwert.png");
+    background-size: contain;
+    background-repeat: no-repeat; /* repeat */
+    image-rendering: pixelated;
+    z-index: 7;
+    opacity: 1;
+}
+
+.column {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-size: 980px;
+    background-image: url('images/antike/saule_neu.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    z-index: 6;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    image-rendering: pixelated;
+}
+
+.column2 {
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    width: 100%;
+    height: 100vh;
+    background-size: 980px;
+    background-image: url('images/antike/saule_neu.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    z-index: 6;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    image-rendering: pixelated;
+}
+
+.column3 {
+    position: absolute;
+    top: 50%;
+    right: 100%;
+    width: 100%;
+    height: 100vh;
+    background-size: 980px;
+    background-image: url('images/antike/saule_neu.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    z-index: 6;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+/*sprechbalse*/
+.pixel-sprechblase {
+    position: absolute;
+    left: -1200px; /* Startet außerhalb des Bildschirms links */
+    bottom: 43%;
+    background: #ffffff;
+    border: 4px solid #000000;
+    padding: 20px 15px;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 11px;
+    color: #000;
+    max-width: 300px;
+    image-rendering: pixelated;
+    box-shadow: 5px 5px 0px #000000;
+    z-index: 5;
+    opacity: 1; /* Anfangs unsichtbar */
+}
+
+.pixel-sprechblase::after {
+    content: "";
+    position: absolute;
+    bottom: -20px;
+    left: 30px;
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-top: 20px solid #ffffff;
+    z-index: 3;
+}
+
+.pixel-sprechblase::before {
+    content: "";
+    position: absolute;
+    bottom: -24px;
+    left: 29px;
+    width: 0;
+    height: 0;
+    border-left: 16px solid transparent;
+    border-right: 16px solid transparent;
+    border-top: 24px solid #000000;
+    z-index: 2;
+}
+
+/*Dreieck unten*/
+.sprechblase::after {
+    content: "";
+    position: absolute;
+    bottom: -40px;
+    left: 30px;
+    width: 0;
+    height: 0;
+    border: 25px solid transparent;
+    border-top-color: white;
+}
+
+.infobox {
+    background-color: #fffde7;
+    color: #000;
+    border: 4px solid #333;
+    padding: 0.8rem 0.9rem;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 9px;
+    max-width: 500px;
+    line-height: 1.5;
+    box-shadow: 8px 8px 0 #000;
+    image-rendering: pixelated;
+    z-index: 5;
+    margin-left: 100px;
+    margin-top: -50px;
+}
+
+.infobox h3 {
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.info1 {
+    position: absolute;
+    /*bottom: 60px;*/
+    top: 30%;
+    left: 350px;
+    opacity: 1;
+}
+
+.info2 {
+    position: relative;
+    bottom: -10px;
+    left: 315px;
+    opacity: 1;
+}
+
+.info3 {
+    position: absolute;
+    bottom: 57%;
+    left: -1050px;
+    opacity: 1;
+}
+
+.info4 {
+    position: absolute;
+    bottom: 40%;
+    left: -700px;
+    opacity: 1;
+}
+
+/* wolken antike */
+.sky-antike img {
+    position: absolute;
+    opacity: 0.7;
+    z-index: -3;
+}
+
+.cloud5 { top: 15%; left: 25%; width: 150px;}
+.cloud6 { top: 25%; left: 40%; width: 150px;}
+.cloud1 { top: 15%; left: -20%; width: 150px;}
+.cloud2 {top: 15%; left: -65%; width: 100px;}
+.cloud3 {top: 30%; left: -54%; width: 150px;}
+.cloud4 {top: 24%; left: -83%; width: 150px;}/*das erste links*/
+
+/* responsive */
+@media (max-width: 768px) {
+    .infobox {
+        width: 30vw; /* Breiter auf kleineren Bildschirmen */
+        left: 10vw; /* Zentrierter */
+        font-size: 0.5rem;
+
+    }
+    .pixel-sprechblase {
+        top: 60px; /* Position anpassen */
+        font-size: 0.6rem;
+    }
+
+    .pferd {
+        width: 60%;
+    }
+
+    .hintergrund2 {
+        top: 0;
+        z-index: -2;
+    }
+    /* ... weitere Anpassungen für andere Elemente im Antike-Panel */
+}
+
+
