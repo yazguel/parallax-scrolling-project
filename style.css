@@ -506,6 +506,7 @@ body, html {
         overflow: auto;
     }
     /* -----------------------------------Steinzeit----------------------------- */
+
     jungle-layer-cave {
         z-index: 2; /* höher, also sichtbar VOR trees */
         position: absolute;
