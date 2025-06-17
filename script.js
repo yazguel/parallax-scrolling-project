@@ -104,6 +104,9 @@ const samedcan = document.querySelector("#samedcan");
 const maria = document.querySelector("#maria");
 const falco = document.querySelector("#falco");
 const adelia = document.querySelector("#adelia");
+const mittelalter = document.querySelector("#mittelalter");
+const info = document.querySelector("#info");
+const steinzeit = document.querySelector("#steinzeit");
 
 const totalVH = 40000;
 const totalDuration = 400; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
@@ -145,6 +148,12 @@ const tlzukunft = gsap.timeline({
   .to(typ, { top:"27vh",right:"34vw",backgroundSize: "25vw 50vh", duration: 2000  * vhToSec}, 35500 * vhToSec)
   .to(lasse, { opacity: 1, duration: 1000  * vhToSec}, 36500 * vhToSec)
   .to(yaz, { opacity: 1, duration: 1000  * vhToSec}, 38000 * vhToSec)
-  .to(rom, { opacity: 1, duration: 1000  * vhToSec}, 38000 * vhToSec);
-    
+  .to(rom, { opacity: 1, duration: 1000  * vhToSec}, 38000 * vhToSec)
+  .to(falco, { opacity: 1, duration: 1000  * vhToSec}, 38800 * vhToSec)
+  .to(info, { opacity: 1, duration: 1000  * vhToSec}, 38800 * vhToSec)
+  .to(samedcan, { opacity: 1, duration: 1000  * vhToSec}, 38990 * vhToSec)
+  .to("#steinzeit", { opacity: 1, duration: 1000  * vhToSec}, 38990 * vhToSec);
+
+  
+  
 

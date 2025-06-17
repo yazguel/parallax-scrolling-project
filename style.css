@@ -333,7 +333,7 @@ body {
     z-index: 599;
     position: absolute;
     right: -43vw; 
-    top: 23vh;
+    top: 25vh;
     opacity: 0;
 }
 #mittelalter{
@@ -547,7 +547,7 @@ body {
 }
 #samedcan{
     left: 88%;
-  bottom: 53%;
+  bottom: 50.5%;
   opacity: 0;
 }
 #nils{
