@@ -124,10 +124,9 @@ const antikePanel = document.getElementById("antike");
 
 if (antikePanel) {
     gsap.fromTo(".sky-antike img",
-    { x: () => -200
-    },
-    {
-        x: () => 800,
+    { x: -200 },
+  {
+    x: 800,
         ease: "none",
         scrollTrigger: {
             trigger: antikePanel,
@@ -156,6 +155,30 @@ if (antikePanel) {
         }
     }
    )
+    // pferd links rechts movement
+    let lastX = 0;
+    const pferd = document.querySelector(".pferd-wrapper");
+
+    // Animationsverfolgung: prüfe auf Richtungswechsel
+    gsap.ticker.add(() => {
+    const matrix = window.getComputedStyle(pferd).transform;
+
+    if (matrix && matrix !== "none") {
+        const values = matrix.split('(')[1].split(')')[0].split(',');
+        const currentX = parseFloat(values[4]);
+
+        if (currentX > lastX + 1) {
+        // Scrollt nach rechts
+        gsap.set(pferd, { scaleX: -1 });
+        } else if (currentX < lastX - 1) {
+        // Scrollt nach links
+        gsap.set(pferd, { scaleX: 1 });
+        }
+
+        lastX = currentX;
+    }
+    });
+
 
     const pferdTimeline = gsap.timeline({
     scrollTrigger: {
@@ -171,18 +194,18 @@ if (antikePanel) {
 
     gsap.fromTo(".schwert",
   {
-    top: "-30%",   // Startposition über dem Bildschirm
+    top: "-20%",   // Startposition über dem Bildschirm
     opacity: 0     // Unsichtbar am Anfang
   },
   {
-    top: "60%",    // Zielposition beim Pferd
+    top: "62%",    // Zielposition beim Pferd
     opacity: 1,    // Wird eingeblendet
     ease: "power2.out",
     scrollTrigger: {
       trigger: "#antike",
       containerAnimation: horizontalScrollTween,
-      start: "left 5%",      // Früh beim Eintreten
-      end: "left 20%",       // Früh nach unten bewegen
+      start: "left+=20% 60%",      // Eintreten
+      end: "left+=20% 5%",       // Früh nach unten bewegen
       scrub: true,
       markers: true          // Marker zum Testen aktivieren
     }
@@ -201,19 +224,19 @@ if (antikePanel) {
     }
     });
 
-    ScrollTrigger.create({
-        trigger: "#antike",
-        containerAnimation: horizontalScrollTween,
-        start: "left right",
-        end: "left 40%",
-        scrub: false,
-        onEnter: () => {
-            gsap.fromTo(".info1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5 });
-            gsap.fromTo(".info2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, delay: 0.3 });
-            gsap.fromTo(".pixel-sprechblase", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5 });
-        },
-        onLeaveBack: () => {
-            gsap.to([".info1", ".info2", ".pixel-sprechblase"], { opacity: 0, y: 30, duration: 0.5 });
-        }
-    });
+    gsap.fromTo(".pixel-sprechblase",
+  { opacity: 0, y: 20 },
+  {
+    opacity: 1,
+    y: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: antikePanel,
+      containerAnimation: horizontalScrollTween,
+      start: "left right",
+      end: "left right",
+      toggleActions: "play none none reverse",
+      // markers: true
+    }
+  });
 }
