@@ -394,15 +394,120 @@ ScrollTrigger.create({
         duration: 0.5,
         ease: 'power1.in'
     })
-});
+    });
 //---------------------------Steinzeit ende ------------------------------
 
     // Spacer unten
     const spacer = document.createElement("div");
     spacer.style.height = `${totalScroll + 1500}px`;
     document.body.appendChild(spacer);
-});
+ });
 
 //-----------------------------Antike------------------------------------
 
+// ---------------------- PFERDEANIMATION
+    let timeout;
+    window.addEventListener("scroll", () => {
+    clearTimeout(timeout);
+    document.querySelector(".pferd-anim").style.opacity = 1;
+    document.querySelector(".pferd-stand").style.opacity = 0;
+
+    timeout = setTimeout(() => {
+        document.querySelector(".pferd-anim").style.opacity = 0;
+        document.querySelector(".pferd-stand").style.opacity = 1;
+  }, 180); // 150ms nach dem Scroll endet, wechseln zu Standbild
+});
+
+// Animationen für die Wolken in der Antike-Sektion
+const antikePanel = document.getElementById("antike");
+
+if (antikePanel) {
+    gsap.fromTo(".sky-antike img",
+    { x: -200 },
+  {
+    x: 800,
+        ease: "none",
+        scrollTrigger: {
+            trigger: antikePanel,
+            containerAnimation: horizontalWrapper,
+            start: "left right",
+            end: "right left",
+            scrub: true,
+            // markers: true
+        }
+    }
+    );
+
+   gsap.fromTo(".pferd-wrapper",
+    { x: "-120vw", opacity: 1}, // Startet 100vw links vom Viewport, unsichtbar
+    {
+        x: "180vw", // Scrollt bis 250vw rechts vom Viewport (sehr weit raus)
+        opacity: 1, // Wird beim Hereinkommen sichtbar
+        ease: "none",
+        scrollTrigger: {
+            trigger: "#antike",
+            containerAnimation: horizontalWrapper,
+            start: "left right", // Startet die Animation früher
+            end: "right+=100vw left",      // Endet, wenn #antike 150% seiner Breite links vom Viewport ist (verlängert die Scroll-Dauer)
+            scrub: true,
+            // markers: true
+        }
+    }
+   )
+    // pferd links rechts movement
+    let lastX = 0;
+    const pferd = document.querySelector(".pferd-wrapper");
+
+    // Animationsverfolgung: prüfe auf Richtungswechsel
+    gsap.ticker.add(() => {
+    const matrix = window.getComputedStyle(pferd).transform;
+
+    if (matrix && matrix !== "none") {
+        const values = matrix.split('(')[1].split(')')[0].split(',');
+        const currentX = parseFloat(values[4]);
+
+        if (currentX > lastX + 1) {
+        // Scrollt nach rechts
+        gsap.set(pferd, { scaleX: -1 });
+        } else if (currentX < lastX - 1) {
+        // Scrollt nach links
+        gsap.set(pferd, { scaleX: 1 });
+        }
+
+        lastX = currentX;
+    }
+    });
+
+
+    const pferdTimeline = gsap.timeline({
+    scrollTrigger: {
+        trigger: antikePanel,
+        containerAnimation: horizontalWrapper,
+        start: "left right", // Scroll beginnt, wenn Antike von rechts kommt
+        end: "right left",   // Scroll endet, wenn Antike ganz links ist
+        scrub: 1,
+        // markers: true
+    }
+    });
+
+    gsap.fromTo(".schwert",
+    {
+        top: "-20%",   // Startposition über dem Bildschirm
+        opacity: 0     // Unsichtbar am Anfang
+    },
+    {
+        top: "62%",    // Zielposition beim Pferd
+        opacity: 1,    // Wird eingeblendet
+        ease: "power2.out",
+        scrollTrigger: {
+        trigger: "#antike",
+        containerAnimation: horizontalWrapper,
+        start: "left+=20% 60%",      // Eintreten
+        end: "left+=20% 5%",       // Früh nach unten bewegen
+        scrub: true,
+        //markers: true          // Marker zum Testen aktivieren
+        }
+    }
+    );
+  }
 //-----------------------------Antike ende ------------------------------------
