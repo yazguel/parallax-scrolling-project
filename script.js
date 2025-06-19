@@ -239,4 +239,54 @@ if (antikePanel) {
         // markers: true
         }
     });
+
+    
+// ---pinning---
+const antikeStoryTimeline = gsap.timeline({
+  scrollTrigger: {
+    trigger: ".story-antike",
+    containerAnimation: horizontalScrollTween,
+    start: "left+=30% right",
+    end: "+=300%",            // Länge der Szene
+    scrub: true,
+    pin: true,
+    anticipatePin: 1,
+    markers: true
+  }
+});
+
+antikeStoryTimeline
+  .fromTo(".pixel-sprechblase_a", 
+    { opacity: 0, y: 20 }, 
+    { opacity: 1, y: 0, duration: 0.5 }
+  )
+  .fromTo(".info1_a", 
+    { opacity: 0, y: 30 }, 
+    { opacity: 1, y: 0, duration: 0.5 }, "+=0.3"
+  )
+  .fromTo(".info2_a", 
+    { opacity: 0, y: 30 }, 
+    { opacity: 1, y: 0, duration: 0.5 }, "+=0.3"
+  )
+  .to([".pixel-sprechblase_a", ".info1_a", ".info2_a"], 
+    { opacity: 0, duration: 0.5 }, "+=1"
+  )
+  .add(() => {
+    document.querySelector(".pixel-sprechblase_a").innerText = "Wir hatten schon gepflasterte Straßen!";
+  })
+  .to(".pixel-sprechblase_a", 
+    { opacity: 1, duration: 0.5 }
+  )
+  .to(".pixel-sprechblase_a", 
+    { opacity: 0, duration: 0.3 }, "+=1.5"
+  )
+  .add(() => {
+    document.querySelector(".pixel-sprechblase_a").innerText = "Heute darf jeder wählen!";
+  })
+  .to(".pixel-sprechblase_a", 
+    { opacity: 1, duration: 0.5 }
+  );
+
+
+
 }

@@ -377,6 +377,15 @@
             transform: translate(-50%, -50%);
             pointer-events: none;
         } 
+        .story-antike {
+            position: relative;
+            width: 200vw;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
 
         /*sprechbalse*/
         .pixel-sprechblase_a {
