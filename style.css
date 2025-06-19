@@ -209,7 +209,7 @@
             margin-left: -100vw;
         }
 
-        .hintergrund1 {
+        .hintergrund1_a {
             position: absolute;
             left: 100%;
             bottom: -50px;
@@ -268,7 +268,7 @@
             image-rendering: pixelated;
         }
 
-        .hintergrund2 {
+        .hintergrund2_a {
             position: absolute;
             right: 0;
             bottom: 25%;
@@ -379,7 +379,7 @@
         } 
 
         /*sprechbalse*/
-        .pixel-sprechblase {
+        .pixel-sprechblase_a {
             position: absolute;
            /* left: -1200px; /* Startet außerhalb des Bildschirms links */
             left: 40vw;
@@ -397,7 +397,7 @@
             opacity: 1; /* Anfangs unsichtbar */
         }
 
-        .pixel-sprechblase::after {
+        .pixel-sprechblase_a::after {
             content: "";
             position: absolute;
             bottom: -20px;
@@ -410,7 +410,7 @@
             z-index: 3;
         }
 
-        .pixel-sprechblase::before {
+        .pixel-sprechblase_a::before {
             content: "";
             position: absolute;
             bottom: -24px;
@@ -424,7 +424,7 @@
         }
 
         /*Dreieck unten*/
-        .sprechblase::after {
+        .sprechblase_a::after {
             content: "";
             position: absolute;
             bottom: -40px;
@@ -435,7 +435,7 @@
             border-top-color: white;
         }
 
-        .infobox {
+        .infobox_a {
             background-color: #fffde7;
             color: #000;
             border: 4px solid #333;
@@ -451,34 +451,34 @@
             margin-top: -50px;
         }
 
-        .infobox h3 {
+        .infobox_a h3 {
             font-size: 11px;
             margin-bottom: 15px;
         } 
 
-        .info1 { /*wie lebten die römer?*/
+        .info1_a { /*wie lebten die römer?*/
             position: absolute;
             bottom: 63%;
             left: 2%;
             opacity: 1;
         }
 
-        .info2 {
+        .info2_a {
             position: absolute;
             bottom: 53%;
             right: 35%;
             opacity: 1;
         }
 
-        .info3 { /*wie wurde im alten */
+        .info3_a { /*wie wurde im alten */
             position: relative;
             bottom: 15%;
             left: 100%;
             opacity: 1;
         } 
 
-         .info4 {
-           position: relative;
+         .info4_a {
+            position: relative;
             top: -1%;
             left: 85%;
             opacity: 1;
@@ -491,24 +491,25 @@
             z-index: -3;
         }
 
-        .cloud1 { top: 24%; left: -10%; width: 150px;}/*das erste links*/
-        .cloud2 { top: 20%; left: 44%; width: 150px;}
-        .cloud3 { top: 10%; left: 10%; width: 150px;} 
-        .cloud4 { top: 15%; left: 60%; width: 150px;} 
-        .cloud5 { top: 20%; left: 80%; width: 150px;} 
-        .cloud6 { top: 28%; left: 110%; width: 100px;}
+        .cloud1_a { top: 24%; left: -10%; width: 150px;}/*das erste links*/
+        .cloud2_a { top: 20%; left: 44%; width: 150px;}
+        .cloud3_a { top: 10%; left: 10%; width: 150px;} 
+        .cloud4_a { top: 30%; left: 60%; width: 150px;} 
+        .cloud5_a { top: 15%; left: 86%; width: 150px;} 
+        .cloud6_a { top: 28%; left: 110%; width: 100px;}
 
-        /* responsive */
+    /*-- responsive --*/
         @media (max-width: 768px) {
-    .infobox {
+    .infobox_a {
         width: 30vw; /* Breiter auf kleineren Bildschirmen */
         left: 10vw; /* Zentrierter */
         font-size: 0.5rem;
 
     }
-    .pixel-sprechblase {
+    .pixel-sprechblase_a {
         top: 60; /* Position anpassen */
         font-size: 0.6rem;
+        transform: scale(0.6);
     }
 
     .pferd-wrapper {
@@ -520,39 +521,33 @@
         left: 20%;
     }
 
-    .pixel-sprechblase {
-        transform: scale(0.6); 
-        font-size: 0.7rem;
-    }
-
-    .infobox {
+    .infobox_a {
         transform: scale(0.6); 
         font-size: 0.6rem;
     }
 
-     .info4 { /*ändern!! */
+     .info4_a { /*ändern!! */
         left: 40%;
         bottom: 40%;
     }
 
-    .info3 {
+    .info3_a {
         left: 20%;
         bottom: 50%;
     }
 
-    .info1 {
+    .info1_a {
         left: 100%;
         bottom: 40%;
     }
 
-    .info2 {
+    .info2_a {
         left: 120%;
         bottom: 40%;
     }
 
-    .hintergrund2 {
+    .hintergrund2_a {
         top: 0;
         z-index: -2;
     }
-        /* ... weitere Anpassungen für andere Elemente im Antike-Panel */
-    }
+}

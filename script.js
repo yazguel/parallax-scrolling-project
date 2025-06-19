@@ -224,7 +224,7 @@ if (antikePanel) {
     }
     });
 
-    gsap.fromTo(".pixel-sprechblase",
+    gsap.fromTo(".pixel-sprechblase_a",
     { opacity: 0, y: 20 },
     {
         opacity: 1,
