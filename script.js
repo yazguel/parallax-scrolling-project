@@ -49,6 +49,36 @@ const horizontalScrollTween = gsap.to(horizontalContent, {
     }
 });
 
+// let totalWidthVW = 0; // Verwenden wir einen anderen Namen, um Verwechslungen zu vermeiden
+// layers.forEach((layer) => {
+//     // Annahme: Ursprung ist 100vw, Antike ist 200vw, andere sind 200vw
+//     if (layer.id === "ursprung") { // Oder wie du den Ursprungsbereich identifizierst
+//         totalWidthVW += 100;
+//     } else if (layer.id === "antike") { // Stelle sicher, dass du dies richtig identifizierst
+//         totalWidthVW += 200;
+//     } else {
+//         totalWidthVW += 200; // Oder was auch immer deine Standardbreite ist
+//     }
+// });
+
+// const earlierStartAmount = 100; // Wenn du Antike 100vw früher starten willst
+
+// const horizontalScrollTween = gsap.to(horizontalContent, {
+//     x: () => `-${(totalWidthVW - 100 + earlierStartAmount)}vw`, // -100 für das letzte Panel, +earlierStartAmount
+//     ease: "none",
+//     scrollTrigger: {
+//         id: "horizontalScroll",
+//         trigger: horizontalWrapper,
+//         start: "top top",
+//         end: () => `+=${(totalWidthVW - 100 + earlierStartAmount) * window.innerWidth / 100}`, // In Pixel umrechnen
+//         scrub: true,
+//         pin: true,
+//         anticipatePin: 1,
+//         markers: true,
+//         invalidateOnRefresh: true
+//     }
+// });
+
 // --- Timeline-Klickfunktion ---
 timelineItems.forEach((item, index) => {
     item.addEventListener("click", () => {
