@@ -9,6 +9,8 @@ window.addEventListener("DOMContentLoaded", () => {
     const panelWidth = window.innerWidth;
     const totalScroll = panelWidth * (slides.length - 1);
 
+    
+
     // timeline für den ursprungsabschnitt (sprechblase, charakterwechsel, zoom)
     const zoomTimeline = gsap.timeline({
         scrollTrigger: {
@@ -401,7 +403,7 @@ ScrollTrigger.create({
     const spacer = document.createElement("div");
     spacer.style.height = `${totalScroll + 1500}px`;
     document.body.appendChild(spacer);
- });
+
 
 //-----------------------------Antike------------------------------------
 
@@ -450,8 +452,7 @@ if (antikePanel) {
             containerAnimation: horizontalScrollTween,
             start: "left right", // Startet die Animation früher
             end: "right+=100vw left",      // Endet, wenn #antike 150% seiner Breite links vom Viewport ist (verlängert die Scroll-Dauer)
-            scrub: true,
-             markers: true
+            scrub: true
         }
     }
    )
@@ -507,7 +508,7 @@ if (antikePanel) {
         start: "left+=20% 60%",      // Eintreten
         end: "left+=20% 5%",       // Früh nach unten bewegen
         scrub: true,
-        markers: true          // Marker zum Testen aktivieren
+        //markers: true          // Marker zum Testen aktivieren
         }
     }
     );
@@ -539,6 +540,5 @@ if (antikePanel) {
         // markers: true
         }
     });
-  }
-
-//-----------------------------Antike ende ------------------------------------
+  } //-----------------------------Antike ende ------------------------------------
+}); //scroll ende
