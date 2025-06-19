@@ -454,7 +454,7 @@
         .infobox h3 {
             font-size: 11px;
             margin-bottom: 15px;
-        }
+        } 
 
         .info1 { /*wie lebten die römer?*/
             position: absolute;
@@ -475,14 +475,14 @@
             bottom: 15%;
             left: 100%;
             opacity: 1;
-        }
+        } 
 
-        .info4 {
+         .info4 {
            position: relative;
             top: -1%;
             left: 85%;
             opacity: 1;
-        }
+        } 
 
         /* wolken antike */
         .sky-antike img {
@@ -491,12 +491,12 @@
             z-index: -3;
         }
 
-        .cloud5 { top: 15%; left: 25%; width: 150px;} 
-        .cloud6 { top: 25%; left: 40%; width: 150px;} 
-        .cloud1 { top: 15%; left: 20%; width: 150px;} 
-        .cloud2 {top: 15%; left: 65%; width: 100px;}
-        .cloud3 {top: 30%; left: 54%; width: 150px;}
-        .cloud4 {top: 24%; left: 33%; width: 150px;}/*das erste links*/
+        .cloud1 { top: 24%; left: -10%; width: 150px;}/*das erste links*/
+        .cloud2 { top: 20%; left: 44%; width: 150px;}
+        .cloud3 { top: 10%; left: 10%; width: 150px;} 
+        .cloud4 { top: 15%; left: 60%; width: 150px;} 
+        .cloud5 { top: 20%; left: 80%; width: 150px;} 
+        .cloud6 { top: 28%; left: 110%; width: 100px;}
 
         /* responsive */
         @media (max-width: 768px) {

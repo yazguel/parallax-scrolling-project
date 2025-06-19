@@ -192,25 +192,25 @@ if (antikePanel) {
     });
  
 
-    gsap.fromTo(".schwert",
-  {
-    top: "-20%",   // Startposition über dem Bildschirm
-    opacity: 0     // Unsichtbar am Anfang
-  },
-  {
-    top: "62%",    // Zielposition beim Pferd
-    opacity: 1,    // Wird eingeblendet
-    ease: "power2.out",
-    scrollTrigger: {
-      trigger: "#antike",
-      containerAnimation: horizontalScrollTween,
-      start: "left+=20% 60%",      // Eintreten
-      end: "left+=20% 5%",       // Früh nach unten bewegen
-      scrub: true,
-      markers: true          // Marker zum Testen aktivieren
+        gsap.fromTo(".schwert",
+    {
+        top: "-20%",   // Startposition über dem Bildschirm
+        opacity: 0     // Unsichtbar am Anfang
+    },
+    {
+        top: "62%",    // Zielposition beim Pferd
+        opacity: 1,    // Wird eingeblendet
+        ease: "power2.out",
+        scrollTrigger: {
+        trigger: "#antike",
+        containerAnimation: horizontalScrollTween,
+        start: "left+=20% 60%",      // Eintreten
+        end: "left+=20% 5%",       // Früh nach unten bewegen
+        scrub: true,
+        markers: true          // Marker zum Testen aktivieren
+        }
     }
-  }
-);
+    );
 
     // Timeline für Antike-Infoboxen und Sprechblase
     const antikeTimeline = gsap.timeline({
@@ -225,18 +225,18 @@ if (antikePanel) {
     });
 
     gsap.fromTo(".pixel-sprechblase",
-  { opacity: 0, y: 20 },
-  {
-    opacity: 1,
-    y: 0,
-    duration: 0.5,
-    scrollTrigger: {
-      trigger: antikePanel,
-      containerAnimation: horizontalScrollTween,
-      start: "left right",
-      end: "left right",
-      toggleActions: "play none none reverse",
-      // markers: true
-    }
-  });
+    { opacity: 0, y: 20 },
+    {
+        opacity: 1,
+        y: 0,
+        duration: 0.5,
+        scrollTrigger: {
+        trigger: antikePanel,
+        containerAnimation: horizontalScrollTween,
+        start: "left right",
+        end: "left right",
+        toggleActions: "play none none reverse",
+        // markers: true
+        }
+    });
 }
