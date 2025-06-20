@@ -551,6 +551,7 @@ body, html {
     #steinzeit {
         background-image: url(bilder/back3.png);
         background-size: 15%;
+        z-index: 15;
     }
 
     #steinzeit {
@@ -795,7 +796,7 @@ body, html {
 
         .schwert {
             position: absolute;
-            left: 35%; 
+            left: 36%; 
             top: 0%;
             bottom: 0;
             transform: rotate(10deg);
@@ -806,7 +807,7 @@ body, html {
             background-repeat: no-repeat; /* repeat */
             image-rendering: pixelated;
             z-index: 12;
-            opacity: 1;
+            opacity: 0;
         }
 
         .column {
@@ -819,7 +820,7 @@ body, html {
             background-image: url('./antike/säule\ neu.png');
             background-repeat: no-repeat;
             background-position: center;
-            z-index: 13;
+            z-index: 16;
             transform: translate(-50%, -50%);
             pointer-events: none;
             image-rendering: pixelated;
@@ -871,8 +872,8 @@ body, html {
             max-width: 300px;
             image-rendering: pixelated;
             box-shadow: 5px 5px 0px #000000;
-            z-index: 11;
-            opacity: 1; /* Anfangs unsichtbar */
+            z-index: 20;
+            opacity: 0; /* Anfangs unsichtbar */
         }
 
         .antike-sprechblase::after {
@@ -885,7 +886,7 @@ body, html {
             border-left: 15px solid transparent;
             border-right: 15px solid transparent;
             border-top: 20px solid #ffffff;
-            z-index: 3;
+            z-index: 20;
         }
 
         .antike-sprechblase::before {
@@ -898,7 +899,7 @@ body, html {
             border-left: 16px solid transparent;
             border-right: 16px solid transparent;
             border-top: 24px solid #000000;
-            z-index: 2;
+            z-index: 20;
         }
 
         /*Dreieck unten*/
@@ -937,30 +938,29 @@ body, html {
         .info1_a {
             position: absolute;
             /*bottom: 60px;*/
-            bottom: 63%;
-            left: 2%;
-            opacity: 1;
+            bottom: 0;
+            left: 10%;
+            opacity: 0;
         }
 
         .info2_a {
             position: absolute;
-            bottom: 53%;
-            right: 35%;
-            opacity: 1;
+            bottom: 90%;
+            right: 10%;
+            opacity: 0;
         }
 
         .info3_a {
             position: relative;
             bottom: 15%;
             left: 100%;
-            opacity: 1;
+            opacity: 0;
         }
 
         .info4_a {
             position: relative;
-            top: -1%;
             left: 85%;
-            opacity: 1;
+            opacity: 0;
         }
 
         /* wolken antike */
@@ -985,7 +985,7 @@ body, html {
         font-size: 0.5rem;
 
     }
-    .pixel-sprechblase_a {
+    .antike-sprechblase {
         top: 60; /* Position anpassen */
         font-size: 0.6rem;
     }
