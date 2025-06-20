@@ -290,13 +290,11 @@
             top: 50%;
             width: 40%;
             height: auto;
-            /* background-image: url("./images/antike/pferd.gif"); */
             background-size: contain;
             background-repeat: no-repeat; /* repeat */
             image-rendering: pixelated;
             z-index: 4;
-            /* transform: scaleX(-1); */
-            opacity: 1;
+            opacity: 0;
         }
 
         .pferd-stand, .pferd-anim {
@@ -317,7 +315,7 @@
 
         .schwert {
             position: absolute;
-            left: 35%;  
+            left: 36%;  
             top: 0%;
             bottom: 0;
             transform: rotate(10deg);
@@ -328,7 +326,7 @@
             background-repeat: no-repeat; /* repeat */
             image-rendering: pixelated;
             z-index: 7;
-            opacity: 1;
+            opacity: 0;
         }
 
         .column {
@@ -403,7 +401,7 @@
             image-rendering: pixelated;
             box-shadow: 5px 5px 0px #000000;
             z-index: 5;
-            opacity: 1; /* Anfangs unsichtbar */
+            opacity: 0; /* Anfangs unsichtbar */
         }
 
         .pixel-sprechblase_a::after {
@@ -467,30 +465,30 @@
 
         .info1_a { /*wie lebten die römer?*/
             position: absolute;
-            bottom: 63%;
-            left: 2%;
-            opacity: 1;
+            bottom: 0;
+            left: 10%;
+            opacity: 0;
         }
 
         .info2_a {
             position: absolute;
-            bottom: 53%;
-            right: 35%;
-            opacity: 1;
+            bottom: 90%;
+            right: 10%;
+            opacity: 0;
         }
 
         .info3_a { /*wie wurde im alten */
             position: relative;
             bottom: 15%;
             left: 100%;
-            opacity: 1;
+            opacity: 0;
         } 
 
          .info4_a {
             position: relative;
-            top: -1%;
+            /* top: -1%; */
             left: 85%;
-            opacity: 1;
+            opacity: 0;
         } 
 
         /* wolken antike */
@@ -527,7 +525,7 @@
 
     .schwert {
         width: 20%;
-        left: 20%;
+        left: 10%;
     }
 
     .infobox_a {
