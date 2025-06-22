@@ -1,6 +1,6 @@
 gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
-window.addEventListener("DOMContentLoaded", () => {
+
     // horizontale elemente vorbereiten
     const horizontalWrapper = document.querySelector(".horizontal-wrapper");
     const horizontalSection = document.querySelector(".horizontal-scroll-section");
@@ -804,4 +804,4 @@ gsap.to(button, {
   });
 
   //---------------------Industrialisierung Ende-----------------------------------------------------
-}); //scroll ende
+ //scroll ende
