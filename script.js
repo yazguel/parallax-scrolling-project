@@ -113,11 +113,13 @@ window.addEventListener("DOMContentLoaded", () => {
         }
     });
 
+    //Berechnung der Scroll-Weite
 function getScrollAmount(){
     let horizontalSectionWidth = horizontalSection.scrollWidth; //scrollWidth --> width of an element, including padding, excluding borders, scrollbars or margins
     return -(horizontalSectionWidth - window.innerWidth);
 }
 
+//Animation horizontalScroll
 const tween = gsap.to(horizontalSection, {
     x: getScrollAmount,
     duration: 3, //hier nicht relevant, da die Animation mit Scrub im Scroll Trigger an die Scroll-Position geknüpft wird

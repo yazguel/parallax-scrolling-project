@@ -106,18 +106,18 @@ body, html {
 .horizontal-scroll-section {
     display: flex;
     height: 100%;
-    width: 700vw;
+    width: max-content;
 }
 
 .horizontal-slide {
-    width: 100vw;
+   
     height: 100vh;
     flex-shrink: 0;
     /* background: lightgray; */
     background: #4a75a1;
     display: flex;
     align-items: center;
-    justify-content: center;
+    
     font-size: 2rem;
 }
 
@@ -660,6 +660,7 @@ body, html {
             display: flex;
             align-items: center;
             justify-content: center;
+            overflow-x: hidden;
         }
     
 
