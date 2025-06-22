@@ -536,33 +536,32 @@ gsap.to(".box8", {
 
 /*=========================================================================================================================*/
 
-ScrollTrigger.create ({
-  trigger: container,
-  containerAnimation: scroll,
-  start: "center center",
-  end: "center center",
-  toggleActions: "play none none reverse",
-  invalidateOnRefresh: true,
-  onEnter: () => gsap.fromTo(".box2", 
-    {
-      opacity: 0,
-      y: 20
-    },
-    {
-      opacity: 1,
-      y: 0,
-      duration: 0.6,
-      ease: "power2.out"
-    }),
-    onLeaveBack: () => gsap.to(".box2", 
-      {
+ScrollTrigger.create({
+    trigger: container,
+    containerAnimation: scroll,
+    start: "center center", // Startet etwas früher als das Schwert
+    end: "center+=10% center",   // Endet kurz danach
+    toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
+    invalidateOnRefresh: true,
+    onEnter: () => gsap.fromTo(".box2",
+        {
+            opacity: 0,
+            y: 20 // Startet leicht unterhalb und wird hochbewegt
+        },
+        {
+            opacity: 1,
+            y: 0,
+            //duration: 0.6, // Schnell einblenden
+            ease: "power2.out"
+        }
+    ),
+    onLeaveBack: () => gsap.to(".box2", {
         opacity: 0,
         y: 20,
-        duration: 0.2,
+        //duration: 0.3, // Schnell ausblenden
         ease: "power1.in"
-      })
+    })
 });
-
 
 /* // --- SPRECHBLASE Animation (antike-sprechblase) ---
         ScrollTrigger.create({
