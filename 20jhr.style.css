@@ -385,14 +385,18 @@ body {
   transform: translate(-50%, -50%); /*zentrieren*/
   background: white;
   padding: 1em;
-  padding-left: 1.7em;
-  border: 2px solid black;
+  padding-left: 1.5em;
+  border: 3px solid rgb(0, 0, 0);
   z-index: 999;
 
   aspect-ratio: 1/1;
   width: 60vw;
   height: auto;
   overflow: auto;
+
+  /* x-Verschiebung, y-Verschiebung, blur, Farbe*/
+  box-shadow: 10px 20px 30px rgba(0, 0, 0, 0.9);
+  border-radius: 8px;
 }
 
 .popup img {
@@ -401,15 +405,40 @@ body {
 
 #closePopup {
   position: absolute;
-  left: 2.5em;
-  top: 1.5em;
+  left: 2.2em;
+  top: 1.7em;
   aspect-ratio: 1/1;
   width: 6.7vw;
   height: auto;
-  background-color: rgb(220, 84, 84);
+  background: transparent;
+  border: none;
+  cursor: pointer; /*Mauszeiger ändert sich zur Hand.*/
+}
+
+#closePopup:hover {
+  transform: scale(1.5);
+  color: rgb(223, 64, 64);
 }
 
 #openPopup {
   z-index: 99;
   pointer-events: auto;
+}
+
+/* Das Grundgerüst der Scrollbar */
+.popup::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+/* Der "Hintergrund" der Scrollbar (Track) */
+::-webkit-scrollbar-track {
+  background: #d1d0d0;
+  border-radius: 8px;
+}
+
+/* Der Scroll-Teil (Thumb) */
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
 }
