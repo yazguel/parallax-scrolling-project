@@ -535,28 +535,32 @@ gsap.to(".box8", {
 
 
 /*=========================================================================================================================*/
-//>>TEXT1
-function getFirstTarget() {
-  const posProzent1 = 500 / straße.width;
-      const target1 = getCityScrollAmount() * posProzent1;
-      return target1;
-}
 
-
-
-//Ausblenden
-gsap.to(".box1", {
-  opacity: 0,
-  scrollTrigger: {
-    trigger: container,
-    containerAnimation: scroll,
-    scrub: true,
-    start: () => `${getFirstTarget()}px left`,
-    end:() => `${getFirstTarget()}px left`,
-    invalidateOnRefresh: true,
-    markers: true,
-    id: "box",
-  }
+ScrollTrigger.create ({
+  trigger: container,
+  containerAnimation: scroll,
+  start: "center center",
+  end: "center center",
+  toggleActions: "play none none reverse",
+  invalidateOnRefresh: true,
+  onEnter: () => gsap.fromTo(".box2", 
+    {
+      opacity: 0,
+      y: 20
+    },
+    {
+      opacity: 1,
+      y: 0,
+      duration: 0.6,
+      ease: "power2.out"
+    }),
+    onLeaveBack: () => gsap.to(".box2", 
+      {
+        opacity: 0,
+        y: 20,
+        duration: 0.2,
+        ease: "power1.in"
+      })
 });
 
 
