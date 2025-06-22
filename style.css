@@ -106,11 +106,11 @@ body, html {
 .horizontal-scroll-section {
     display: flex;
     height: 100%;
-    width: 700vw;
+    width: auto; /*<-- hier Änderung*/
 }
 
 .horizontal-slide {
-    width: 100vw;
+    /*width: 100vw;*/ /*<-- hier Änderung*/
     height: 100vh;
     flex-shrink: 0;
     /* background: lightgray; */
@@ -1032,6 +1032,7 @@ body, html {
 
 
 /*---------------------------------20.Jahrhundert---------------------------------*/
+    /*--------Timeline----------------------------------------------------*/
     .timeline-item[data-index="5"] {
         position: relative;
         width: 20px;
@@ -1058,4 +1059,396 @@ body, html {
 
     .timeline-item.active {
         background-color: #ffffff;
+    }   
+
+    /*--------Innerer Container für meine Epoche.---------------------------------------------------*/
+    #zwanzigstes-jahrhundert {
+    position: relative;     /*relativ, da absolute skyline*/
+    height: 100vh;   
+    width: 100%;
+
+    image-rendering: pixelated;
+    }
+
+    /*--------Skyline---------------------------------------------------*/
+    .skyline {
+    width: 100%; /*!!!muss relativ zur Bildschirmgröße bestimmt werden. skylineWidth = stadtWidth*/
+    height: 100vh;
+    /*korrekt Breite mit JS berechnen*/
+
+    position: absolute; /*nehmen keinen Platz im Layoutfluss ein. Können alos übereinander platziert werden.*/
+    bottom: 10%;        /*hochsetzen, wegen der Straße unten*/
+
+    background-position:left bottom;
+    background-repeat: repeat-x;   
+    }
+
+    .back {
+    background-color: rgb(177, 229, 245);
+    height: 60vh;
+    width: auto;
+    left: 0;
+    top: 100px;
+    z-index: 0;
+    }
+
+    .z0 { /*Hintergrund*/
+    background-color: rgba(108, 178, 199, 0.762);
+    z-index: -10;
+    }
+
+    .z1 { /*hinten*/
+    background-image: url('20JhrBilder/skyline\ hinten.png');
+    background-size: auto 88%; 
+    z-index: 10; 
+    }
+
+    .z2 { /*mittig*/
+    background-image: url('20JhrBilder/skyline\ mittig.png');
+    background-size: auto 65%;
+    z-index: 20; 
+    }
+
+    .z3 { /*vorne*/
+    background-image: url('20JhrBilder/skyline\ vorne.png');
+    background-size: auto 50%; /*die Verhältnisse manuell angepasst*/
+    z-index: 30;
+    }
+
+
+
+
+
+    /*--------Stadt---------------------------------------------------*/
+    .stadt {
+    position: absolute;
+    height: 100vh;
+    width: 100%;
+    background-position: left bottom;
+    background-repeat: repeat-x;
+    }
+
+    .z4 {
+    background-image: url('20JhrBilder/stadt.png');
+    background-size: auto 100%; 	/*fixe Bildhöhe (100%). Bildbreite wird proportional angepasst.*/
+    z-index: 40;
+    }
+
+
+    /*--------Wolken---------------------------------------------------*/
+    .himmel {
+    position: absolute;
+    opacity: 0.8;
+    animation: float 20s linear infinite;
+    }
+    .cloud1 {
+    position: absolute;
+    top: 17%;
+    left: 1%;
+    width: 100px;
+    z-index: 0;
+
+    }
+    .cloud2 {
+    position: absolute;
+    top: 25%;
+    left: 14%;
+    width: 150px;
+    z-index: 15;
+    }
+    .cloud3 {
+    position: absolute;
+    top: 10%;
+    left: 30%;
+    width: 125px;
+    z-index: 10;
+    }
+    .cloud4 {
+    position: absolute;
+    top: 33%;
+    left: 40%;
+    width: 100px;
+    z-index: 10;
+    }
+    .cloud5 {
+    position: absolute;
+    top: 13%;
+    left: 61%;
+    width: 100px;
+    z-index: 0;
+    }
+    .cloud6 {
+    position: absolute;
+    top: 20%;
+    left: 62%;
+    width: 150px;
+    z-index: 25;
+    }
+    .cloud7 {
+    position: absolute;
+    top: 27%;
+    left: 90%;
+    width: 125px;
+    z-index: 20;
+    }
+
+
+
+    /*@keyframes float {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(100px); }
+    }*/
+
+
+    /*--------Auto---------------------------------------------------*/
+    .auto {
+    position: absolute;
+    overflow: hidden;
+    z-index: 6;
+
+    /*width: 356px; und height: 356px;
+    SeitenVerhältnis ist 1:1*/
+    aspect-ratio: 1/1;
+    width: 30vw;
+    height: auto;
+    bottom: 1vh;
+    left: -25vw; /*ganz links. Dann wird es nach rechts*/
+    }
+
+    .auto_spritesheet {
+    /*width: 7200px;*/
+    width: 2000%;   /*20 Frames*100%*/
+    height: auto;
+    margin: auto;
+
+    position: absolute;
+    z-index: 6;
+    image-rendering: pixelated;
+    }
+
+    .autoWrapper {
+    position: relative;
+    }
+
+    /*.animieren {
+    animation: moveSpritesheet 1s steps(9) infinite; //9 Frames, also neun Schritte
+    animation-play-state: paused; Standard pausiert;
+    }*/
+
+    /*--------Werbesäule---------------------------------------------------
+    .werbesäule {
+    position: fixed;
+    border: 10px solid rebeccapurple;
+    z-index: 6000;
+    /*width: 128; und height: 128px;
+    SeitenVerhältnis ist 1:1
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    width: 220px;
+    height: 220px;
+
+    top: 69vw;
+    left: 50vw;
+    }*/
+
+    /*.werbesäule_spritesheet {
+    width: 6000%;   60 Frames*100%
+    height: auto;
+    margin: auto;
+    z-index: 6000;
+    image-rendering: pixelated;
+    }
+
+    .werbesäuleWrapper {
+    position: fixed;
+    z-index: 6000;
+
+    }*/
+
+
+    /*--------Infotexte---------------------------------------------------*/
+    .infobox {
+    background-color: #fffde7;
+    color: #000;
+    border: 4px solid #333;
+    padding:  0.8rem 0.9rem;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+    max-width: 500px;
+    line-height: 1.5;
+    box-shadow: 8px 8px 0 #000;
+    image-rendering: pixelated;
+    z-index: 50;
+    margin-left: 100px;
+    margin-top: -50px;
+    }
+
+    /*----------------------------------------------------------------------*/
+    /*sprechbalse*/
+    .sprechblase {
+    position: absolute;
+
+    background: #ffffff;
+    border: 4px solid #000000;
+    padding: 20px 15px;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #000;
+    max-width: 500px;
+    image-rendering: pixelated;
+    box-shadow: 5px 5px 0px #000000;
+    z-index: 3;
+    }
+
+    .sprechblase::after {
+    content: "";
+    position: absolute;
+    bottom: -20px;
+    left: 30px;
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-top: 20px solid #ffffff;
+    z-index: 3;
+    }
+
+    .sprechblase::before {
+    content: "";
+    position: absolute;
+    bottom: -24px;
+    left: 29px;
+    width: 0;
+    height: 0;
+    border-left: 16px solid transparent;
+    border-right: 16px solid transparent;
+    border-top: 24px solid #000000;
+    z-index: 2;
+    }
+
+    /*Dreieck unten*/
+    .sprechblase::after {
+    content: "";
+    position: absolute;
+    bottom: -40px;
+    left: 30px;
+    width: 0;
+    height: 0;
+    border: 25px solid transparent;
+    border-top-color: white;
+    }
+
+    .box1 { /*Willkommen*/
+    position: absolute;
+    left: -100vw;
+    bottom: 40vh; 
+    opacity: 1;
+    transition: opacity 0.3s ease;
+    }
+
+    .box2 { /*Rundfunk*/
+    position: absolute;
+    left: 15vw;
+    bottom: 67vh; 
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    }
+
+    .box3 { /*Telefon*/
+    position: absolute;
+    left: 17vw;
+    bottom: 55vh; 
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    }
+
+    .box4 { /*Computer*/
+    position: absolute;
+    left: 20vw;
+    bottom: 43vh; 
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    }
+
+    .box5 { /*Internet*/
+    position: absolute;
+    left: 18vw;
+    bottom: 43vh; 
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    }
+
+    .box6 { /*APARNET*/
+    position: absolute;
+    left: 20vw;
+    bottom: 57vh; 
+    max-width: 400px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    }
+
+    .box7 { /*WWW*/
+    position: absolute;
+    left: 20vw;
+    bottom: 51vh;
+    max-width: 400px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    }
+
+    .box8 { /*Ende*/
+    position: absolute;
+    left: 15vw;
+    bottom: 40vh; 
+    max-width: 400px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    width: 400px;
+    }
+
+    .box9 { /*WWW*/
+    position: absolute;
+    left: 15vw;
+    bottom: 40vh;
+    max-width: 400px;
+    opacity: 0;
+    }
+
+    /*--------PopUp---------------------------------------------------*/
+    .popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /*zentrieren*/
+    background: white;
+    padding: 1em;
+    padding-left: 1.7em;
+    border: 2px solid black;
+    z-index: 999;
+
+    aspect-ratio: 1/1;
+    width: 60vw;
+    height: auto;
+    overflow: auto;
+    }
+
+    .popup img {
+    width: 100%;
+    }
+
+    #closePopup {
+    position: absolute;
+    left: 2.5em;
+    top: 1.5em;
+    aspect-ratio: 1/1;
+    width: 6.7vw;
+    height: auto;
+    background-color: rgb(220, 84, 84);
+    }
+
+    #openPopup {
+    z-index: 99;
+    pointer-events: auto;
     }
