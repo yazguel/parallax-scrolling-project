@@ -59,19 +59,19 @@ body {
 }
 
 .z1 { /*hinten*/
-    background-image: url('bilder/skyline hinten.png');
+    background-image: url('20JhrBilder/skyline\ hinten.png');
     background-size: auto 88%; 
     z-index: 10; 
 }
 
 .z2 { /*mittig*/
-    background-image: url('bilder/skyline mittig.png');
+    background-image: url('20JhrBilder/skyline\ mittig.png');
     background-size: auto 65%;
     z-index: 20; 
 }
 
 .z3 { /*vorne*/
-    background-image: url('bilder/skyline vorne.png');
+    background-image: url('20JhrBilder/skyline\ vorne.png');
     background-size: auto 50%; /*die Verhältnisse manuell angepasst*/
     z-index: 30;
 }
@@ -90,7 +90,7 @@ body {
 }
 
 .z4 {
-    background-image: url('bilder/stadt.png');
+    background-image: url('20JhrBilder/stadt.png');
     background-size: auto 100%; 	/*fixe Bildhöhe (100%). Bildbreite wird proportional angepasst.*/
     z-index: 40;
 }
