@@ -428,7 +428,7 @@ body, html {
 
 
 
-
+/*==========================================================================================================================*/
 @media screen and (max-width: 2023px) {
     /* -----------------------------------Steinzeit----------------------------- */
   .runner {
@@ -534,7 +534,7 @@ body, html {
 
 
 
-
+/*==========================================================================================================================*/
 @media screen and (max-width: 3700px) {
     /* -----------------------------------Steinzeit----------------------------- */
     .runner {
@@ -1029,3 +1029,33 @@ body, html {
         /* ... weitere Anpassungen für andere Elemente im Antike-Panel */
     }
 }
+
+
+/*---------------------------------20.Jahrhundert---------------------------------*/
+    .timeline-item[data-index="5"] {
+        position: relative;
+        width: 20px;
+        height: 20px;
+        background-image: url('20JhrBilder/icon_20jh.png'); /* Pfad zum Computer-Bild */
+        background-color: #ccc; /* Standardfarbe für die Punkte */
+        z-index: 2;
+        background-size: 25px 25px;
+        background-repeat: no-repeat;
+        background-position: center;
+        cursor: pointer;
+        pointer-events: all;
+        margin: 0 5vw;
+        border: none;
+        box-shadow: 3px 4px #444;
+    }
+
+    .timeline-item.active {
+        background-color: #ffffff;
+        width: 50px; /* Größere Breite für den Computer */
+        height: 50px;
+        background-size: 80px 80px;
+    }
+
+    .timeline-item.active {
+        background-color: #ffffff;
+    }
