@@ -159,11 +159,11 @@ ScrollTrigger.create({  //nicht in der Timeline
   invalidateOnRefresh: true,
   onEnter: () => {
     gsap.to(".auto", {left: "5vw", duration: 2, ease: "power1.out" }); //Auto fährt ein
-    gsap.to(".box1", {left: "15vw", duration: 2, ease: "power1.out" }); //Text einblenden
+    gsap.to(".box1", {left: "35vw", duration: 2, ease: "power1.out" }); //Text einblenden
   },
   onLeaveBack: () => {
     gsap.to(".auto", {left: "5vw", duration:0});
-    gsap.to(".box1", {left: "15vw"});
+    gsap.to(".box1", {left: "35vw"});
   }
 });
 
@@ -251,15 +251,13 @@ box.forEach(box => {
 
 //Ab hier taucht die nächste Box auf
 //Das sind die realen Pixelwerte 
-/*
+
 //>>TEXT1
 function getFirstTarget() {
   const posProzent1 = 500 / straße.width;
       const target1 = getCityScrollAmount() * posProzent1;
       return target1;
 }
-
-
 
 //Ausblenden
 gsap.to(".box1", {
@@ -277,228 +275,212 @@ gsap.to(".box1", {
 });
 
 
-//>>TEXT2
-function getSecondTarget() {
-  const posProzent2 = 600 / straße.width;
-      const target2 = getCityScrollAmount() * posProzent2;
-      return target2;
-}
-const secondTarget = getSecondTarget();
 
-
-//Einblenden
-gsap.to(".box2", {
-  opacity: 1,
-  scrollTrigger: {
+/*=========================================================================================================================*/
+//>>Text2, 3, 4 für die 20TH CENTURY TECHNOLOGY
+ScrollTrigger.create({
     trigger: container,
     containerAnimation: scroll,
-    scrub: true,
-    start:  () => `+=${secondTarget}px left`,
-    end:() => `+=${secondTarget+150}px left`,
+    start: "left+=40% center", // Startet etwas früher als das Schwert
+    end: "left+=45% center",   // Endet kurz danach
+    toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
     invalidateOnRefresh: true,
+    onEnter: () => gsap.fromTo(".box2, .box3, .box4",
+        {
+            opacity: 0,
+            y: 20, // Startet leicht unterhalb und wird hochbewegt
+        },
+        {
+            opacity: 1,
+            y: 0,
+            duration: 0.6, // Schnell einblenden
+            ease: "power2.out",
+        }
+    ),
+    onLeaveBack: () => gsap.to(".box2, .box3, .box4", {
+        opacity: 0,
+        y: 20,
+        duration: 0.3, // Schnell ausblenden
+        ease: "power1.in"
+    }),
+
+    onEnterBack: () => gsap.to(".box2, .box3, .box4", {
+        opacity: 1,
+        y: 0,
+        duration: 0.6, // Schnell einblenden
+        ease: "power2.out",
+      }
+    ),
+    
+    onLeave: () => gsap.to(".box2, .box3, .box4", {
+        opacity: 0,
+        duration: 0.3,
+        ease: "power1.in"
+    }),
+});
+
+gsap.to(".box2, .box3, .box4", {
+  x: -350, // exakt entgegengesetzt zur containerAnimation
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,  // deine Timeline
+    start: "left left",
+    end: "right right",     // passe nach Bedarf an
+    scrub: true                  // wichtig: kontinuierliche Bewegung!
   }
 });
 
-//Ausblenden
-gsap.to(".box2", {
-  opacity: 0,
-  scrollTrigger: {
+//>>Text5, 6 für das INTERNET
+ScrollTrigger.create({
     trigger: container,
     containerAnimation: scroll,
-    scrub: true,
-    start:  () => `+=${secondTarget+150}px left`,
-    end: "right right",
+    start: "left+=51% center", // Startet etwas früher als das Schwert
+    end: "left+=58% center",   // Endet kurz danach
+    toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
     invalidateOnRefresh: true,
-  }
+    markers: { startColor: "black", endColor: "purple"},
+    onEnter: () => gsap.fromTo(".box5, .box6",
+        {
+            opacity: 0,
+            y: 20, // Startet leicht unterhalb und wird hochbewegt
+        },
+        {
+            opacity: 1,
+            y: 0,
+            duration: 0.6, // Schnell einblenden
+            ease: "power2.out",
+        }),
+    onLeaveBack: () => gsap.to(".box5, .box6", {
+        opacity: 0,
+        y: 20,
+        duration: 0.3, // Schnell ausblenden
+        ease: "power1.in"
+    }),
+
+    onEnterBack: () => gsap.to(".box5, .box6", {
+        opacity: 1,
+        y: 0,
+        duration: 0.6, // Schnell einblenden
+        ease: "power2.out",
+      }
+    ),
+    
+    onLeave: () => gsap.to(".box5, .box6", {
+        opacity: 0,
+        y: 0,
+        duration: 0.3,
+        ease: "power1.in"
+    }),
 });
 
-
-//>>TEXT3
-
-//Einblenden
-gsap.to(".box3", {
-  opacity: 1,
-  scrollTrigger: {
-    trigger: container,
-    containerAnimation: scroll,
-    scrub: true,
-    start:  () => `+=${secondTarget+20}px left`,
-    end:() => `+=${secondTarget+170}px left`,
-    invalidateOnRefresh: true,
-  }
-});
-
-//Ausblenden
-gsap.to(".box3", {
-  opacity: 0,
-  scrollTrigger: {
-    trigger: container,
-    containerAnimation: scroll,
-    scrub: true,
-    start:  () => `+=${secondTarget+170}px left`,
-    end: "right right",
-    invalidateOnRefresh: true,
-  }
-});
-
-
-//>>TEXT4
-
-//Einblenden
-gsap.to(".box4", {
-  opacity: 1,
-  scrollTrigger: {
-    trigger: container,
-    containerAnimation: scroll,
-    scrub: true,
-    start:  () => `+=${secondTarget+40}px left`,
-    end:() => `+=${secondTarget+190}px left`,
-    invalidateOnRefresh: true,
-  }
-});
-
-//Ausblenden
-gsap.to(".box4", {
-  opacity: 0,
-  scrollTrigger: {
-    trigger: container,
-    containerAnimation: scroll,
-    scrub: true,
-    start:  () => `+=${secondTarget+190}px left`,
-    end: "right right",
-    invalidateOnRefresh: true,
-  }
-});
-
-
-//>>TEXT5
-function getFifthTarget() {
-  const posProzent1 = 1700 / straße.width;
-      const target1 = getCityScrollAmount() * posProzent1;
-      return target1;
-}
-const fifthTarget = getFifthTarget();
-
-//Einblenden
-gsap.to(".box5", {
-  opacity: 1,
-  scrollTrigger: {
-    trigger: container,
-    containerAnimation: scroll,
-    scrub: true,
-    start:  () => `+=${fifthTarget}px left`,
-    end:() => `+=${fifthTarget+120}px left`,
-    invalidateOnRefresh: true,
-  }
-});
-
-//Ausblenden
-gsap.to(".box5", {
-  opacity: 0,
-  scrollTrigger: {
-    trigger: container,
-    containerAnimation: scroll,
-    scrub: true,
-    start:  () => `+=${fifthTarget+120}px left`,
-    end: "right right",
-    invalidateOnRefresh: true,
-  }
-});
-
-
-//>>TEXT6
-
-//Einblenden
 gsap.to(".box6", {
-  opacity: 1,
+  x: -350, // exakt entgegengesetzt zur containerAnimation
   scrollTrigger: {
     trigger: container,
-    containerAnimation: scroll,
-    scrub: true,
-    start:  () => `+=${fifthTarget+20}px left`,
-    end:() => `+=${fifthTarget+140}px left`,
-    invalidateOnRefresh: true,
+    containerAnimation: scroll,  // deine Timeline
+    start: "left left",
+    end: "right right",     // passe nach Bedarf an
+    scrub: true                  // wichtig: kontinuierliche Bewegung!
   }
 });
 
-//Ausblenden
-gsap.to(".box6", {
-  opacity: 0,
-  scrollTrigger: {
+//>>Text7, 9 für das WWW
+ScrollTrigger.create({
     trigger: container,
     containerAnimation: scroll,
-    scrub: true,
-    start:  () => `+=${fifthTarget+140}px left`,
-    end: "right right",
+    start: "left+=63% center", // Startet etwas früher als das Schwert
+    end: "left+=67% center",   // Endet kurz danach
+    toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
     invalidateOnRefresh: true,
-  }
+    markers: { startColor: "black", endColor: "purple"},
+    onEnter: () => gsap.fromTo(".box7, .box9",
+        {
+            opacity: 0,
+            y: 20, // Startet leicht unterhalb und wird hochbewegt
+        },
+        {
+            opacity: 1,
+            y: 0,
+            duration: 0.6, // Schnell einblenden
+            ease: "power2.out",
+    }),
+    onLeaveBack: () => gsap.to(".box7, .box9", {
+        opacity: 0,
+        y: 20,
+        duration: 0.3, // Schnell ausblenden
+        ease: "power1.in"
+    }),
+    
+    onEnterBack: () => gsap.to(".box7, .box9", {
+        opacity: 1,
+        y: 0,
+        duration: 0.6, // Schnell einblenden
+        ease: "power2.out",
+      }
+    ),
+    
+    onLeave: () => gsap.to(".box7, .box9", {
+        opacity: 0,
+        y: 0,
+        duration: 0.3,
+        ease: "power1.in"
+    }),
 });
 
-
-//>>TEXT7
-function getSeventhTarget() {
-  const posProzent1 = 2200 / straße.width;
-      const target1 = getCityScrollAmount() * posProzent1;
-      return target1;
-}
-const seventhTarget = getSeventhTarget();
-
-//Einblenden
-gsap.to(".box7", {
-  opacity: 1,
-  scrollTrigger: {
-    trigger: container,
-    containerAnimation: scroll,
-    scrub: true,
-    start:  () => `+=${seventhTarget}px left`,
-    end:() => `+=${seventhTarget+125}px left`,
-    invalidateOnRefresh: true,
-  }
-});
-
-//Ausblenden
-gsap.to(".box7", {
-  opacity: 0,
-  scrollTrigger: {
-    trigger: container,
-    containerAnimation: scroll,
-    scrub: true,
-    start:  () => `+=${seventhTarget+125}px left`,
-    end: "right right",
-    invalidateOnRefresh: true,
-  }
-});
-
-
-//>>TEXT9
-
-//Einblenden
 gsap.to(".box9", {
-  opacity: 1,
+  x: -350,  //entgegengesetzt zum scroll
   scrollTrigger: {
     trigger: container,
     containerAnimation: scroll,
-    scrub: true,
-    start:  () => `+=${seventhTarget}px left`,
-    end:() => `+=${seventhTarget+125}px left`,
-    invalidateOnRefresh: true,
-  }
-});
-
-//Ausblenden
-gsap.to(".box9", {
-  opacity: 0,
-  scrollTrigger: {
-    trigger: container,
-    containerAnimation: scroll,
-    scrub: true,
-    start:  () => `+=${seventhTarget+125}px left`,
+    start: "left left",
     end: "right right",
-    invalidateOnRefresh: true,
+    scrub: true                  
   }
 });
 
 
+// //>>Text8 für das Endwort
+// ScrollTrigger.create({
+//     trigger: container,
+//     containerAnimation: scroll,
+//     start: "left+=68% center", // Startet etwas früher als das Schwert
+//     end: "right right",   // Endet kurz danach
+//     toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
+//     invalidateOnRefresh: true,
+//     markers: { startColor: "black", endColor: "purple"},
+//     onEnter: () => gsap.fromTo(".box8",
+//         {
+//             opacity: 0,
+//             y: 20, // Startet leicht unterhalb und wird hochbewegt
+//         },
+//         {
+//             opacity: 1,
+//             y: 0,
+//             duration: 0.6, // Schnell einblenden
+//             ease: "power2.out",
+//     }),
+//     // onLeaveBack: () => gsap.to(".box8", {
+//     //     opacity: 0,
+//     //     y: 20,
+//     //     duration: 0.3, // Schnell ausblenden
+//     //     ease: "power1.in"
+//     // }),
+    
+//     // onEnterBack: () => gsap.to(".box8", {
+//     //     opacity: 1,
+//     //     y: 0,
+//     //     duration: 0.6, // Schnell einblenden
+//     //     ease: "power2.out",
+//     //   }
+//     // ),
+    
+//     // onLeave: () => gsap.to(".box8", {
+//     //     opacity: 0,
+//     //     y: 0,
+//     //     duration: 0.3,
+//     //     ease: "power1.in"
+//     //}),
+// });
 //>>TEXT8
 function getLastTarget() {
   const posProzent1 = 2600 / straße.width;
@@ -518,135 +500,7 @@ gsap.to(".box8", {
     end:() => `+=${lastTarget+150}px left`,
     invalidateOnRefresh: true,
   }
-});*/
-
-// //Ausblenden
-// gsap.to(".box8", {
-//   opacity: 0,
-//   scrollTrigger: {
-//     trigger: container,
-//     containerAnimation: scroll,
-//     scrub: true,
-//     start:  () => `+=${lastTarget+150}px left`,
-//     end: "right right",
-//     invalidateOnRefresh: true,
-//   }
-// });
-
-
-/*=========================================================================================================================*/
-
-ScrollTrigger.create({
-    trigger: container,
-    containerAnimation: scroll,
-    start: "center center", // Startet etwas früher als das Schwert
-    end: "center+=10% center",   // Endet kurz danach
-    toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
-    invalidateOnRefresh: true,
-    onEnter: () => gsap.fromTo(".box2",
-        {
-            opacity: 0,
-            y: 20 // Startet leicht unterhalb und wird hochbewegt
-        },
-        {
-            opacity: 1,
-            y: 0,
-            //duration: 0.6, // Schnell einblenden
-            ease: "power2.out"
-        }
-    ),
-    onLeaveBack: () => gsap.to(".box2", {
-        opacity: 0,
-        y: 20,
-        //duration: 0.3, // Schnell ausblenden
-        ease: "power1.in"
-    })
 });
-
-/* // --- SPRECHBLASE Animation (antike-sprechblase) ---
-        ScrollTrigger.create({
-            trigger: antikePanel,
-            containerAnimation: horizontalScrollTween,
-            start: "left+=62% center", // Startet etwas früher als das Schwert
-            end: "left+=30% center",   // Endet kurz danach
-            toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
-            invalidateOnRefresh: true,
-            onEnter: () => gsap.fromTo(".antike-sprechblase",
-                {
-                    opacity: 0,
-                    y: 20 // Startet leicht unterhalb und wird hochbewegt
-                },
-                {
-                    opacity: 1,
-                    y: 0,
-                    duration: 0.6, // Schnell einblenden
-                    ease: "power2.out"
-                }
-            ),
-            onLeaveBack: () => gsap.to(".antike-sprechblase", {
-                opacity: 0,
-                y: 20,
-                duration: 0.3, // Schnell ausblenden
-                ease: "power1.in"
-            })
-        });
-
-
-    // --- pixel-SPRECHBLASE Animation 
-        ScrollTrigger.create({
-            trigger: antikePanel,
-            containerAnimation: horizontalScrollTween,
-            start: "left+=70% center", // Startet etwas früher als das Schwert
-            end: "left+=30% center",   // Endet kurz danach
-            toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
-            invalidateOnRefresh: true,
-            onEnter: () => gsap.fromTo(".pixel-sprechblase_a",
-                {
-                    opacity: 0,
-                    y: 20 // Startet leicht unterhalb und wird hochbewegt
-                },
-                {
-                    opacity: 1,
-                    y: 0,
-                    duration: 0.6, // Schnell einblenden
-                    ease: "power2.out"
-                }
-            ),
-            onLeaveBack: () => gsap.to(".pixel-sprechblase_a", {
-                opacity: 0,
-                y: 20,
-                duration: 0.3, // Schnell ausblenden
-                ease: "power1.in"
-            })
-        });
-
-    // INFO1 Animation
-    ScrollTrigger.create({
-    trigger: '#antike',
-    containerAnimation: horizontalScrollTween,
-    start: 'left+=30% center',
-    end: 'left+=40% center',
-    toggleActions: 'play none none reverse',
-    invalidateOnRefresh: true,
-    onEnter: () => gsap.fromTo('#antike .info1_a',
-        {
-        bottom: '-100px',
-        opacity: 0
-        },
-        {
-        bottom: '63%',
-        opacity: 1,
-        duration: 0.8,
-        ease: 'back.out(2)'
-        }
-    ),
-    onLeaveBack: () => gsap.to('#antike .info1_a', {
-        bottom: '-100px',
-        opacity: 0,
-        duration: 0.4,
-        ease: 'power1.in'
-    })
-    }); */
 
 //=== POPUP ==========================================
 //Wenn man auf die box9 klickt, dann wird das Fenster sichtbar.
