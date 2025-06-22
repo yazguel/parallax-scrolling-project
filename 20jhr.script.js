@@ -534,6 +534,91 @@ gsap.to(".box8", {
 // });
 
 
+/* // --- SPRECHBLASE Animation (antike-sprechblase) ---
+        ScrollTrigger.create({
+            trigger: antikePanel,
+            containerAnimation: horizontalScrollTween,
+            start: "left+=62% center", // Startet etwas früher als das Schwert
+            end: "left+=30% center",   // Endet kurz danach
+            toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
+            invalidateOnRefresh: true,
+            onEnter: () => gsap.fromTo(".antike-sprechblase",
+                {
+                    opacity: 0,
+                    y: 20 // Startet leicht unterhalb und wird hochbewegt
+                },
+                {
+                    opacity: 1,
+                    y: 0,
+                    duration: 0.6, // Schnell einblenden
+                    ease: "power2.out"
+                }
+            ),
+            onLeaveBack: () => gsap.to(".antike-sprechblase", {
+                opacity: 0,
+                y: 20,
+                duration: 0.3, // Schnell ausblenden
+                ease: "power1.in"
+            })
+        });
+
+
+    // --- pixel-SPRECHBLASE Animation 
+        ScrollTrigger.create({
+            trigger: antikePanel,
+            containerAnimation: horizontalScrollTween,
+            start: "left+=70% center", // Startet etwas früher als das Schwert
+            end: "left+=30% center",   // Endet kurz danach
+            toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
+            invalidateOnRefresh: true,
+            onEnter: () => gsap.fromTo(".pixel-sprechblase_a",
+                {
+                    opacity: 0,
+                    y: 20 // Startet leicht unterhalb und wird hochbewegt
+                },
+                {
+                    opacity: 1,
+                    y: 0,
+                    duration: 0.6, // Schnell einblenden
+                    ease: "power2.out"
+                }
+            ),
+            onLeaveBack: () => gsap.to(".pixel-sprechblase_a", {
+                opacity: 0,
+                y: 20,
+                duration: 0.3, // Schnell ausblenden
+                ease: "power1.in"
+            })
+        });
+
+    // INFO1 Animation
+    ScrollTrigger.create({
+    trigger: '#antike',
+    containerAnimation: horizontalScrollTween,
+    start: 'left+=30% center',
+    end: 'left+=40% center',
+    toggleActions: 'play none none reverse',
+    invalidateOnRefresh: true,
+    onEnter: () => gsap.fromTo('#antike .info1_a',
+        {
+        bottom: '-100px',
+        opacity: 0
+        },
+        {
+        bottom: '63%',
+        opacity: 1,
+        duration: 0.8,
+        ease: 'back.out(2)'
+        }
+    ),
+    onLeaveBack: () => gsap.to('#antike .info1_a', {
+        bottom: '-100px',
+        opacity: 0,
+        duration: 0.4,
+        ease: 'power1.in'
+    })
+    }); */
+
 //=== POPUP ==========================================
 //Wenn man auf die box9 klickt, dann wird das Fenster sichtbar.
 document.getElementById("openPopup").addEventListener("click", () => {
