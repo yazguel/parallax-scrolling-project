@@ -251,7 +251,7 @@ box.forEach(box => {
 
 //Ab hier taucht die nächste Box auf
 //Das sind die realen Pixelwerte 
-
+/*
 //>>TEXT1
 function getFirstTarget() {
   const posProzent1 = 500 / straße.width;
@@ -518,7 +518,7 @@ gsap.to(".box8", {
     end:() => `+=${lastTarget+150}px left`,
     invalidateOnRefresh: true,
   }
-});
+});*/
 
 // //Ausblenden
 // gsap.to(".box8", {
@@ -532,6 +532,32 @@ gsap.to(".box8", {
 //     invalidateOnRefresh: true,
 //   }
 // });
+
+
+/*=========================================================================================================================*/
+//>>TEXT1
+function getFirstTarget() {
+  const posProzent1 = 500 / straße.width;
+      const target1 = getCityScrollAmount() * posProzent1;
+      return target1;
+}
+
+
+
+//Ausblenden
+gsap.to(".box1", {
+  opacity: 0,
+  scrollTrigger: {
+    trigger: container,
+    containerAnimation: scroll,
+    scrub: true,
+    start: () => `${getFirstTarget()}px left`,
+    end:() => `${getFirstTarget()}px left`,
+    invalidateOnRefresh: true,
+    markers: true,
+    id: "box",
+  }
+});
 
 
 /* // --- SPRECHBLASE Animation (antike-sprechblase) ---
