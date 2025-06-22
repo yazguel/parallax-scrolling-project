@@ -667,6 +667,7 @@ body, html {
             position: relative; /* Container für absolute Positionierung */
             background: #4a75a1;
             margin-left: 0vw; 
+            border: solid 10px yellow;
         }
 
         /* .panel#antike {
@@ -1055,19 +1056,17 @@ body, html {
         width: 50px; /* Größere Breite für den Computer */
         height: 50px;
         background-size: 80px 80px;
-    }
-
-    .timeline-item.active {
-        background-color: #ffffff;
-    }   
+    } 
 
     /*--------Innerer Container für meine Epoche.---------------------------------------------------*/
     #zwanzigstes-jahrhundert {
     position: relative;     /*relativ, da absolute skyline*/
     height: 100vh;   
-    width: 100%;
+    /*width: 300vw; --> vielleicht so*/
 
     image-rendering: pixelated;
+    border: solid 10px red;
+
     }
 
     /*--------Skyline---------------------------------------------------*/
@@ -1266,7 +1265,7 @@ body, html {
     }*/
 
 
-    /*--------Infotexte---------------------------------------------------*/
+    /*--------Infotexte---------------------------------------------------
     .infobox {
     background-color: #fffde7;
     color: #000;
@@ -1281,10 +1280,10 @@ body, html {
     z-index: 50;
     margin-left: 100px;
     margin-top: -50px;
-    }
+    }*/
 
-    /*----------------------------------------------------------------------*/
-    /*sprechbalse*/
+    /*----------------------------------------------------------------------
+    /*sprechbalse
     .sprechblase {
     position: absolute;
 
@@ -1327,7 +1326,7 @@ body, html {
     z-index: 2;
     }
 
-    /*Dreieck unten*/
+    /*Dreieck unten
     .sprechblase::after {
     content: "";
     position: absolute;
@@ -1339,7 +1338,7 @@ body, html {
     border-top-color: white;
     }
 
-    .box1 { /*Willkommen*/
+    .box1 { /*Willkommen
     position: absolute;
     left: -100vw;
     bottom: 40vh; 
@@ -1347,7 +1346,7 @@ body, html {
     transition: opacity 0.3s ease;
     }
 
-    .box2 { /*Rundfunk*/
+    .box2 { /*Rundfunk
     position: absolute;
     left: 15vw;
     bottom: 67vh; 
@@ -1355,7 +1354,7 @@ body, html {
     transition: opacity 0.3s ease;
     }
 
-    .box3 { /*Telefon*/
+    .box3 { /*Telefon
     position: absolute;
     left: 17vw;
     bottom: 55vh; 
@@ -1363,7 +1362,7 @@ body, html {
     transition: opacity 0.3s ease;
     }
 
-    .box4 { /*Computer*/
+    .box4 { /*Computer
     position: absolute;
     left: 20vw;
     bottom: 43vh; 
@@ -1371,7 +1370,7 @@ body, html {
     transition: opacity 0.3s ease;
     }
 
-    .box5 { /*Internet*/
+    .box5 { /*Internet
     position: absolute;
     left: 18vw;
     bottom: 43vh; 
@@ -1379,7 +1378,7 @@ body, html {
     transition: opacity 0.3s ease;
     }
 
-    .box6 { /*APARNET*/
+    .box6 { /*APARNET
     position: absolute;
     left: 20vw;
     bottom: 57vh; 
@@ -1388,7 +1387,7 @@ body, html {
     transition: opacity 0.3s ease;
     }
 
-    .box7 { /*WWW*/
+    .box7 { /*WWW
     position: absolute;
     left: 20vw;
     bottom: 51vh;
@@ -1397,7 +1396,7 @@ body, html {
     transition: opacity 0.3s ease;
     }
 
-    .box8 { /*Ende*/
+    .box8 { /*Ende
     position: absolute;
     left: 15vw;
     bottom: 40vh; 
@@ -1407,21 +1406,21 @@ body, html {
     width: 400px;
     }
 
-    .box9 { /*WWW*/
+    .box9 { /*WWW
     position: absolute;
     left: 15vw;
     bottom: 40vh;
     max-width: 400px;
     opacity: 0;
-    }
+    }*/
 
-    /*--------PopUp---------------------------------------------------*/
+    /*--------PopUp---------------------------------------------------
     .popup {
     display: none;
     position: fixed;
     top: 50%;
     left: 50%;
-    transform: translate(-50%, -50%); /*zentrieren*/
+    transform: translate(-50%, -50%); /*zentrieren
     background: white;
     padding: 1em;
     padding-left: 1.7em;
@@ -1451,4 +1450,4 @@ body, html {
     #openPopup {
     z-index: 99;
     pointer-events: auto;
-    }
+    }*/
