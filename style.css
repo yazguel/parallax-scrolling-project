@@ -666,7 +666,10 @@ body, html {
         #antike {
             position: relative; /* Container für absolute Positionierung */
             background: #4a75a1;
-            margin-left: 0vw; 
+            margin-left: 0vw;
+            overflow: hidden;
+
+
         }
 
         /* .panel#antike {
