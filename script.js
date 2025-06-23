@@ -122,6 +122,7 @@ const tlzukunft = gsap.timeline({
       pin: true,
       scrub: true,
       markers: true, // nur zur visuellen Kontrolle
+      invalidateOnRefresh: true,
     }
   });
   
