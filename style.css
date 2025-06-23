@@ -48,7 +48,7 @@ body {
 
 .eras div {
     font-size: 10vw;
-    white-space: nowrap;
+    
     margin: 0;
     flex-shrink: 0;
     border: 10px solid black;
@@ -120,10 +120,30 @@ body {
     height: 100px;
     left: 100vh;
     bottom: 50vh;
-    
 }
-/*
-.pixel-sprechblase_a::after {
+
+#industrialisierung_sprechblase2 {
+    font-size: 11px;
+    height: 100px;
+    left: 180vh;
+    bottom: 50vh;
+}
+
+#industrialisierung_sprechblase3 {
+    font-size: 11px;
+    height: 100px;
+    left: 260vh;
+    bottom: 50vh;
+}
+
+#industrialisierung_sprechblase4 {
+    font-size: 11px;
+    height: 100px;
+    left: 340vh;
+    bottom: 50vh;
+}
+
+.sprechblase::after {
     content: "";
     position: absolute;
     bottom: -20px;
@@ -136,7 +156,7 @@ body {
     z-index: 3;
 }
 
-.pixel-sprechblase_a::before {
+.sprechblase::before {
     content: "";
     position: absolute;
     bottom: -24px;
@@ -148,7 +168,18 @@ body {
     border-top: 24px solid #000000;
     z-index: 2;
 }
-*/
+
+/*Dreieck unten*/
+.sprechblase::after {
+    content: "";
+    position: absolute;
+    bottom: -40px;
+    left: 30px;
+    width: 0;
+    height: 0;
+    border: 25px solid transparent;
+    border-top-color: white;
+}
 /*Button Lok*/
 #toggleButton{
     position: absolute;
