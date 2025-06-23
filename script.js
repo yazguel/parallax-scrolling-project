@@ -17,7 +17,7 @@ const tween = gsap.to(eras, {
 
 ScrollTrigger.create({
     trigger:".erasWrapper",
-    start:"top",
+    start:"top top",
     end: () => `+=${getScrollAmount() * -1}`, //bestimmt die Schnelligkeit der Animation
     pin:true,
     animation:tween,
@@ -103,9 +103,9 @@ ScrollTrigger.create({
     markers: true
 });
 
-const heute = document.querySelector("#jetzth");
+/*const heute = document.querySelector("#jetzth");
 ScrollTrigger.create({
-    trigger: "#digitaler-mensch",
+    trigger: "#heute",
     containerAnimation: tween,
     start: "left left",
     end: "right right",
@@ -114,15 +114,23 @@ ScrollTrigger.create({
     onEnterBack: () => heute.style.opacity = 1,
     onLeaveBack: () => heute.style.opacity = 0,
     markers: false
-});
+});*/
 
+
+//Falcos JS Abschnitt
 const totalVH = 40000;
-const present = document.querySelector('#present')
-const sb1 = document.querySelector('#sb1')
+const totalDuration = 400; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
+const vhToSec = totalDuration / totalVH;
 
-const tlPresent = gsap.timeline({
+const sb1 = document.querySelector('#sb1')
+const cloud1 = document.querySelector('#cloud')
+const cloud2 = document.querySelector('#cloud2')
+
+const heute = document.querySelector('#heute')
+
+const tlToday = gsap.timeline({
     scrollTrigger: {
-      trigger: present,
+      trigger: heute,
       start: "top top",
       end: `+=${totalVH}vh`, // wie lange der Scrollbereich sein soll
       pin: true,
@@ -131,5 +139,5 @@ const tlPresent = gsap.timeline({
     }
 })
 
-tlPresent
-.to(sb1, {})
+tlToday
+.to(cloud1, {x: "-40vw", duration: 2000 * vhToSec }, 2200 * vhToSec)
