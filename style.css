@@ -67,7 +67,7 @@ body {
 }
 
 #wolken {
-    background-image: url("./images/360_F_873115247_2BoWasTvTaQCWYwcQnuUE8zNeVHWHMgy.jpg");
+    background-image: url("./mittelalter/wolken.jpg");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -77,7 +77,7 @@ body {
 }
 
 #markt {
-    background-image: url("./images/mittelaltermark_pixelart_final.png");
+    background-image: url("./mittelalter/mittelaltermark_pixelart_final.png");
     background-repeat: no-repeat;
     background-position: left bottom;
     background-size: 13% 100%;
@@ -89,7 +89,7 @@ body {
 
 
 #presse {
-    background-image: url("./images/Holz-Druckpresse\ im\ Retro-Stil.png");
+    background-image: url("./mittelalter/Holz-Druckpresse\ im\ Retro-Stil.png");
      background-repeat: no-repeat;
     background-position: left bottom;
     background-size: auto 50%;
@@ -100,7 +100,7 @@ body {
 }
 
 #mönch {
-    background-image: url("./images/mönch.png");
+    background-image: url("./mittelalter/mönch.png");
     background-repeat: no-repeat;
     background-position: left bottom;
     background-size: auto 60%;
@@ -117,7 +117,7 @@ body {
   width: 100%;
   top: 80px;
   left: 0;
-  background-image: url("./images/charakter-removebg-preview.png");
+  background-image: url("./mittelalter/charakter-removebg-preview.png");
   background-repeat: no-repeat;
   background-size: auto 70%;
   background-position: left bottom;
@@ -162,7 +162,7 @@ body {
   position: relative;
   width: 20px;
   height: 20px;
-  background-image: url('./images/schwert.png'); /* Pfad zum Schwert-Bild */
+  background-image: url('./images/'); /* Pfad zum Schwert-Bild */
   background-color: #ccc; /* Standardfarbe für die Punkte */
   z-index: 2;
   background-size: 50px 50px;
@@ -331,7 +331,7 @@ body {
   max-width: 300px;
   image-rendering: pixelated;
   box-shadow: 5px 5px 0px #000000;
-  z-index: 501;
+  z-index: 99;
 }
 
 .pixel-sprechblase::after {
@@ -344,7 +344,7 @@ body {
   border-left: 15px solid transparent;
   border-right: 15px solid transparent;
   border-top: 20px solid #ffffff;
-  z-index: 3;
+  z-index: 99;
 }
 #sb1{
     opacity: 0;
