@@ -163,7 +163,7 @@ ScrollTrigger.create({  //nicht in der Timeline
   },
   onLeaveBack: () => {
     gsap.to(".auto", {left: "5vw", duration:0});
-    gsap.to(".box1", {left: "35vw"});
+    gsap.to(".box1", {left: "15vw"});
   }
 });
 
@@ -304,19 +304,19 @@ ScrollTrigger.create({
         ease: "power1.in"
     }),
 
-    onEnterBack: () => gsap.to(".box2, .box3, .box4", {
-        opacity: 1,
-        y: 0,
-        duration: 0.6, // Schnell einblenden
-        ease: "power2.out",
-      }
-    ),
+    // onEnterBack: () => gsap.to(".box2, .box3, .box4", {
+    //     opacity: 1,
+    //     y: 0,
+    //     duration: 0.6, // Schnell einblenden
+    //     ease: "power2.out",
+    //   }
+    // ),
     
-    onLeave: () => gsap.to(".box2, .box3, .box4", {
-        opacity: 0,
-        duration: 0.3,
-        ease: "power1.in"
-    }),
+    // onLeave: () => gsap.to(".box2, .box3, .box4", {
+    //     opacity: 0,
+    //     duration: 0.3,
+    //     ease: "power1.in"
+    // }),
 });
 
 gsap.to(".box2, .box3, .box4", {
@@ -357,20 +357,20 @@ ScrollTrigger.create({
         ease: "power1.in"
     }),
 
-    onEnterBack: () => gsap.to(".box5, .box6", {
-        opacity: 1,
-        y: 0,
-        duration: 0.6, // Schnell einblenden
-        ease: "power2.out",
-      }
-    ),
+    // onEnterBack: () => gsap.to(".box5, .box6", {
+    //     opacity: 1,
+    //     y: 0,
+    //     duration: 0.6, // Schnell einblenden
+    //     ease: "power2.out",
+    //   }
+    // ),
     
-    onLeave: () => gsap.to(".box5, .box6", {
-        opacity: 0,
-        y: 0,
-        duration: 0.3,
-        ease: "power1.in"
-    }),
+    // onLeave: () => gsap.to(".box5, .box6", {
+    //     opacity: 0,
+    //     y: 0,
+    //     duration: 0.3,
+    //     ease: "power1.in"
+    // }),
 });
 
 gsap.to(".box6", {
@@ -411,20 +411,20 @@ ScrollTrigger.create({
         ease: "power1.in"
     }),
     
-    onEnterBack: () => gsap.to(".box7, .box9", {
-        opacity: 1,
-        y: 0,
-        duration: 0.6, // Schnell einblenden
-        ease: "power2.out",
-      }
-    ),
+    // onEnterBack: () => gsap.to(".box7, .box9", {
+    //     opacity: 1,
+    //     y: 0,
+    //     duration: 0.6, // Schnell einblenden
+    //     ease: "power2.out",
+    //   }
+    // ),
     
-    onLeave: () => gsap.to(".box7, .box9", {
-        opacity: 0,
-        y: 0,
-        duration: 0.3,
-        ease: "power1.in"
-    }),
+    // onLeave: () => gsap.to(".box7, .box9", {
+    //     opacity: 0,
+    //     y: 0,
+    //     duration: 0.3,
+    //     ease: "power1.in"
+    // }),
 });
 
 gsap.to(".box9", {
