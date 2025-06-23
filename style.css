@@ -655,7 +655,7 @@ body, html {
 
         .panel_antike {
             flex: 0 0 100vw;
-            width: 200vw;
+            width: 100vw;
             height: 100vh;
             display: flex;
             align-items: center;
@@ -667,9 +667,6 @@ body, html {
             position: relative; /* Container für absolute Positionierung */
             background: #4a75a1;
             margin-left: 0vw;
-            overflow: hidden;
-
-
         }
 
         /* .panel#antike {
