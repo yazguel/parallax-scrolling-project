@@ -119,7 +119,7 @@ ScrollTrigger.create({
 
 //Falcos JS Abschnitt
 const totalVH = 40000;
-const totalDuration = 400; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
+const totalDuration = 80; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
 const vhToSec = totalDuration / totalVH;
 
 const sb1 = document.querySelector('#sb1')
@@ -132,12 +132,14 @@ const tlToday = gsap.timeline({
     scrollTrigger: {
       trigger: heute,
       start: "top top",
-      end: `+=${totalVH}vh`, // wie lange der Scrollbereich sein soll
+      end: () => `+=${totalVH}vh`, // wie lange der Scrollbereich sein soll
       pin: true,
-      scrub: true,
+      pinSpacing: true,
+      scrub: false, //kein scrolling in der Haltezeit
       markers: true, // nur zur visuellen Kontrolle
     }
 })
-
 tlToday
-.to(cloud1, {x: "-40vw", duration: 2000 * vhToSec }, 2200 * vhToSec)
+.to({}, { duration: 2 })  // Freeze
+.to("#cloud", { x: "100vw", duration: 5000  * vhToSec }, 2200 * vhToSec)
+.to("#cloud2", { x: "50vw", duration: 5000  * vhToSec }, 2200 * vhToSec)

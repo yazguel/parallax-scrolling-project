@@ -2,6 +2,7 @@
 body {
     margin: 0;
     padding: 0;
+    height: 300vh;
     font-family: sans-serif;
     overflow-x: hidden;
 }
@@ -273,8 +274,13 @@ body {
     width: 100vw; /* oder wie breit dein Inhalt ist */
     border: none;
     overflow: hidden;
+    position: absolute;
 }
 #city {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
     background-image: url("images/citiy.png");
     background-repeat: no-repeat;
     background-position: left bottom;
@@ -304,7 +310,16 @@ body {
     border: none;
     z-index: 2;
 }
+#cloud, #cloud2 {
+    width: 100vw;
+    height: 100vh;
+}
 #office {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
     background-image: url("images/office_transparent.png");
     background-repeat: no-repeat;
     background-position: left bottom;
@@ -314,6 +329,7 @@ body {
    
 }
 #character {
+    position: absolute;
     background-image: url("images/falco.png");
     background-repeat: no-repeat;
     background-position-x: 5%;
@@ -327,9 +343,16 @@ body {
 .today-info{
     position: absolute;
     background-color: grey;
-    width: 300px;
-    height: 1px;
+    top: 50px;
+    left: 50px;
+    width: auto;
+    max-height: 80px;
     z-index: 20;
+}
+.today-info p{
+    font-size: 15px;
+    font-weight: bold;
+    padding: 15px;
 }
 
 
