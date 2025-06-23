@@ -66,7 +66,7 @@ body {
     border: none;
 }
 
-#ebene1 {
+#wolken {
     background-image: url("./images/360_F_873115247_2BoWasTvTaQCWYwcQnuUE8zNeVHWHMgy.jpg");
     background-repeat: repeat-x;
     background-position: left bottom;
@@ -76,7 +76,7 @@ body {
     width: 800vw;
 }
 
-#ebene2 {
+#markt {
     background-image: url("./images/mittelaltermark_pixelart_final.png");
     background-repeat: no-repeat;
     background-position: left bottom;
@@ -124,7 +124,7 @@ body {
     z-index: 6;
 }
 
-#ebene7 {
+#presse {
     background-image: url("./images/Holz-Druckpresse\ im\ Retro-Stil.png");
      background-repeat: no-repeat;
     background-position: left bottom;
@@ -135,7 +135,7 @@ body {
     width: 780vw;
 }
 
-#ebene8 {
+#mönch {
     background-image: url("./images/mönch.png");
     background-repeat: no-repeat;
     background-position: left bottom;
@@ -402,5 +402,8 @@ body {
 }
 #sb7{
   opacity: 0;
+  width: 300px;
 }
-
+#sb8{
+  opacity: 0;
+}

@@ -43,14 +43,14 @@ function getIndustrieScrollAmount() {
 }
 
 const settings = [
-  { selector: "#ebene1", speed: -1},
-  { selector: "#ebene2", speed: -0.992},
+  { selector: "#wolken", speed: -1},
+  { selector: "#markt", speed: -0.992},
   { selector: "#ebene3", speed: 0},
   { selector: "#ebene4", speed: 0},
   { selector: "#ebene5", speed: 0 },
   { selector: "#ebene6", speed: 0 },
-  { selector: "#ebene7", speed: -0.992},
-  { selector: "#ebene8", speed: -0.992},
+  { selector: "#presse", speed: -0.992},
+  { selector: "#mönch", speed: -0.992},
   { selector: "#ebene9", speed: 0 },
 ];
 
@@ -136,6 +136,7 @@ const sb4 = document.querySelector("#sb4");
 const sb5 = document.querySelector("#sb5");
 const sb6 = document.querySelector("#sb6");
 const sb7 = document.querySelector("#sb7");
+const sb8 = document.querySelector("#sb8");
 const totalVH = 40000;
 const totalDuration = 400;
 const vhToSec = totalDuration / totalVH;
@@ -166,5 +167,7 @@ tlmittelalter
 .to(sb6, {opacity: 1, duration: 10 * vhToSec}, 251 * vhToSec)
 .to(sb6, {opacity: 0, duration: 5 * vhToSec}, 301 * vhToSec)
 .to(sb7, {opacity: 1, duration: 10 * vhToSec}, 301 * vhToSec)
-.to(sb7, {opacity: 0, duration: 5 * vhToSec}, 351 * vhToSec);
+.to(sb7, {opacity: 0, duration: 5 * vhToSec}, 351 * vhToSec)
+.to(sb8, {opacity: 1, duration: 10 * vhToSec}, 351 * vhToSec)
+.to(sb8, {opacity: 0, duration: 5 * vhToSec}, 401 * vhToSec);
 
