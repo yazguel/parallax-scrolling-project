@@ -339,7 +339,7 @@ body {
 #mittelalter{
       width: 100vw;
     height: 100vh;
-    background-size: 41vw 82vh;
+    background-size: 43vw 86vh;
     background-image: url("images/nils.png");
     background-repeat: no-repeat;
     background-position: center;
@@ -381,14 +381,14 @@ body {
 #zuge{
       width: 100vw;
     height: 100vh;
-    background-size: 15vw 55vh;
+    background-size: 13.5vw 55vh;
     background-image: url("images/emma.png");
     background-repeat: no-repeat;
     background-position: center;
     border: none;
     z-index: 600;
     position: absolute;
-    right: 13vw; 
+    right: 14vw; 
     top: 35vh;
     opacity: 0;
 }
@@ -546,17 +546,17 @@ body {
   opacity: 0;
 }
 #samedcan{
-    left: 88%;
+    left: 89.5%;
   bottom: 50.5%;
   opacity: 0;
 }
 #nils{
-    left: 50%;
-  bottom: 53%;
+    left: 51%;
+  bottom: 53.5%;
   opacity: 0;
 }
 #maria{
-    left: 24.5%;
+    left: 25.5%;
   bottom: 57%;
   opacity: 0;
 }
@@ -571,7 +571,7 @@ body {
   opacity: 0;
 }
 #adelia{
-    left: 75%;
+    left: 76%;
   bottom: 45.5%;
   opacity: 0;
 }

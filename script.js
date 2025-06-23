@@ -107,6 +107,8 @@ const adelia = document.querySelector("#adelia");
 const mittelalter = document.querySelector("#mittelalter");
 const info = document.querySelector("#info");
 const steinzeit = document.querySelector("#steinzeit");
+const nyc = document.querySelector("#nyc");
+const ursprung = document.querySelector("#ursprung");
 
 const totalVH = 40000;
 const totalDuration = 400; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
@@ -149,10 +151,18 @@ const tlzukunft = gsap.timeline({
   .to(lasse, { opacity: 1, duration: 1000  * vhToSec}, 36500 * vhToSec)
   .to(yaz, { opacity: 1, duration: 1000  * vhToSec}, 38000 * vhToSec)
   .to(rom, { opacity: 1, duration: 1000  * vhToSec}, 38000 * vhToSec)
-  .to(falco, { opacity: 1, duration: 1000  * vhToSec}, 38800 * vhToSec)
-  .to(info, { opacity: 1, duration: 1000  * vhToSec}, 38800 * vhToSec)
-  .to(samedcan, { opacity: 1, duration: 1000  * vhToSec}, 38990 * vhToSec)
-  .to("#steinzeit", { opacity: 1, duration: 1000  * vhToSec}, 38990 * vhToSec);
+  .to(falco, { opacity: 1, duration: 1000  * vhToSec}, 38300 * vhToSec)
+  .to(info, { opacity: 1, duration: 1000  * vhToSec}, 38300 * vhToSec)
+  .to(samedcan, { opacity: 1, duration: 1000  * vhToSec}, 38900 * vhToSec)
+  .to("#steinzeit", { opacity: 1, duration: 1000  * vhToSec}, 38900 * vhToSec)
+  .to(maria, { opacity: 1, duration: 1000  * vhToSec}, 39100 * vhToSec)
+  .to(nyc, { opacity: 1, duration: 1000  * vhToSec}, 39100 * vhToSec)
+  .to(adelia, { opacity: 1, duration: 1000  * vhToSec}, 39400 * vhToSec)
+  .to("#ursprung", { opacity: 1, duration: 1000  * vhToSec}, 39400 * vhToSec)
+  .to(emma, { opacity: 1, duration: 1000  * vhToSec}, 39700 * vhToSec)
+  .to("#zuge", { opacity: 1, duration: 1000  * vhToSec}, 39700 * vhToSec)
+  .to(nils, { opacity: 1, duration: 1000  * vhToSec}, 40000 * vhToSec)
+  .to("#mittelalter", { opacity: 1, duration: 1000  * vhToSec}, 40000 * vhToSec);
 
   
   
