@@ -386,11 +386,22 @@ body, html {
 
 #steinzeit .lagerFeuer {
     position: absolute;
-    bottom: 70px;
+    bottom: 200px;
     left: 46%;
     width: 350px;
     height: 350px;
     background: url('bilder/feuer.png') no-repeat center/contain;
+
+
+}
+
+.lagerFeuer-Holz {
+    position: absolute;
+    bottom: -50px;
+    left: 50%;
+    width: 350px;
+    height: 350px;
+    background: url('bilder/holz.png') no-repeat center/contain;
 
 
 }
@@ -489,7 +500,7 @@ body, html {
 
   #steinzeit .lagerFeuer {
     position: absolute;
-    bottom: 25px;
+    bottom: 200px;
     left: 50%;
     width: 350px;
     height: 350px;
@@ -497,6 +508,16 @@ body, html {
 
 
   }
+    .lagerFeuer-Holz {
+        position: absolute;
+        bottom: -50px;
+        left: 50%;
+        width: 350px;
+        height: 350px;
+        background: url('bilder/holz.png') no-repeat center/contain;
+
+
+    }
 
   #steinzeit .textfeld2{
     position: absolute;
@@ -587,11 +608,21 @@ body, html {
 
     #steinzeit .lagerFeuer {
         position: absolute;
-        bottom: 90px;
+        bottom: 150px;
         left: 50%;
         width: 350px;
         height: 350px;
         background: url('bilder/feuer1.gif') no-repeat center/contain;
+
+
+    }
+    .lagerFeuer-Holz {
+        position: absolute;
+        bottom: -20px;
+        left: 50.2%;
+        width: 300px;
+        height: 300px;
+        background: url('bilder/holz.png') no-repeat center/contain;
 
 
     }
