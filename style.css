@@ -655,12 +655,12 @@ body, html {
 
         .panel {
             flex: 0 0 100vw;
-            width: 100vw;
+            width: 200vw;
             height: 100vh;
             display: flex;
             align-items: center;
             justify-content: center;
-            overflow-x: hidden;
+            
         }
     
 
