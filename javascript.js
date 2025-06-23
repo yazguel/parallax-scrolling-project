@@ -27,15 +27,7 @@ ScrollTrigger.create({
 })
 
 
-//Parallax-Effekt Industrialisierung
-/*
-const layers = document.querySelectorAll(".ebene"); //gibt alle Elemente der Klasse "ebene" zurück
 
-function getScrollAmountIndustrialisierung(){
-    let layersWidth = layers.scrollWidth;
-    return -(layersWidth - window.innerWidth);
-}
-*/
 
 function getIndustrieScrollAmount() {
     const industrie = document.querySelector("#mittelalter");
@@ -45,13 +37,8 @@ function getIndustrieScrollAmount() {
 const settings = [
   { selector: "#wolken", speed: -1},
   { selector: "#markt", speed: -0.992},
-  { selector: "#ebene3", speed: 0},
-  { selector: "#ebene4", speed: 0},
-  { selector: "#ebene5", speed: 0 },
-  { selector: "#ebene6", speed: 0 },
   { selector: "#presse", speed: -0.992},
   { selector: "#mönch", speed: -0.992},
-  { selector: "#ebene9", speed: 0 },
 ];
 
 settings.forEach(({ selector, speed }) => {
@@ -64,71 +51,13 @@ settings.forEach(({ selector, speed }) => {
         start: "left right",
         end: "right left",
         scrub: true,
-        containerAnimation: tween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
+        containerAnimation: tween, 
         invalidateOnRefresh: true,
         markers: true
     }
   });
 }); 
 
-/*  
-  gsap.to(el, {
-    x: () => getIndustrieScrollAmount() * speed,
-    ease: "none",
-    scrollTrigger: {
-      trigger: "#industrialisierung",
-      start: "left center",
-      end: "right center",
-      containerAnimation: tween,
-      scrub: true,
-      invalidateOnRefresh: true,
-      markers: false
-    }
-  });
-});
-*/
-
-/*
-const layers = [
-  { selector: "#ebene1", speed: 0 },
-  { selector: "#ebene2", speed: 0.2 },
-  { selector: "#ebene3", speed: 0.4 },
-  { selector: "#ebene4", speed: 0.6 },
-  { selector: "#ebene5", speed: 0.8 },
-  { selector: "#ebene6", speed: 1 },
-  { selector: "#ebene7", speed: 1.2 },
-  { selector: "#ebene8", speed: 1.4 },
-];
-
-layers.forEach(layer => {
-  const elem = document.querySelector(layer.selector);
-  gsap.to(elem, {
-    x: () => getScrollAmount() * layer.speed,
-    ease: "none",
-    scrollTrigger: {
-      trigger: ".erasWrapper",
-      start: "top top",
-      end: () => `+=${getScrollAmount() * -1}`,
-      scrub: true,
-      invalidateOnRefresh: true
-    }
-  });
-});
-*/
-
-/*
-gsap.to(".ebene", {
-    backgroundPositionX: (i) => `-${getScrollAmount() * speeds[i]}px`,
-    ease: "none",
-    scrollTrigger: {
-        trigger: ".erasWrapper",
-        start: "top top",
-        end: () => `+=${getScrollAmount() * -1}`,
-        scrub: true,
-        invalidateOnRefresh: true
-    }
-});
-*/
 const sb1 = document.querySelector("#sb1"); // Ersetze "#sb1" mit dem korrekten Selektor für sb1
 const sb2 = document.querySelector("#sb2");
 const sb3 = document.querySelector("#sb3");

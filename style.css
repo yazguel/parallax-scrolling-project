@@ -87,42 +87,6 @@ body {
     width: 800vw;
 }
 
-#ebene3 {
-    background-image: url("");
-    background-repeat: no-repeat;
-    background-position: left bottom;
-    background-size: auto 70%;
-    border: none;
-    z-index: 3;
-    position: fixed;
-}
-
-#ebene4 {
-    background-image: url("images/Ebene_5\ vorletzte\ Hügelebene\ mit\ Kirche.png");
-    background-repeat: repeat-x;
-    background-position: left bottom;
-    background-size: auto 100%;
-    border: none;
-    z-index: 4;
-}
-
-#ebene5 {
-    background-image: url("images/Ebene_4\ Hügel\ mit\ Wald\ und\ Fabriken.png");
-    background-repeat: repeat-x;
-    background-position: left bottom;
-    background-size: auto 100%;
-    border: none;
-    z-index: 5;
-}
-
-#ebene6 {
-    background-image: url("images/Ebene3_Feld\ und\ erster\ Hügel.png");
-    background-repeat: repeat-x;
-    background-position: left bottom;
-    background-size: auto 100%;
-    border: none;
-    z-index: 6;
-}
 
 #presse {
     background-image: url("./images/Holz-Druckpresse\ im\ Retro-Stil.png");
