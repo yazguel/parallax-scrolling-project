@@ -239,6 +239,32 @@ body {
     left: 40vw; 
     bottom: 5vh;
 }
+#auto8 {
+    width: 100vw;
+    height: 100vh;
+    background-size: 8vw 13vh;
+    background-image: url("images/auto2.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 6;
+    position: absolute;
+    left: 40vw; 
+    bottom: 5vh;
+}
+#auto9 {
+    width: 100vw;
+    height: 100vh;
+    background-size: 8vw 13vh;
+    background-image: url("images/auto2.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 6;
+    position: absolute;
+    left: 40vw; 
+    bottom: 5vh;
+}
 #auto2 {
     width: 100vw;
     height: 100vh;
@@ -252,7 +278,59 @@ body {
     right: 40vw; 
     bottom: 20vh;
 }
+#auto6 {
+    width: 100vw;
+    height: 100vh;
+    background-size: 2vw 4vh;
+    background-image: url("images/AUTO FLIEGT.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 2;
+    position: absolute;
+    right: 40vw; 
+    bottom: 20vh;
+}
+#auto7 {
+    width: 100vw;
+    height: 100vh;
+    background-size: 2vw 4vh;
+    background-image: url("images/AUTO FLIEGT.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 2;
+    position: absolute;
+    right: 40vw; 
+    bottom: 20vh;
+}
 #auto3 {
+    width: 100vw;
+    height: 100vh;
+    background-size: 2vw 4vh;
+    background-image: url("images/auto2.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 4;
+    position: absolute;
+    left: 40vw; 
+    bottom: -3vh;
+}
+#auto4 {
+    width: 100vw;
+    height: 100vh;
+    background-size: 2vw 4vh;
+    background-image: url("images/auto2.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 4;
+    position: absolute;
+    left: 40vw; 
+    bottom: -3vh;
+}
+#auto5 {
     width: 100vw;
     height: 100vh;
     background-size: 2vw 4vh;

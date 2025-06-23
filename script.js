@@ -109,6 +109,12 @@ const info = document.querySelector("#info");
 const steinzeit = document.querySelector("#steinzeit");
 const nyc = document.querySelector("#nyc");
 const ursprung = document.querySelector("#ursprung");
+const auto4 = document.querySelector("#auto4");
+const auto5 = document.querySelector("#auto5");
+const auto6 = document.querySelector("#auto6");
+const auto7 = document.querySelector("#auto7");
+const auto8 = document.querySelector("#auto8");
+const auto9 = document.querySelector("#auto9");
 
 const totalVH = 40000;
 const totalDuration = 400; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
@@ -135,6 +141,7 @@ const tlzukunft = gsap.timeline({
   .to(sb2, { opacity: 0, duration: 800  * vhToSec}, 7800 * vhToSec)
   .to(auto2, { right: "-40vw", duration: 4500  * vhToSec}, 6140 * vhToSec)
   .to(sb3, { opacity: 1, duration: 1000  * vhToSec}, 8800 * vhToSec)
+  .to(auto8, { left: "-40vw", duration: 2000 * vhToSec }, 8800 * vhToSec)
   .to(sb3, { opacity: 0, duration: 800  * vhToSec}, 14000 * vhToSec)
   .to(sb4, { opacity: 1, duration: 1000  * vhToSec}, 15000 * vhToSec)
   .to(sb4, { opacity: 0, duration: 800  * vhToSec}, 21000 * vhToSec)
