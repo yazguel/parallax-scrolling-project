@@ -274,7 +274,7 @@ body {
     width: 100vw; /* oder wie breit dein Inhalt ist */
     border: none;
     overflow: hidden;
-    position: absolute;
+    position: relative;
 }
 #city {
     top: 0;
