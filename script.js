@@ -120,7 +120,7 @@ function getScrollAmount(){
 }
 
 //Animation horizontalScroll
-const tween = gsap.to(horizontalSection, {
+const horizontalScrollTween = gsap.to(horizontalSection, {
     x: getScrollAmount,
     duration: 3, //hier nicht relevant, da die Animation mit Scrub im Scroll Trigger an die Scroll-Position geknüpft wird
     ease: "none"
@@ -131,7 +131,7 @@ ScrollTrigger.create({
     start:"top",
     end: () => `+=${getScrollAmount() * -1}`, //bestimmt die Schnelligkeit der Animation
     pin:true,
-    animation:tween,
+    animation:horizontalScrollTween,
     scrub:1,
     invalidateOnRefresh:true,
     markers:true

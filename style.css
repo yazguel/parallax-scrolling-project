@@ -660,7 +660,7 @@ body, html {
             display: flex;
             align-items: center;
             justify-content: center;
-            
+            border: solid 10px black;
         }
     
 
