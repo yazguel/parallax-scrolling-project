@@ -653,9 +653,9 @@ body, html {
             background-color: #ffffff;
         }
 
-        .panel {
+        .panel_antike {
             flex: 0 0 100vw;
-            width: 100vw;
+            width: 200vw;
             height: 100vh;
             display: flex;
             align-items: center;

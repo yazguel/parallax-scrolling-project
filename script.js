@@ -556,33 +556,7 @@ if (antikePanel) {
         });
 
 
-    // --- pixel-SPRECHBLASE Animation 
-        ScrollTrigger.create({
-            trigger: antikePanel,
-            containerAnimation: horizontalScrollTween,
-            start: "left+=70% center", // Startet etwas früher als das Schwert
-            end: "left+=30% center",   // Endet kurz danach
-            toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
-            invalidateOnRefresh: true,
-            onEnter: () => gsap.fromTo(".pixel-sprechblase_a",
-                {
-                    opacity: 0,
-                    y: 20 // Startet leicht unterhalb und wird hochbewegt
-                },
-                {
-                    opacity: 1,
-                    y: 0,
-                    duration: 0.6, // Schnell einblenden
-                    ease: "power2.out"
-                }
-            ),
-            onLeaveBack: () => gsap.to(".pixel-sprechblase_a", {
-                opacity: 0,
-                y: 20,
-                duration: 0.3, // Schnell ausblenden
-                ease: "power1.in"
-            })
-        });
+    
 
     // INFO1 Animation
     ScrollTrigger.create({
