@@ -113,8 +113,7 @@ body, html {
     width: 100vw;
     height: 100vh;
     flex-shrink: 0;
-    /* background: lightgray; */
-    background: #4a75a1;
+    background: lightgray; 
     display: flex;
     align-items: center;
     justify-content: center;
@@ -684,43 +683,31 @@ body, html {
             background-color: #ffffff;
         }
 
-        .panel_antike {
-            flex: 0 0 100vw;
-            width: 100vw;
-            height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-    
-
         #antike {
             position: relative; /* Container für absolute Positionierung */
+            width: 200vw;
+            height: 100vh;
             background: #4a75a1;
-            margin-left: 0vw;
+            z-index: -5;
         }
 
-        /* .panel#antike {
-            background: #4a75a1;
-        } */
-
-        .hintergrund_antike_rechts {
+        .hintergrund_antike {
             position: absolute;
-            left: 100%;
-            bottom: -50px;
-            width: 90%;
-            height: 100%;
-            background-image: url('./antike/layer_full_buildings.png');
-            background-size: auto; /* Höhe auf 40% der Viewport-Höhe, Breite proportional */
+            width: 2880px;
+            /*width: 200vw;       oder: 2880px */
+            height: 900px;
+            bottom: -2vw;
+            background-image: url('./antike/Hintergrund_antike_laptop.png');
             background-repeat: no-repeat;
-            background-position: center top;
-            z-index: 9;
+            background-size: cover;
+            background-position: left top;
+            z-index: -1;
             image-rendering: pixelated;
         }
 
         .stimmzettel {
             position: absolute;
-            left: 150%;
+            left: 160vw;
             bottom: 0;
             top: 70%;
             width: 30%;
@@ -732,81 +719,19 @@ body, html {
             z-index: 15;
         }
 
-        .vordergrund_boden_rechts_antike {
-            position: absolute;
-            bottom: -90px;
-            left: 100%;
-            width: 90%;
-            height: 100%;
-            background-image: url('./antike/layer_ground.png');
-            background-attachment: fixed;
-            /*background-size: 1580px 790px;*/
-            background-size: auto 40vh;
-            background-repeat: no-repeat;
-            background-position: bottom center;
-            z-index: 9;
-            image-rendering: pixelated;
-        }
-
-        .vordergrund_boden_links_antike {
-            position: absolute;
-            bottom: -100px;
-            right: 0;
-            width: 100%;
-            height: 100%;
-            background-image: url('./antike/layer_ground.png');
-            background-attachment: fixed;
-            background-size: auto 40vh;
-            background-repeat: no-repeat;
-            background-position: bottom center;
-            z-index: 9;
-            image-rendering: pixelated;
-        }
-
-        .hintergrund_antike_links {
-            position: absolute;
-            right: 0;
-            bottom: 25%;
-            width: 100%;
-            height: 100%;
-            background-image: url('./antike/antike_links_hintergrund.png');
-            background-size: cover;            
-            background-repeat: no-repeat;
-            background-position: center top;
-            z-index: 10;
-            image-rendering: pixelated;
-        }
-
-        .pferd {
-            position: absolute;
-            /*left: -100vw;  /* Startposition weit links */
-            left: 0vw;
-            bottom: 0;
-            top: 50%;
-            width: 40%;
-            height: auto;
-            background-image: url("./antike/pferd.gif");
-            background-size: contain;
-            background-repeat: no-repeat; /* repeat */
-            image-rendering: pixelated;
-            z-index: 12;
-            transform: scaleX(-1);
-            opacity: -3;
-        }
          .pferd-wrapper {
             position: absolute;
             /*left: -100vw;  /* Startposition weit links */
             left: 0vw;
             bottom: 0;
-            top: 50%;
-            width: 40%;
+            top: 51%;
+            width: 20%;
             height: auto;
             /* background-image: url("./images/antike/pferd.gif"); */
             background-size: contain;
             background-repeat: no-repeat; /* repeat */
             image-rendering: pixelated;
             z-index: 12;
-            /* transform: scaleX(-1); */
             opacity: 1;
         }
 
@@ -827,7 +752,7 @@ body, html {
 
         .schwert {
             position: absolute;
-            left: 36%; 
+            left: 50vw; 
             top: 0%;
             bottom: 0;
             transform: rotate(10deg);
@@ -860,7 +785,7 @@ body, html {
         .column2 {
             position: absolute;
             top: 50%;
-            left: 100%;
+            left: 49%;
             width: 100%;
             height: 100vh;
             background-size: 980px;
@@ -876,7 +801,7 @@ body, html {
         .column3 {
             position: absolute;
             top: 50%;
-            left: 190%;
+            left: 100%;
             width: 100%;
             height: 100vh;
             background-size: 980px;
@@ -892,7 +817,7 @@ body, html {
         .antike-sprechblase {
             position: absolute;
            /* left: -1200px; /* Startet außerhalb des Bildschirms links */
-            left: 40vw;
+            left: 16vw;
             bottom: 43%;
             background: #ffffff;
             border: 4px solid #000000;
@@ -976,21 +901,21 @@ body, html {
 
         .info2_a {
             position: absolute;
-            bottom: 90%;
-            right: 10%;
+            bottom: 70%;
+            left: 20%;
             opacity: 0;
         }
 
         .info3_a {
-            position: relative;
+            position: absolute;
             bottom: 15%;
-            left: 100%;
+            left: 120vw;
             opacity: 0;
         }
 
         .info4_a {
-            position: relative;
-            left: 85%;
+            position: absolute;
+            left: 55%;
             opacity: 0;
         }
 
@@ -998,15 +923,15 @@ body, html {
         .sky-antike img {
             position: absolute;
             opacity: 0.7;
-            z-index: 0;
+            z-index: -2;
         }
 
         /*.cloud1_a { top: 24%; left: -10%; width: 150px;}/*das erste links*/
-        .cloud2_a { top: 20%; left: 44%; width: 140px;}
+        .cloud2_a { top: 20%; left: 34%; width: 140px;}
         .cloud3_a { top: 10%; left: 10%; width: 150px;} 
-        .cloud4_a { top: 30%; left: 60%; width: 130px;} 
-        .cloud5_a { top: 15%; left: 86%; width: 150px;} 
-        .cloud6_a { top: 28%; left: 110%; width: 100px;}
+        .cloud4_a { top: 30%; left: 45%; width: 130px;} 
+        .cloud5_a { top: 15%; left: 65%; width: 150px;} 
+        .cloud6_a { top: 28%; left: 70%; width: 100px;}
 
         /* responsive */
         @media (max-width: 768px) {

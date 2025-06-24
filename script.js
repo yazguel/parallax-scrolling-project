@@ -442,9 +442,9 @@ if (antikePanel) {
     );
 
    gsap.fromTo(".pferd-wrapper",
-    { x: "-120vw", opacity: 1}, // Startet 100vw links vom Viewport, unsichtbar
+    { x: "-90vw", opacity: 1}, // Startet 100vw links vom Viewport, unsichtbar
     {
-        x: "180vw", // Scrollt bis 250vw rechts vom Viewport (sehr weit raus)
+        x: "200vw", // Scrollt bis 250vw rechts vom Viewport (sehr weit raus)
         opacity: 1, // Wird beim Hereinkommen sichtbar
         ease: "none",
         scrollTrigger: {
@@ -531,8 +531,8 @@ if (antikePanel) {
         ScrollTrigger.create({
             trigger: antikePanel,
             containerAnimation: horizontalScrollTween,
-            start: "left+=62% center", // Startet etwas früher als das Schwert
-            end: "left+=30% center",   // Endet kurz danach
+            start: "left+=20% center", // Startet etwas früher als das Schwert
+            end: "left+=80% center",   // Endet kurz danach
             toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
             invalidateOnRefresh: true,
             onEnter: () => gsap.fromTo(".antike-sprechblase",
