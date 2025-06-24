@@ -752,11 +752,10 @@ body, html {
 
         .schwert {
             position: absolute;
-            left: 50vw; 
-            top: 0%;
+            left: 11vw; 
             bottom: 0;
             transform: rotate(10deg);
-            width: 15%;
+            width: 8%;
             height: auto;
             background-image: url("./antike/schwert.png");
             background-size: contain;
@@ -901,21 +900,23 @@ body, html {
 
         .info2_a {
             position: absolute;
-            bottom: 70%;
+            bottom: 65%;
             left: 20%;
             opacity: 0;
         }
 
         .info3_a {
             position: absolute;
-            bottom: 15%;
+            /* bottom: 15%; */
+            bottom: 64%;
             left: 120vw;
             opacity: 0;
         }
 
         .info4_a {
             position: absolute;
-            left: 55%;
+            bottom: 50%;
+            left: 130vw;
             opacity: 0;
         }
 
@@ -976,11 +977,6 @@ body, html {
     .info2_a {
         left: 120%;
         bottom: 40%;
-    }
-
-    .hintergrund_antike_rechts {
-        top: 0;
-        z-index: -2;
     }
         /* ... weitere Anpassungen für andere Elemente im Antike-Panel */
     }
