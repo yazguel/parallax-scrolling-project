@@ -51,7 +51,7 @@ body {
     
     margin: 0;
     flex-shrink: 0;
-    border: 10px solid black;
+    /*border: 10px solid black;*/
     height: 100%;
 }
 
@@ -115,34 +115,6 @@ body {
     opacity: 1; /* Anfangs unsichtbar */
 }
 
-#industrialisierung_sprechblase1 {
-    font-size: 11px;
-    height: 100px;
-    left: 100vh;
-    bottom: 50vh;
-}
-
-#industrialisierung_sprechblase2 {
-    font-size: 11px;
-    height: 100px;
-    left: 180vh;
-    bottom: 50vh;
-}
-
-#industrialisierung_sprechblase3 {
-    font-size: 11px;
-    height: 100px;
-    left: 260vh;
-    bottom: 50vh;
-}
-
-#industrialisierung_sprechblase4 {
-    font-size: 11px;
-    height: 100px;
-    left: 340vh;
-    bottom: 50vh;
-}
-
 .sprechblase::after {
     content: "";
     position: absolute;
@@ -180,6 +152,35 @@ body {
     border: 25px solid transparent;
     border-top-color: white;
 }
+
+#industrialisierung_sprechblase1 {
+    font-size: 11px;
+    height: 100px;
+    left: 100vh;
+    bottom: 50vh;
+}
+
+#industrialisierung_sprechblase2 {
+    font-size: 11px;
+    height: 100px;
+    left: 180vh;
+    bottom: 50vh;
+}
+
+#industrialisierung_sprechblase3 {
+    font-size: 11px;
+    height: 100px;
+    left: 260vh;
+    bottom: 50vh;
+}
+
+#industrialisierung_sprechblase4 {
+    font-size: 11px;
+    height: 100px;
+    left: 340vh;
+    bottom: 50vh;
+}
+
 /*Button Lok*/
 #toggleButton{
     position: absolute;
