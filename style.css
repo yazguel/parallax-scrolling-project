@@ -107,6 +107,7 @@ body {
     padding: 20px 15px;
     font-family: 'Press Start 2P', monospace;
     font-size: 11px;
+    line-height: 1.8;
     color: #000;
     max-width: 300px;
     image-rendering: pixelated;
@@ -156,28 +157,24 @@ body {
 
 #industrialisierung_sprechblase1 {
     font-size: 11px;
-    
     left: 100vh;
     bottom: 50vh;
 }
 
 #industrialisierung_sprechblase2 {
     font-size: 11px;
-    height: 100px;
     left: 180vh;
     bottom: 50vh;
 }
 
 #industrialisierung_sprechblase3 {
     font-size: 11px;
-    height: 100px;
     left: 260vh;
     bottom: 50vh;
 }
 
 #industrialisierung_sprechblase4 {
     font-size: 11px;
-    height: 100px;
     left: 340vh;
     bottom: 50vh;
 }
