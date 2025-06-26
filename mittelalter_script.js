@@ -58,14 +58,14 @@ settings.forEach(({ selector, speed }) => {
   });
 }); 
 
-const sb1 = document.querySelector("#sb1"); // Ersetze "#sb1" mit dem korrekten Selektor für sb1
-const sb2 = document.querySelector("#sb2");
-const sb3 = document.querySelector("#sb3");
-const sb4 = document.querySelector("#sb4");
-const sb5 = document.querySelector("#sb5");
-const sb6 = document.querySelector("#sb6");
-const sb7 = document.querySelector("#sb7");
-const sb8 = document.querySelector("#sb8");
+const sb1 = document.querySelector("#sb1m"); // Ersetze "#sb1" mit dem korrekten Selektor für sb1
+const sb2 = document.querySelector("#sb2m");
+const sb3 = document.querySelector("#sb3m");
+const sb4 = document.querySelector("#sb4m");
+const sb5 = document.querySelector("#sb5m");
+const sb6 = document.querySelector("#sb6m");
+const sb7 = document.querySelector("#sb7m");
+const sb8 = document.querySelector("#sb8m");
 const totalVH = 40000;
 const totalDuration = 400;
 const vhToSec = totalDuration / totalVH;
