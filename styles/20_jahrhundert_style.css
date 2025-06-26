@@ -20,7 +20,7 @@
 
 .back {
     background-color: rgb(177, 229, 245);
-    height: 60vh;
+    height: 100vh;
     width: auto;
     z-index: 0;
 }
@@ -128,17 +128,12 @@
 
 
 
-/*@keyframes float {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(100px); }
-}*/
-
 
 /*--------Auto---------------------------------------------------*/
 .auto {
     position: absolute;
     overflow: hidden;
-    z-index: 60;
+    z-index: 6;
 
     /*width: 356px; und height: 356px;
     SeitenVerhältnis ist 1:1*/
@@ -146,15 +141,16 @@
     width: 30vw;
     height: auto;
     bottom: 1vh;
-    left: 25vw; /*ganz links. Dann wird es nach rechts*/
+    left: 100vw; /*ganz links. Dann wird es nach rechts*/
 }
 
 .auto_spritesheet {
     /*width: 7200px;*/
     width: 2000%;   /*20 Frames*100%*/
-    height: auto;
+    height: 100%;
     margin: auto;
 
+    background-image: url('../images/zwanzigstesJahrhundert/auto20FR.png');
     position: absolute;
     z-index: 6;
     image-rendering: pixelated;
@@ -162,9 +158,10 @@
 
 .autoWrapper {
     position: relative;
+    height: 100vh; /*ich brauche eine höhe*/
 }
 
-/*--------Infotexte---------------------------------------------------*/
+/*--------Infotexte---------------------------------------------------
 .infobox {
   background-color: #fffde7;
   color: #000;
@@ -179,10 +176,10 @@
   z-index: 50;
   margin-left: 100px;
   margin-top: -50px;
-}
+}*/
 
 /*----------------------------------------------------------------------*/
-/*sprechbalse*/
+/*sprechbalse
 .sprechblase {
   position: absolute;
   background: #ffffff;
@@ -224,7 +221,7 @@
   z-index: 200;
 }
 
-/*Dreieck unten*/
+/*Dreieck unten
 .sprechblase::after {
   content: "";
   position: absolute;
@@ -236,7 +233,7 @@
   border-top-color: white;
 }
 
-.box1 { /*Willkommen*/
+.box1 { Willkommen
     position: absolute;
     left: -50vw;
     bottom: 40vh; 
@@ -244,7 +241,7 @@
     transition: opacity 0.3s ease;
 }
 
-.box2 { /*Rundfunk*/
+.box2 { Rundfunk
     position: absolute;
     left: 32vw;
     bottom: 67vh; 
@@ -252,7 +249,7 @@
     transition: opacity 0.3s ease;
 }
 
-.box3 { /*Telefon*/
+.box3 { Telefon
     position: absolute;
     left: 34vw;
     bottom: 55vh; 
@@ -260,7 +257,7 @@
     transition: opacity 0.3s ease;
 }
 
-.box4 { /*Computer*/
+.box4 { Computer
     position: absolute;
     left: 36vw;
     bottom: 43vh; 
@@ -268,7 +265,7 @@
     transition: opacity 0.3s ease;
 }
 
-.box5 { /*Internet*/
+.box5 { Internet
     position: absolute;
     left: 15vw;
     bottom: 40vh; 
@@ -276,7 +273,7 @@
     transition: opacity 0.3s ease;
 }
 
-.box6 { /*APARNET*/
+.box6 { APARNET
     position: absolute;
     left: 77vw;
     bottom: 57vh; 
@@ -285,7 +282,7 @@
     transition: opacity 0.3s ease;
 }
 
-.box7 { /*WWW*/
+.box7 { WWW
     position: absolute;
     left: 68vw;
     bottom: 53vh;
@@ -294,7 +291,7 @@
     transition: opacity 0.3s ease;
 }
 
-.box8 { /*Ende*/
+.box8 { Ende
     position: absolute;
     left: 35vw;
     bottom: 40vh; 
@@ -304,13 +301,13 @@
     width: 400px;
 }
 
-.box9 { /*WWW*/
+.box9 { WWW
     position: absolute;
     left: 37vw;
     bottom: 40vh;
     max-width: 400px;
     opacity: 0;
-}
+}*/
 
 /*--------PopUp---------------------------------------------------*/
 /*.popup {

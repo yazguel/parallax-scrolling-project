@@ -59,60 +59,60 @@ zwanzigstes_Jhr_settings.forEach(({selector,speed}) => {
 
 
 
-//=== AUTO.ANIMATIION ==========================================
-//Einfahrt-Animation abspielen wenn:
-ScrollTrigger.create({ 
-  trigger: container,
-  containerAnimation: horizontalScrollTween,
-  start: "left left",
-  invalidateOnRefresh: true,
-  onEnter: () => {
-    gsap.to(".auto", {left: "5vw", duration: 2, ease: "power1.out" }); //Auto fährt ein
-    gsap.to(".box1", {left: "15vw", duration: 2, ease: "power1.out" }); //Text einblenden
-  },
-  onLeaveBack: () => {
-    gsap.to(".auto", {left: "5vw", duration:0});
-    gsap.to(".box1", {left: "15vw"});
-  }
-});
+// //=== AUTO.ANIMATIION ==========================================
+// //Einfahrt-Animation abspielen wenn:
+// ScrollTrigger.create({ 
+//   trigger: container,
+//   containerAnimation: horizontalScrollTween,
+//   start: "left left",
+//   invalidateOnRefresh: true,
+//   onEnter: () => {
+//     gsap.to(".auto", {left: "5vw", duration: 2, ease: "power1.out" }); //Auto fährt ein
+//     //gsap.to(".box1", {left: "15vw", duration: 2, ease: "power1.out" }); //Text einblenden
+//   },
+//   onLeaveBack: () => {
+//     gsap.to(".auto", {left: "5vw", duration:0});
+//     //gsap.to(".box1", {left: "15vw"});
+//   }
+// });
 
-//Auto Spritesheet-Animation
-//startet NACH Einfahren 
-  gsap.to (".auto_spritesheet", {
-    x: "-100%",             //Bild bewegen
-    ease: "steps(20)",      //in 20 Schritten, da 20 Frames
-    scrollTrigger: {
-      trigger: container,
-      start: "left left",
-      end: "right+=500 right",
-      containerAnimation: horizontalScrollTween,
-      scrub: 1,  
-      toggleActions: "play pause resume reset",
-      invalidateOnRefresh: true,
-      id: "auto",
-    }
-  });
+// //Auto Spritesheet-Animation
+// //startet NACH Einfahren 
+//   gsap.to (".auto_spritesheet", {
+//     backgroundPosition: () => `${getCityScrollAmount() * -0.5}px bottom`, // oder "-100%" je nach Setup             //Bild bewegen
+//     ease: "steps(20)",      //in 20 Schritten, da 20 Frames
+//     scrollTrigger: {
+//       trigger: container,
+//       start: "left left",
+//       end: "right+=500 right",
+//       containerAnimation: horizontalScrollTween,
+//       scrub: 1,  
+//       toggleActions: "play pause resume reset",
+//       invalidateOnRefresh: true,
+//       id: "auto",
+//     }
+//   });
 
-  //Ausfahrt-Animation abspielen wenn:
-  ScrollTrigger.create({
-    trigger: container,
-    containerAnimation: horizontalScrollTween,
-    start: "right right",
-    end: "right right",
-    invalidateOnRefresh: true,
-    onEnter: () => {
-      gsap.to(".auto", {left: "100vw", duration: 1, ease: "power1.out" });
-      gsap.to(".box8", {left: "100vw", duration: 0.5, ease: "power1.out" });
-    },
-    onLeaveBack: () => {
-      gsap.to(".auto", {left: "5vw", duration:2});
-      gsap.to(".box8", {left: "15vw", duration:2})
-    }
-  });
+//   //Ausfahrt-Animation abspielen wenn:
+//   ScrollTrigger.create({
+//     trigger: container,
+//     containerAnimation: horizontalScrollTween,
+//     start: "right right",
+//     end: "right right",
+//     invalidateOnRefresh: true,
+//     onEnter: () => {
+//       gsap.to(".auto", {left: "100vw", duration: 1, ease: "power1.out" });
+//       //gsap.to(".box8", {left: "100vw", duration: 0.5, ease: "power1.out" });
+//     },
+//     onLeaveBack: () => {
+//       gsap.to(".auto", {left: "5vw", duration:2});
+//       //gsap.to(".box8", {left: "15vw", duration:2})
+//     }
+//   });
 
   
-//Auto korrekt auf der Straße positionieren
-//Man kann auf die einzelnen Eigenschaften width, height, top, left ... zugreifen 
+// Auto korrekt auf der Straße positionieren
+// Man kann auf die einzelnen Eigenschaften width, height, top, left ... zugreifen 
 const straße = stadt.getBoundingClientRect();
 const auto = document.querySelector(".auto");
 

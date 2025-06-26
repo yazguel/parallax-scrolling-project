@@ -75,7 +75,7 @@ body,html{
     background-image: url('../images/industrialisierung/Lok_Dampfmaschine_Icon_mitDampf.png'); /* Dampfmaschine */
 }
 .timeline-item[data-index="5"] {
-    background-image: url('../images/ursprung/stone.png'); /* Auto/Telefon/...? */
+    background-image: url('../images/zwanzigstesJahrhundert/telefonicon.png'); /* Auto/Telefon/...? */
 }
 .timeline-item[data-index="6"] {
     background-image: url('../images/ursprung/stone.png'); /* Computer? */
