@@ -83,6 +83,7 @@
     });
 
     // nach dem zoom automatisch zur ersten epoche scrollen
+    /*
     ScrollTrigger.create({
         trigger: ".zoom-section",
         start: "bottom bottom",
@@ -107,7 +108,7 @@
             });
         }
     });
-
+*/
     // timeline zurücksetzen, wenn man nach oben scrollt
     ScrollTrigger.create({
         trigger: horizontalWrapper,

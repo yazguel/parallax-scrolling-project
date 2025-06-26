@@ -1,8 +1,8 @@
 
 
-function getIndustrieScrollAmount() {
-    const industrie = document.querySelector("#mittelalter");
-    return -(industrie.scrollWidth - window.innerWidth);
+function getMittelalterScrollAmount() {
+    const mittelalter = document.querySelector("#mittelalter");
+    return -(mittelalter.scrollWidth - window.innerWidth);
 }
 
 const settings = [
@@ -15,7 +15,7 @@ const settings = [
 settings.forEach(({ selector, speed }) => {
   const el = document.querySelector(selector);
   gsap.to(el, {
-    backgroundPosition: () => `${getIndustrieScrollAmount() * speed}px bottom`,
+    backgroundPosition: () => `${getMittelalterScrollAmount() * speed}px bottom`,
     ease: "none",
     scrollTrigger: {
         trigger: "#trigger",
