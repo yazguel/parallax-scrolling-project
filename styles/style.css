@@ -1,0 +1,252 @@
+/* Pixel-Schriftart */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* allgemeines Styling-------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Press Start 2P', cursive;
+    overflow-x: hidden;
+    background: skyblue;
+}
+/* allgemeines Styling Ende---------------------------*/
+
+
+/* Timeline-------------------------------------------*/
+/* Grundstruktur */
+.timeline {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 80px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+
+/* horizontale Linie */
+.timeline-container {
+    position: absolute;
+    top: 50%;
+    height: 4px;
+    background-color: #ccc;
+    left: 0;
+    right: 0;
+    transform: translateY(-50%);
+}
+
+/* Icon für jede Epoche */
+.timeline-item {
+    position: relative;
+    width: 20px;
+    height: 20px;
+    background-color: #ccc; /* Standardfarbe für die Punkte */
+    z-index: 2;
+    background-size: 50px 50px;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+    pointer-events: all;
+    margin: 0 5vw;
+    border: none;
+    box-shadow: 3px 4px #444;
+}
+
+/* Werkzeuge für Icons */
+.timeline-item[data-index="0"] {
+    background-image: url('./images/stone.png'); /* Stein */
+}
+.timeline-item[data-index="1"] {
+    background-image: url('./images/stone.png'); /* Axt/Feuer? */
+}
+.timeline-item[data-index="2"] {
+    background-image: url('./images/stone.png'); /* Schwert/Demokratie? */
+}
+.timeline-item[data-index="3"] {
+    background-image: url('./images/stone.png'); /* Druckerpresse? */
+}
+.timeline-item[data-index="4"] {
+    background-image: url('./images/stone.png'); /* Dampfmaschine */
+}
+.timeline-item[data-index="5"] {
+    background-image: url('./images/stone.png'); /* Auto/Telefon/...? */
+}
+.timeline-item[data-index="6"] {
+    background-image: url('./images/stone.png'); /* Computer? */
+}
+.timeline-item[data-index="7"] {
+    background-image: url('./images/stone.png'); /* VR? */
+}
+
+/* Icon der aktiven Epoche wird hervorgehoben, größer und weißer Hintergrund statt grau */
+.timeline-item.active {
+    background-color: #ffffff;
+    width: 50px;
+    height: 50px;
+    background-size: 80px 80px;
+}
+
+/* Text unter Icon */
+.timeline-item .label {
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.7rem;
+    white-space: nowrap;
+    color: rgba(255, 255, 255, 0.51);
+    pointer-events: none;
+    text-align: center;
+}
+
+.timeline-item.active .label {
+    color: white;
+    zoom: 1.3; /*timeline zoom */
+    text-shadow: 1px 2px #4444449f;
+    top: 50px;
+}
+/* Timeline Ende--------------------------------------*/
+
+/* Intro----------------------------------------------*/
+.intro {
+    height: 150vh;
+}
+
+.intro-text {
+    position: absolute;
+    bottom: 10vh;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 1.5rem;
+    z-index: 10;
+}
+
+.scroll-down1 {
+    margin-top: 20px;
+    animation: scrollDown1 1.5s ease infinite;
+}
+
+.scroll-down1 i {
+    color: white;
+    font-size: 30px;
+}
+
+@keyframes scrollDown1 {
+    0% { transform: translateY(-15px); opacity: 0; }
+    50% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(15px); opacity: 0; }
+}
+/* Intro Ende----------------------------------------*/
+
+
+/* Horizontaler Bereich------------------------------*/
+.horizontal-wrapper {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.horizontal-scroll-section {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: max-content;
+}
+
+.horizontal-slide {
+    flex-shrink: 0;
+    background: lightgray; 
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
+/* Horizontaler Bereich Ende------------------------*/
+
+
+/* Infobox------------------------------------------*/
+        .infobox_antike {
+            background-color: #fffde7;
+            color: #000;
+            border: 4px solid #333;
+            padding: 0.8rem 0.9rem;
+            font-family: 'Press Start 2P', monospace;
+            font-size: 9px;
+            max-width: 500px;
+            line-height: 1.5;
+            box-shadow: 8px 8px 0 #000;
+            image-rendering: pixelated;
+            z-index: 11;
+            margin-left: 100px;
+            margin-top: -50px;
+        }
+
+        .infobox_antike h3 {
+            font-size: 11px;
+            margin-bottom: 15px;
+        }
+/* Infobox Ende-------------------------------------*/
+
+/* Sprechblase--------------------------------------*/
+        .antike-sprechblase {
+            position: absolute;
+           /* left: -1200px; /* Startet außerhalb des Bildschirms links */
+            left: 16vw;
+            bottom: 43%;
+            background: #ffffff;
+            border: 4px solid #000000;
+            padding: 20px 15px;
+            font-family: 'Press Start 2P', monospace;
+            font-size: 11px;
+            color: #000;
+            max-width: 300px;
+            image-rendering: pixelated;
+            box-shadow: 5px 5px 0px #000000;
+            z-index: 20;
+            opacity: 0; /* Anfangs unsichtbar */
+        }
+
+        .antike-sprechblase::after {
+            content: "";
+            position: absolute;
+            bottom: -20px;
+            left: 30px;
+            width: 0;
+            height: 0;
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-top: 20px solid #ffffff;
+            z-index: 20;
+        }
+
+        .antike-sprechblase::before {
+            content: "";
+            position: absolute;
+            bottom: -24px;
+            left: 29px;
+            width: 0;
+            height: 0;
+            border-left: 16px solid transparent;
+            border-right: 16px solid transparent;
+            border-top: 24px solid #000000;
+            z-index: 20;
+        }
+
+        /*Dreieck unten*/
+        .sprechblase::after {
+            content: "";
+            position: absolute;
+            bottom: -40px;
+            left: 30px;
+            width: 0;
+            height: 0;
+            border: 25px solid transparent;
+            border-top-color: white;
+        }
+/* Sprechblase Ende---------------------------------*/
