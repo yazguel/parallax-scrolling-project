@@ -1,3 +1,4 @@
+ window.addEventListener("DOMContentLoaded", () => {
  // timeline für den ursprungsabschnitt (sprechblase, charakterwechsel, zoom)
     const zoomTimeline = gsap.timeline({
         scrollTrigger: {
@@ -91,3 +92,4 @@
             duration: 0.5
         }, "<+0.5");
 
+    });
