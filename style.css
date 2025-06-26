@@ -32,13 +32,19 @@ body {
     border: none;
     z-index: 1;
 }
+
+#cloud, #cloud2, #cloud3, #cloud4, #cloud5{
+    width: 100vw;
+    height: 100vh;
+}
 #cloud {
     position: absolute;
     background-image: url("images/cloud.webp");
     background-repeat: no-repeat;
-    background-position-x: 10%;
-    background-position-y: 50%;
-    background-size: 20% 20%;
+    background-position: center;
+    background-size: 14vw 14vh;
+    left: -55vw;
+    top: 10vh;
     border: none;
     z-index: 2;
 }
@@ -46,16 +52,46 @@ body {
     position: absolute;
     background-image: url("images/cloud.webp");
     background-repeat: no-repeat;
-    background-position-x: 60%;
-    background-position-y: 30%;
-    background-size: 20% 20%;
+    background-position: center;
+    background-size: 14vw 14vh;
+    left: -55vw;
+    top: -28vh;
     border: none;
     z-index: 2;
 }
-#cloud, #cloud2 {
-    width: 100vw;
-    height: 100vh;
+#cloud3{
+    position: absolute;
+    background-image: url("images/cloud.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 14vw 14vh;
+    left: -55vw;
+    top: -18vh;
+    border: none;
+    z-index: 2;
 }
+#cloud4{
+    position: absolute;
+    background-image: url("images/cloud.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 14vw 14vh;
+    left: -55vw;
+    top: -8vh;
+    border: none;
+    z-index: 2;
+}
+#cloud5{
+    position: absolute;
+    background-image: url("images/cloud.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 14vw 14vh;
+    left: -55vw;
+    border: none;
+    z-index: 2;
+}
+
 #office {
     top: 0;
     left: 0;
@@ -82,6 +118,7 @@ body {
     border: none;
     z-index: 7;
 }
+
 .today-info{
     position: absolute;
     background-color: grey;
@@ -95,6 +132,21 @@ body {
     font-size: 15px;
     font-weight: bold;
     padding: 15px;
+}
+#sb1{
+    opacity: 0;
+}
+#sb2{
+    opacity: 0;
+}
+#sb3{
+    opacity: 0;
+}
+#sb4{
+    opacity: 0;
+}
+#sb5{
+    opacity: 0;
 }
 
 
