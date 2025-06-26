@@ -1,3 +1,299 @@
-#antike {
-    width: 200vw;
-}
+        #antike {
+            position: relative; /* Container für absolute Positionierung */
+            width: 200vw;
+            height: 100vh;
+            background: #4a75a1;
+            z-index: -5;
+        }
+
+        .hintergrund_antike {
+            position: absolute;
+            width: 2880px;
+            /*width: 200vw;       oder: 2880px */
+            height: 900px;
+            bottom: -2vw;
+            background-image: url('../images/antike/Hintergrund_antike_laptop.png');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: left top;
+            z-index: -1;
+            image-rendering: pixelated;
+        }
+
+        .stimmzettel {
+            position: absolute;
+            left: 160vw;
+            bottom: 0;
+            top: 70%;
+            width: 30%;
+            height: 30%;
+            background-image: url("../images/antike/stimmzettel.png");
+            background-size: contain;
+            background-repeat: no-repeat; /* repeat */
+            image-rendering: pixelated;
+            z-index: 15;
+        }
+
+         .pferd-wrapper {
+            position: absolute;
+            /*left: -100vw;  /* Startposition weit links */
+            left: 0vw;
+            bottom: 0;
+            top: 51%;
+            width: 20%;
+            height: auto;
+            /* background-image: url("./images/antike/pferd.gif"); */
+            background-size: contain;
+            background-repeat: no-repeat; /* repeat */
+            image-rendering: pixelated;
+            z-index: 12;
+            opacity: 1;
+        }
+
+        .pferd-stand, .pferd-anim {
+            position: absolute;
+            width: 100%;
+            top: 0;
+            left: 0;
+        }
+
+        .pferd-stand {
+            z-index: 4;
+        }
+       .pferd-anim {
+            z-index: 4;
+            opacity: 0;
+        }
+
+        .schwert {
+            position: absolute;
+            left: 11vw; 
+            bottom: 0;
+            transform: rotate(10deg);
+            width: 8%;
+            height: auto;
+            background-image: url("../images/antike/schwert.png");
+            background-size: contain;
+            background-repeat: no-repeat; /* repeat */
+            image-rendering: pixelated;
+            z-index: 12;
+            opacity: 0;
+        }
+
+        .column {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background-size: 980px;
+            background-image: url('../images/antike//säule\ neu.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            z-index: 16;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            image-rendering: pixelated;
+        }
+
+        .column2 {
+            position: absolute;
+            top: 50%;
+            left: 49%;
+            width: 100%;
+            height: 100vh;
+            background-size: 980px;
+            background-image: url('../images/antike/säule\ neu.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            z-index: 13;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            image-rendering: pixelated;
+        } 
+
+        .column3 {
+            position: absolute;
+            top: 50%;
+            left: 100%;
+            width: 100%;
+            height: 100vh;
+            background-size: 980px;
+            background-image: url('../images/antike/säule\ neu.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            z-index: 13;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+        } 
+
+
+/*sprechbalse*/
+        .antike-sprechblase {
+            position: absolute;
+           /* left: -1200px; /* Startet außerhalb des Bildschirms links */
+            left: 16vw;
+            bottom: 43%;
+            background: #ffffff;
+            border: 4px solid #000000;
+            padding: 20px 15px;
+            font-family: 'Press Start 2P', monospace;
+            font-size: 11px;
+            color: #000;
+            max-width: 300px;
+            image-rendering: pixelated;
+            box-shadow: 5px 5px 0px #000000;
+            z-index: 20;
+            opacity: 0; /* Anfangs unsichtbar */
+        }
+
+        .antike-sprechblase::after {
+            content: "";
+            position: absolute;
+            bottom: -20px;
+            left: 30px;
+            width: 0;
+            height: 0;
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-top: 20px solid #ffffff;
+            z-index: 20;
+        }
+
+        .antike-sprechblase::before {
+            content: "";
+            position: absolute;
+            bottom: -24px;
+            left: 29px;
+            width: 0;
+            height: 0;
+            border-left: 16px solid transparent;
+            border-right: 16px solid transparent;
+            border-top: 24px solid #000000;
+            z-index: 20;
+        }
+
+        /*Dreieck unten*/
+        .sprechblase::after {
+            content: "";
+            position: absolute;
+            bottom: -40px;
+            left: 30px;
+            width: 0;
+            height: 0;
+            border: 25px solid transparent;
+            border-top-color: white;
+        }
+
+        .infobox_antike {
+            background-color: #fffde7;
+            color: #000;
+            border: 4px solid #333;
+            padding: 0.8rem 0.9rem;
+            font-family: 'Press Start 2P', monospace;
+            font-size: 9px;
+            max-width: 500px;
+            line-height: 1.5;
+            box-shadow: 8px 8px 0 #000;
+            image-rendering: pixelated;
+            z-index: 11;
+            margin-left: 100px;
+            margin-top: -50px;
+        }
+
+        .infobox_antike h3 {
+            font-size: 11px;
+            margin-bottom: 15px;
+        }
+
+        .info1_a {
+            position: absolute;
+            /*bottom: 60px;*/
+            bottom: 0;
+            left: 10%;
+            opacity: 0;
+        }
+
+        .info2_a {
+            position: absolute;
+            bottom: 65%;
+            left: 20%;
+            opacity: 0;
+        }
+
+        .info3_a {
+            position: absolute;
+            /* bottom: 15%; */
+            bottom: 64%;
+            left: 120vw;
+            opacity: 0;
+        }
+
+        .info4_a {
+            position: absolute;
+            bottom: 50%;
+            left: 130vw;
+            opacity: 0;
+        }
+
+        /* wolken antike */
+        .sky-antike img {
+            position: absolute;
+            opacity: 0.7;
+            z-index: -2;
+        }
+
+        /*.cloud1_a { top: 24%; left: -10%; width: 150px;}/*das erste links*/
+        .cloud2_a { top: 20%; left: 34%; width: 140px;}
+        .cloud3_a { top: 10%; left: 10%; width: 150px;} 
+        .cloud4_a { top: 30%; left: 45%; width: 130px;} 
+        .cloud5_a { top: 15%; left: 65%; width: 150px;} 
+        .cloud6_a { top: 28%; left: 70%; width: 100px;}
+
+        /* responsive */
+        @media (max-width: 768px) {
+    .infobox_antike {
+        width: 30vw; /* Breiter auf kleineren Bildschirmen */
+        left: 10vw; /* Zentrierter */
+        font-size: 0.5rem;
+
+    }
+    .antike-sprechblase {
+        top: 60; /* Position anpassen */
+        font-size: 0.6rem;
+    }
+
+    .pferd-wrapper {
+        width: 60%;
+    }
+    .schwert {
+        width: 20%;
+        left: 20%;
+    }
+
+    .infobox_a {
+        transform: scale(0.6); 
+        font-size: 0.6rem;
+    }
+    .info4_a { /*ändern!! */
+        left: 40%;
+        bottom: 40%;
+    }
+
+    .info3_a {
+        left: 20%;
+        bottom: 50%;
+    }
+
+    .info1_a {
+        left: 100%;
+        bottom: 40%;
+    }
+
+    .info2_a {
+        left: 120%;
+        bottom: 40%;
+    }
+        /* ... weitere Anpassungen für andere Elemente im Antike-Panel */
+    }
+
