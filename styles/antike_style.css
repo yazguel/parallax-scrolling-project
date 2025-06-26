@@ -8,8 +8,8 @@
 
         .hintergrund_antike {
             position: absolute;
-            width: 2880px;
-            /*width: 200vw;       oder: 2880px */
+           /* width: 2880px;*/
+            width: 200vw;  
             height: 900px;
             bottom: -2vw;
             background-image: url('../images/antike/Hintergrund_antike_laptop.png');
