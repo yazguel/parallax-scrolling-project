@@ -65,7 +65,7 @@ const sb4 = document.querySelector("#sb4m");
 const sb5 = document.querySelector("#sb5m");
 const sb6 = document.querySelector("#sb6m");
 const sb7 = document.querySelector("#sb7m");
-const sb8 = document.querySelector("#sb8m");
+const dude = document.querySelector("#charecter");
 const totalVH = 40000;
 const totalDuration = 400;
 const vhToSec = totalDuration / totalVH;
@@ -96,6 +96,66 @@ tlmittelalter
 .to(sb6, {opacity: 1, duration: 10 * vhToSec}, 251 * vhToSec)
 .to(sb6, {opacity: 0, duration: 5 * vhToSec}, 301 * vhToSec)
 .to(sb7, {opacity: 1, duration: 10 * vhToSec}, 301 * vhToSec)
-.to(sb7, {opacity: 0, duration: 5 * vhToSec}, 351 * vhToSec)
-.to(sb8, {opacity: 1, duration: 10 * vhToSec}, 351 * vhToSec)
-.to(sb8, {opacity: 0, duration: 5 * vhToSec}, 401 * vhToSec);
+.to(sb7, {opacity: 0, duration: 5 * vhToSec}, 351 * vhToSec);
+//.to(dude, {opacity: 1, duration: 0 * vhToSec}, 0.01 * vhToSec)
+
+const charakter = document.querySelector("#charecter");
+
+gsap.set(charakter, { autoAlpha: 0 }); // Anfangszustand: unsichtbar
+
+ScrollTrigger.create({
+  trigger: "#mittelalter",
+  start: "-200px",     // wenn der Mittelalter-Bereich ins Blickfeld kommt
+  end: "right 30%",       // wenn er wieder raus ist
+  containerAnimation: tween,
+  onEnter: () => gsap.to(charakter, { autoAlpha: 1, duration: 0.1 }),
+  onLeave: () => gsap.to(charakter, { autoAlpha: 0, duration: 0.1 }),
+  onEnterBack: () => gsap.to(charakter, { autoAlpha: 1, duration: 0.1 }),
+  onLeaveBack: () => gsap.to(charakter, { autoAlpha: 0, duration: 0.1 }),
+});
+
+//Übergang
+/*
+ScrollTrigger.create({
+
+    trigger: '#mittelalter',
+    start:  'bottom+=3600 center+=-500',
+    end:    'bottom+=6300 center+=-650',
+    invalidateOnRefresh:true,
+    markers: {
+        startColor:  "#6ae051",
+        endColor:    "#de586c",
+        fontSize:    "14px",
+        indent:      20,
+        fontWeight: "bold"
+    },
+    onEnter: () => gsap.fromTo('.übergang',
+        { opacity: 0, scale: 0 },
+        { opacity: 1, scale: 1, duration: 0.8, ease: 'back.out(1.5)' }
+    ),
+
+    onLeave: () => gsap.to('.übergang', {
+        opacity: 0,
+        scale: 0,
+        duration: 0.5,
+        ease: 'power1.in'
+    }),
+
+    onEnterBack: () => {
+        gsap.fromTo('.übergang',
+            { opacity: 0, scale: 0 },
+            { opacity: 1, scale: 1, duration: 0.8, ease: 'back.out(1.5)' }
+        );
+    },
+
+    onLeaveBack: () => {
+        gsap.to('.übergang', {
+            opacity: 0,
+            scale: 0,
+            duration: 0.5,
+            ease: 'power1.in'
+        });
+    }
+
+});
+*/

@@ -370,7 +370,16 @@ body {
   width: 300px;
   left: 150px;
 }
-.pixel-sprechblase_m,
-.pixel-sprechblase_c {
-  z-index: 2000;
+/*
+.übergang{
+    position: absolute;
+    top: 50%; right: -33%;
+    width: 300vh;            
+    height: 300vh;
+    background: url('./mittelalter/uhr.png') center/contain no-repeat;
+    opacity: 0;
+    transform: translate(-50%, -50%) ;
+    pointer-events: none;
+    z-index: 10;
 }
+*/
