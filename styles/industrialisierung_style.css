@@ -1,3 +1,204 @@
+/* Industrialisierungs Container-Section*/
 #industrialisierung {
+    position: relative;
     width: 300vw;
+    height: 100%;
+    border: none;
+    overflow: hidden;
+    image-rendering: pixelated;
+
 }
+
+/* Hintergrundebenen Parallax-Effekt */
+.ebene {
+    position: absolute;
+    width: 300vw;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border: none;
+}
+
+#ebene1 {
+    background-image: url("../images/industrialisierung/Ebene8_Himmel.png");
+    background-repeat: repeat-x;
+    background-position: left bottom;
+    background-size: auto 100%;
+    border: none;
+    z-index: 1;
+}
+
+#ebene2 {
+    background-image: url("../images/industrialisierung/Ebene7_Wolken.png");
+    background-repeat: repeat-x;
+    background-position: left bottom;
+    background-size: auto 100%;
+    border: none;
+    z-index: 2;
+}
+
+#ebene3 {
+    background-image: url("../images/industrialisierung/Ebene6_Hügel\ ganz\ im\ HIntergrund.png");
+    background-repeat: repeat-x;
+    background-position: left bottom;
+    background-size: auto 100%;
+    border: none;
+    z-index: 3;
+}
+
+#ebene4 {
+    background-image: url("../images/industrialisierung/Ebene_5\ vorletzte\ Hügelebene\ mit\ Kirche.png");
+    background-repeat: repeat-x;
+    background-position: left bottom;
+    background-size: auto 100%;
+    border: none;
+    z-index: 4;
+}
+
+#ebene5 {
+    background-image: url("../images/industrialisierung/Ebene_4\ Hügel\ mit\ Wald\ und\ Fabriken.png");
+    background-repeat: repeat-x;
+    background-position: left bottom;
+    background-size: auto 100%;
+    border: none;
+    z-index: 5;
+}
+
+#ebene6 {
+    background-image: url("../images/industrialisierung/Ebene3_Feld\ und\ erster\ Hügel.png");
+    background-repeat: repeat-x;
+    background-position: left bottom;
+    background-size: auto 100%;
+    border: none;
+    z-index: 6;
+}
+
+#ebene7 {
+    background-image: url("../images/industrialisierung/Ebene2_Büsche\ am\ Gleis.png");
+    background-repeat: repeat-x;
+    background-position: left bottom;
+    background-size: auto 100%;
+    border: none;
+    z-index: 7;
+}
+
+#ebene8 {
+    background-image: url("../images/industrialisierung/Ebene1_Gleisbett\ mit\ Boden.png");
+    background-repeat: repeat-x;
+    background-position: left bottom;
+    background-size: auto 100%;
+    border: none;
+    z-index: 8;
+}
+
+/* Lok */
+#lok {
+    background-image: url("../images/industrialisierung/Lok_gif_aussen.gif"); /* Innenansicht wird über js gesteuert */
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: auto 100%;
+    border: none;
+    z-index: 9;
+}
+
+/* Infoboxen */
+#industrialisierung_info1 {
+    position: absolute;
+    font-size: 9px;
+    z-index: 8;
+    height: 100px;
+    top: 20vh;
+    left: 10vw;
+}
+
+#industrialisierung_info2 {
+    position: absolute;
+    font-size: 9px;
+    z-index: 8;
+    height: 100px;
+    top: 20vh;
+    right: 10vw;
+}
+
+/* Sprechblasen */
+.sprechblase {
+    position: absolute;
+    background: #ffffff;
+    border: 4px solid #000000;
+    padding: 20px 15px;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 11px;
+    line-height: 1.8;
+    color: #000;
+    max-width: 300px;
+    image-rendering: pixelated;
+    box-shadow: 5px 5px 0px #000000;
+    z-index: 12;
+    opacity: 1; /* Anfangs unsichtbar */
+}
+
+.sprechblase::before {
+    content: "";
+    position: absolute;
+    bottom: -24px;
+    left: 35px;
+    width: 0;
+    height: 0;
+    border-left: 24px solid transparent;
+    border-right: 24px solid transparent;
+    border-top: 24px solid #000000;
+    z-index: 2;
+}
+
+/*Dreieck unten*/
+.sprechblase::after {
+    content: "";
+    position: absolute;
+    bottom: -40px;
+    left: 30px;
+    width: 0;
+    height: 0;
+    border: 25px solid transparent;
+    border-top-color: white;
+    z-index: 12;
+}
+
+/* Positionierung Sprechblasen */
+#industrialisierung_sprechblase1 {
+    font-size: 11px;
+    left: 100vh;
+    bottom: 50vh;
+}
+
+#industrialisierung_sprechblase2 {
+    font-size: 11px;
+    left: 180vh;
+    bottom: 50vh;
+}
+
+#industrialisierung_sprechblase3 {
+    font-size: 11px;
+    left: 260vh;
+    bottom: 50vh;
+}
+
+#industrialisierung_sprechblase4 {
+    font-size: 11px;
+    left: 340vh;
+    bottom: 50vh;
+}
+
+/*Button Lok*/
+#toggleButton{
+    position: absolute;
+    background-color: #fffde7;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 9px;
+    top: 65.3vh;
+    left: 25vh;
+    height: 6vh;
+    width: 22vh;
+    z-index: 11;
+}
+
+

@@ -1,9 +1,12 @@
 gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
 const sprechblase = document.querySelector(".sprechblase");
+
+
 const horizontalSection = document.querySelector(".horizontal-scroll-section");
 const panelWidth = window.innerWidth;
 const slides = document.querySelectorAll(".horizontal-slide");
+
 
 const scrollAmount = () => -(horizontalSection.scrollWidth - window.innerWidth);
 

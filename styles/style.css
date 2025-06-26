@@ -60,28 +60,28 @@ body,html{
 
 /* Werkzeuge für Icons */
 .timeline-item[data-index="0"] {
-    background-image: url('./images/stone.png'); /* Stein */
+    background-image: url('../images/ursprung/stone.png'); /* Stein */
 }
 .timeline-item[data-index="1"] {
-    background-image: url('./images/stone.png'); /* Axt/Feuer? */
+    background-image: url('../images/ursprung/stone.png'); /* Axt/Feuer? */
 }
 .timeline-item[data-index="2"] {
     background-image: url('../images/antike/schwert.png'); /* Schwert/Demokratie? */
 }
 .timeline-item[data-index="3"] {
-    background-image: url('./images/stone.png'); /* Druckerpresse? */
+    background-image: url('../images/ursprung/stone.png'); /* Druckerpresse? */
 }
 .timeline-item[data-index="4"] {
-    background-image: url('./images/stone.png'); /* Dampfmaschine */
+    background-image: url('../images/industrialisierung/Lok_Dampfmaschine_Icon_mitDampf.png'); /* Dampfmaschine */
 }
 .timeline-item[data-index="5"] {
-    background-image: url('./images/stone.png'); /* Auto/Telefon/...? */
+    background-image: url('../images/ursprung/stone.png'); /* Auto/Telefon/...? */
 }
 .timeline-item[data-index="6"] {
-    background-image: url('./images/stone.png'); /* Computer? */
+    background-image: url('../images/ursprung/stone.png'); /* Computer? */
 }
 .timeline-item[data-index="7"] {
-    background-image: url('./images/stone.png'); /* VR? */
+    background-image: url('../images/ursprung/stone.png'); /* VR? */
 }
 
 /* Icon der aktiven Epoche wird hervorgehoben, größer und weißer Hintergrund statt grau */
