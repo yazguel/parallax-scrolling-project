@@ -39,24 +39,4 @@ tl
   .to(sprechblase, { opacity: 0, duration: 0.3 }, "+=1")
   .add(() => sprechblase.innerText = "Wir machen eine Zeitreise!")
   .to(sprechblase, { opacity: 1, duration: 0.5 });
-
-// Funktion: Automatisch zur ersten Epoche scrollen (Steinzeit)
-function scrollToFirstPanel() {
-  const scrollStart = ScrollTrigger.getById("horizontalScroll")?.start || 0;
-  const scrollEnd = ScrollTrigger.getById("horizontalScroll")?.end || window.innerHeight * 2;
-  const totalScrollableWidth = horizontalSection.scrollWidth - panelWidth;
-
-  const panelIndex = 0;
-  const targetX = panelIndex * panelWidth;
-  const scrollRatio = targetX / totalScrollableWidth;
-  const targetScrollY = scrollStart + (scrollEnd - scrollStart) * scrollRatio;
-
-  gsap.to(window, {
-    scrollTo: {
-      y: targetScrollY,
-      autoKill: false
-    },
-    duration: 1.2,
-    ease: "power2.inOut"
-  });
-}
+;
