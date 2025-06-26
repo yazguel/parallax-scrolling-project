@@ -113,8 +113,7 @@ body, html {
     width: 100vw;
     height: 100vh;
     flex-shrink: 0;
-    /* background: lightgray; */
-    background: #4a75a1;
+    background: lightgray; 
     display: flex;
     align-items: center;
     justify-content: center;
@@ -316,7 +315,7 @@ body, html {
 
 
 /* -----------------------------------Steinzeit----------------------------- */
-#steinzeit{  background-image: url(bilder/back3.png) ; background-size: 17%;}
+#steinzeit{  background-image: url(steinzeit/back3.png) ; background-size: 17%;}
 #steinzeit{
     width: 600vh;
     position: relative;
@@ -327,7 +326,7 @@ body, html {
 .STP-layer {
     position: absolute;
     top: -64%; left: 0; right: -70%; bottom: 0;
-    background-image: url('bilder/o.png');
+    background-image: url('steinzeit/o.png');
     background-repeat: repeat-x;
     background-size: auto 30%;
     background-position: left center;
@@ -341,7 +340,7 @@ body, html {
     left: -10%;
     width: 500px;
     height: 500px;
-    background: url('bilder/figur.png') no-repeat center/contain;
+    background: url('steinzeit/figur.png') no-repeat center/contain;
     pointer-events: none;
     z-index: 10;
 }
@@ -354,7 +353,7 @@ body, html {
     transform: translateX(-50%);
     width: 200px;
     height: 200px;
-    background: url('bilder/axt.png') no-repeat center/contain;
+    background: url('steinzeit/axt.png') no-repeat center/contain;
     opacity: 0;
     pointer-events: none;
     z-index: 3;
@@ -368,7 +367,7 @@ body, html {
     left: 17.5%;
     width: 400px;
     height: 400px;
-    background: url('bilder/truhe.png') no-repeat center/contain;
+    background: url('steinzeit/truhe.png') no-repeat center/contain;
     z-index: 2;
 
 }
@@ -378,7 +377,7 @@ body, html {
     left: 25%;
     width: 700px;
     height: 700px;
-    background: url('bilder/textfeld.png') no-repeat center/contain;
+    background: url('steinzeit/textfeld.png') no-repeat center/contain;
     z-index: 4;
 
 
@@ -390,7 +389,7 @@ body, html {
     left: 46%;
     width: 350px;
     height: 350px;
-    background: url('bilder/feuer.png') no-repeat center/contain;
+    background: url('steinzeit/feuer.png') no-repeat center/contain;
 
 
 }
@@ -401,7 +400,7 @@ body, html {
     left: 50%;
     width: 350px;
     height: 350px;
-    background: url('bilder/holz.png') no-repeat center/contain;
+    background: url('steinzeit/holz.png') no-repeat center/contain;
 
 
 }
@@ -412,7 +411,7 @@ body, html {
     left: 50%;
     width: 900px;
     height: 900px;
-    background: url('bilder/textfeld2.png') no-repeat center/contain;
+    background: url('steinzeit/textfeld2.png') no-repeat center/contain;
     z-index: 4;
     opacity: 0;
     pointer-events: none;
@@ -424,7 +423,7 @@ body, html {
     top: 50%; right: -33%;
     width: 300vh;            /* gewünschte Grafikgröße */
     height: 300vh;
-    background: url('bilder/uhr.png') center/contain no-repeat;
+    background: url('steinzeit/uhr.png') center/contain no-repeat;
     opacity: 0;
     transform: translate(-50%, -50%) ;
     pointer-events: none;
@@ -448,12 +447,12 @@ body, html {
     left: -10%;
     width: 500px;
     height: 500px;
-    background: url('bilder/figur1.gif') no-repeat center/contain;
+    background: url('steinzeit/figur1.gif') no-repeat center/contain;
     pointer-events: none;
     z-index: 10;
   }
 
-  #steinzeit{  background-image: url(bilder/back3.png) ; background-size: 15%;}
+  #steinzeit{  background-image: url(steinzeit/back3.png) ; background-size: 15%;}
 
   #steinzeit{
 
@@ -468,7 +467,7 @@ body, html {
     transform: translateX(-50%);
     width: 200px;
     height: 200px;
-    background: url('bilder/axt.png') no-repeat center/contain;
+    background: url('steinzeit/axt.png') no-repeat center/contain;
     opacity: 0;
     pointer-events: none;
     z-index: 3;
@@ -479,7 +478,7 @@ body, html {
     left: 20%;
     width: 400px;
     height: 400px;
-    background: url('bilder/truhe.png') no-repeat center/contain;
+    background: url('steinzeit/truhe.png') no-repeat center/contain;
     z-index: 2;
 
   }
@@ -489,7 +488,7 @@ body, html {
         left: 30%;
         width: 700px;
         height: 700px;
-        background: url('bilder/textfeld.png') no-repeat center/contain;
+        background: url('steinzeit/textfeld.png') no-repeat center/contain;
         z-index: 4;
         transform: translateX(-50%);
         opacity: 0;
@@ -504,7 +503,7 @@ body, html {
     left: 50%;
     width: 350px;
     height: 350px;
-    background: url('bilder/feuer.png') no-repeat center/contain;
+    background: url('steinzeit/feuer.png') no-repeat center/contain;
 
 
   }
@@ -514,7 +513,7 @@ body, html {
         left: 50%;
         width: 350px;
         height: 350px;
-        background: url('bilder/holz.png') no-repeat center/contain;
+        background: url('steinzeit/holz.png') no-repeat center/contain;
 
 
     }
@@ -525,7 +524,7 @@ body, html {
     left: 55%;
     width: 800px;
     height: 800px;
-    background: url('bilder/textfeld2.png') no-repeat center/contain;
+    background: url('steinzeit/textfeld2.png') no-repeat center/contain;
     z-index: 4;
 
 
@@ -535,7 +534,7 @@ body, html {
         top: 50%; right: -28%;
         width: 300vh;            /* gewünschte Grafikgröße */
         height: 300vh;
-        background: url('bilder/uhr2.gif') center/contain no-repeat;
+        background: url('steinzeit/uhr2.gif') center/contain no-repeat;
         opacity: 0;
         transform: translate(-50%, -50%) ;
         pointer-events: none;
@@ -564,13 +563,13 @@ body, html {
         left: -10%;
         width: 500px;
         height: 500px;
-        background: url('bilder/figur1.gif') no-repeat center/contain;
+        background: url('steinzeit/figur1.gif') no-repeat center/contain;
         pointer-events: none;
         z-index: 10;
     }
 
     #steinzeit {
-        background-image: url(bilder/back3.png);
+        background-image: url(steinzeit/back3.png);
         background-size: 15%;
         z-index: 15;
     }
@@ -589,7 +588,7 @@ body, html {
         transform: translateX(-50%);
         width: 200px;
         height: 200px;
-        background: url('bilder/axt.png') no-repeat center/contain;
+        background: url('steinzeit/axt.png') no-repeat center/contain;
         opacity: 0;
         pointer-events: none;
         z-index: 3;
@@ -601,7 +600,7 @@ body, html {
         left: 20%;
         width: 400px;
         height: 400px;
-        background: url('bilder/truhe.png') no-repeat center/contain;
+        background: url('steinzeit/truhe.png') no-repeat center/contain;
         z-index: 2;
 
     }
@@ -612,7 +611,7 @@ body, html {
         left: 50%;
         width: 350px;
         height: 350px;
-        background: url('bilder/feuer1.gif') no-repeat center/contain;
+        background: url('steinzeit/feuer1.gif') no-repeat center/contain;
 
 
     }
@@ -622,7 +621,7 @@ body, html {
         left: 50.2%;
         width: 300px;
         height: 300px;
-        background: url('bilder/holz.png') no-repeat center/contain;
+        background: url('steinzeit/holz.png') no-repeat center/contain;
 
 
     }
@@ -633,7 +632,7 @@ body, html {
         left: 55%;
         width: 800px;
         height: 800px;
-        background: url('bilder/textfeld2.png') no-repeat center/contain;
+        background: url('steinzeit/textfeld2.png') no-repeat center/contain;
         z-index: 4;
 
     }
@@ -644,7 +643,7 @@ body, html {
         right: -28%;
         width: 300vh; /* gewünschte Grafikgröße */
         height: 300vh;
-        background: url('bilder/uhr2.gif') center/contain no-repeat;
+        background: url('steinzeit/uhr2.gif') center/contain no-repeat;
         opacity: 0;
         transform: translate(-50%, -50%);
         pointer-events: none;
@@ -684,43 +683,31 @@ body, html {
             background-color: #ffffff;
         }
 
-        .panel_antike {
-            flex: 0 0 100vw;
-            width: 100vw;
-            height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-    
-
         #antike {
             position: relative; /* Container für absolute Positionierung */
+            width: 200vw;
+            height: 100vh;
             background: #4a75a1;
-            margin-left: 0vw;
+            z-index: -5;
         }
 
-        /* .panel#antike {
-            background: #4a75a1;
-        } */
-
-        .hintergrund_antike_rechts {
+        .hintergrund_antike {
             position: absolute;
-            left: 100%;
-            bottom: -50px;
-            width: 90%;
-            height: 100%;
-            background-image: url('./antike/layer_full_buildings.png');
-            background-size: auto; /* Höhe auf 40% der Viewport-Höhe, Breite proportional */
+            width: 2880px;
+            /*width: 200vw;       oder: 2880px */
+            height: 900px;
+            bottom: -2vw;
+            background-image: url('./antike/Hintergrund_antike_laptop.png');
             background-repeat: no-repeat;
-            background-position: center top;
-            z-index: 9;
+            background-size: cover;
+            background-position: left top;
+            z-index: -1;
             image-rendering: pixelated;
         }
 
         .stimmzettel {
             position: absolute;
-            left: 150%;
+            left: 160vw;
             bottom: 0;
             top: 70%;
             width: 30%;
@@ -732,81 +719,19 @@ body, html {
             z-index: 15;
         }
 
-        .vordergrund_boden_rechts_antike {
-            position: absolute;
-            bottom: -90px;
-            left: 100%;
-            width: 90%;
-            height: 100%;
-            background-image: url('./antike/layer_ground.png');
-            background-attachment: fixed;
-            /*background-size: 1580px 790px;*/
-            background-size: auto 40vh;
-            background-repeat: no-repeat;
-            background-position: bottom center;
-            z-index: 9;
-            image-rendering: pixelated;
-        }
-
-        .vordergrund_boden_links_antike {
-            position: absolute;
-            bottom: -100px;
-            right: 0;
-            width: 100%;
-            height: 100%;
-            background-image: url('./antike/layer_ground.png');
-            background-attachment: fixed;
-            background-size: auto 40vh;
-            background-repeat: no-repeat;
-            background-position: bottom center;
-            z-index: 9;
-            image-rendering: pixelated;
-        }
-
-        .hintergrund_antike_links {
-            position: absolute;
-            right: 0;
-            bottom: 25%;
-            width: 100%;
-            height: 100%;
-            background-image: url('./antike/antike_links_hintergrund.png');
-            background-size: cover;            
-            background-repeat: no-repeat;
-            background-position: center top;
-            z-index: 10;
-            image-rendering: pixelated;
-        }
-
-        .pferd {
-            position: absolute;
-            /*left: -100vw;  /* Startposition weit links */
-            left: 0vw;
-            bottom: 0;
-            top: 50%;
-            width: 40%;
-            height: auto;
-            background-image: url("./antike/pferd.gif");
-            background-size: contain;
-            background-repeat: no-repeat; /* repeat */
-            image-rendering: pixelated;
-            z-index: 12;
-            transform: scaleX(-1);
-            opacity: -3;
-        }
          .pferd-wrapper {
             position: absolute;
             /*left: -100vw;  /* Startposition weit links */
             left: 0vw;
             bottom: 0;
-            top: 50%;
-            width: 40%;
+            top: 51%;
+            width: 20%;
             height: auto;
             /* background-image: url("./images/antike/pferd.gif"); */
             background-size: contain;
             background-repeat: no-repeat; /* repeat */
             image-rendering: pixelated;
             z-index: 12;
-            /* transform: scaleX(-1); */
             opacity: 1;
         }
 
@@ -827,11 +752,10 @@ body, html {
 
         .schwert {
             position: absolute;
-            left: 36%; 
-            top: 0%;
+            left: 11vw; 
             bottom: 0;
             transform: rotate(10deg);
-            width: 15%;
+            width: 8%;
             height: auto;
             background-image: url("./antike/schwert.png");
             background-size: contain;
@@ -860,7 +784,7 @@ body, html {
         .column2 {
             position: absolute;
             top: 50%;
-            left: 100%;
+            left: 49%;
             width: 100%;
             height: 100vh;
             background-size: 980px;
@@ -876,7 +800,7 @@ body, html {
         .column3 {
             position: absolute;
             top: 50%;
-            left: 190%;
+            left: 100%;
             width: 100%;
             height: 100vh;
             background-size: 980px;
@@ -892,7 +816,7 @@ body, html {
         .antike-sprechblase {
             position: absolute;
            /* left: -1200px; /* Startet außerhalb des Bildschirms links */
-            left: 40vw;
+            left: 16vw;
             bottom: 43%;
             background: #ffffff;
             border: 4px solid #000000;
@@ -976,21 +900,23 @@ body, html {
 
         .info2_a {
             position: absolute;
-            bottom: 90%;
-            right: 10%;
+            bottom: 65%;
+            left: 20%;
             opacity: 0;
         }
 
         .info3_a {
-            position: relative;
-            bottom: 15%;
-            left: 100%;
+            position: absolute;
+            /* bottom: 15%; */
+            bottom: 64%;
+            left: 120vw;
             opacity: 0;
         }
 
         .info4_a {
-            position: relative;
-            left: 85%;
+            position: absolute;
+            bottom: 50%;
+            left: 130vw;
             opacity: 0;
         }
 
@@ -998,15 +924,15 @@ body, html {
         .sky-antike img {
             position: absolute;
             opacity: 0.7;
-            z-index: 0;
+            z-index: -2;
         }
 
         /*.cloud1_a { top: 24%; left: -10%; width: 150px;}/*das erste links*/
-        .cloud2_a { top: 20%; left: 44%; width: 140px;}
+        .cloud2_a { top: 20%; left: 34%; width: 140px;}
         .cloud3_a { top: 10%; left: 10%; width: 150px;} 
-        .cloud4_a { top: 30%; left: 60%; width: 130px;} 
-        .cloud5_a { top: 15%; left: 86%; width: 150px;} 
-        .cloud6_a { top: 28%; left: 110%; width: 100px;}
+        .cloud4_a { top: 30%; left: 45%; width: 130px;} 
+        .cloud5_a { top: 15%; left: 65%; width: 150px;} 
+        .cloud6_a { top: 28%; left: 70%; width: 100px;}
 
         /* responsive */
         @media (max-width: 768px) {
@@ -1051,11 +977,6 @@ body, html {
     .info2_a {
         left: 120%;
         bottom: 40%;
-    }
-
-    .hintergrund_antike_rechts {
-        top: 0;
-        z-index: -2;
     }
         /* ... weitere Anpassungen für andere Elemente im Antike-Panel */
     }

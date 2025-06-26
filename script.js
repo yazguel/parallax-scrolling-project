@@ -442,16 +442,16 @@ if (antikePanel) {
     );
 
    gsap.fromTo(".pferd-wrapper",
-    { x: "-120vw", opacity: 1}, // Startet 100vw links vom Viewport, unsichtbar
+    { x: "-90vw", opacity: 1}, // Startet 
     {
-        x: "180vw", // Scrollt bis 250vw rechts vom Viewport (sehr weit raus)
+        x: "200vw", 
         opacity: 1, // Wird beim Hereinkommen sichtbar
         ease: "none",
         scrollTrigger: {
             trigger: "#antike",
             containerAnimation: horizontalScrollTween,
-            start: "left right", // Startet die Animation früher
-            end: "right+=100vw left",      // Endet, wenn #antike 150% seiner Breite links vom Viewport ist (verlängert die Scroll-Dauer)
+            start: "left right", 
+            end: "right+=100vw left",    
             scrub: true,
             onEnter: () => {
                 gsap.to(".pferd-wrapper", { opacity: 1, duration: 0.5 }); // Schnell einblenden
@@ -503,50 +503,71 @@ if (antikePanel) {
        ScrollTrigger.create({
             trigger: antikePanel,
             containerAnimation: horizontalScrollTween,
-            start: "left+=60% center", // Startet
-            end: "30% center",   // Endet kurz danach
+            start: "left+=23% center", // Startet
+            end: "left+=25% center",   // Endet kurz danach
             toggleActions: 'play none none reverse', 
             invalidateOnRefresh: true,
-            onEnter: () => gsap.fromTo(".schwert",
+            onEnter: () => {
+                const tl = gsap.timeline();
+
+                tl.fromTo(".schwert",
                 {
-                    top: "-20%", // Startet über dem Bildschirm
+                    top: "-20%",
                     opacity: 0
                 },
                 {
-                    top: "61%", // Zielposition (z.B. am Pferd)
+                    top: "60%",
                     opacity: 1,
-                    duration: 0.8, // Schnell einblenden
+                    duration: 0.6,
                     ease: "back.out(2)"
                 }
-            ),
+                )
+                .to(".schwert", {
+                top: "20%",           // oder wieder höher wie "-20%" wenn du willst
+                opacity: 0,
+                duration: 0.4,
+                ease: "power1.in"
+                }, "+=3"); // Wartezeit, bevor es verschwindet 
+            },
             onLeaveBack: () => gsap.to(".schwert", {
-                top: "20%", // Geht wieder nach oben
+                top: "-20%", // Geht wieder nach oben
                 opacity: 0,
                 duration: 0.3, // Schnell ausblenden
                 ease: "power1.in"
             })
         });
+    
 
 // --- SPRECHBLASE Animation (antike-sprechblase) ---
         ScrollTrigger.create({
             trigger: antikePanel,
             containerAnimation: horizontalScrollTween,
-            start: "left+=62% center", // Startet etwas früher als das Schwert
-            end: "left+=30% center",   // Endet kurz danach
+            start: "left+=20% center", // Startet etwas früher als das Schwert
+            end: "left+=80% center",   // Endet kurz danach
             toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
             invalidateOnRefresh: true,
-            onEnter: () => gsap.fromTo(".antike-sprechblase",
+            onEnter: () => {
+                const tl = gsap.timeline();
+
+                tl.fromTo(".antike-sprechblase",
                 {
                     opacity: 0,
-                    y: 20 // Startet leicht unterhalb und wird hochbewegt
+                    y: 20
                 },
                 {
                     opacity: 1,
                     y: 0,
-                    duration: 0.6, // Schnell einblenden
+                    duration: 0.6,
                     ease: "power2.out"
                 }
-            ),
+                )
+                .to(".antike-sprechblase", {
+                opacity: 0,
+                y: 20,
+                duration: 0.4,
+                ease: "power1.in"
+                }, "+=5"); // ⏱️ bleibt 3 Sekunden sichtbar
+            },
             onLeaveBack: () => gsap.to(".antike-sprechblase", {
                 opacity: 0,
                 y: 20,
@@ -555,15 +576,12 @@ if (antikePanel) {
             })
         });
 
-
-    
-
     // INFO1 Animation
     ScrollTrigger.create({
     trigger: '#antike',
     containerAnimation: horizontalScrollTween,
-    start: 'left+=30% center',
-    end: 'left+=40% center',
+    start: 'left+=25% center',
+    end: 'left+=60% center',
     toggleActions: 'play none none reverse',
     invalidateOnRefresh: true,
     onEnter: () => gsap.fromTo('#antike .info1_a',
@@ -590,7 +608,7 @@ if (antikePanel) {
     ScrollTrigger.create({
     trigger: '#antike',
     containerAnimation: horizontalScrollTween,
-    start: 'left+=50% center',
+    start: 'left+=30% center',
     end: 'left+=60% center',
     toggleActions: 'play none none reverse',
     invalidateOnRefresh: true,
@@ -600,7 +618,7 @@ if (antikePanel) {
         opacity: 0
         },
         {
-        bottom: '63%',
+        bottom: '53%',
         opacity: 1,
         duration: 0.8,
         ease: 'back.out(2)'
@@ -618,8 +636,8 @@ if (antikePanel) {
     ScrollTrigger.create({
     trigger: '#antike',
     containerAnimation: horizontalScrollTween,
-    start: 'left+=110% center',
-    end: 'left+=115% center',
+    start: 'left+=70% center',
+    end: 'left+=100% center',
     toggleActions: 'play none none reverse',
     invalidateOnRefresh: true,
     onEnter: () => gsap.fromTo('#antike .info3_a',
@@ -628,9 +646,9 @@ if (antikePanel) {
         opacity: 0
         },
         {
-        bottom: '20%',
+        bottom: '64%',
         opacity: 1,
-        duration: 0.8,
+        duration: 0.6,
         ease: 'back.out(2)'
         }
     ),
@@ -646,8 +664,8 @@ if (antikePanel) {
     ScrollTrigger.create({
     trigger: '#antike',
     containerAnimation: horizontalScrollTween,
-    start: 'left+=120% center',
-    end: 'left+=130% center',
+    start: 'left+=75% center',
+    end: 'left+=100% center',
     toggleActions: 'play none none reverse',
     invalidateOnRefresh: true,
     onEnter: () => gsap.fromTo('#antike .info4_a',
@@ -656,9 +674,9 @@ if (antikePanel) {
         opacity: 0
         },
         {
-        bottom: '5%', //ziel
+        bottom: '52%', //ziel
         opacity: 1,
-        duration: 0.8,
+        duration: 0.6,
         ease: 'back.out(2)'
         }
     ),
