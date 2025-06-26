@@ -1,0 +1,373 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap'); 
+/* Allgemeines Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    overflow-x: hidden;
+}
+
+.space-50vh,
+.space-100vh {
+    width: 100%;
+}
+
+.space-50vh {
+    height: 50vh;
+}
+
+.space-100vh {
+    height: 100vh;
+}
+
+.lightBG {
+    background-color: #8b8b8b;
+}
+
+/* Wrapper für horizontales Scrollen */
+.erasWrapper {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    background-color: darkcyan;
+}
+
+/* Horizontales Layout der Zeitalter */
+.eras {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: max-content;
+    align-items: center;
+}
+
+.eras div {
+    font-size: 10vw;
+    white-space: nowrap;
+    margin: 0;
+    flex-shrink: 0;
+    height: 100%;
+}
+
+#mittelalter {
+    position: relative;
+    width: 800vw;
+    height: 100%;
+    border: none;
+    overflow: hidden;
+}
+
+.ebene {
+    position: absolute;
+    width: 300vw;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border: none;
+}
+
+#wolken {
+    background-image: url("./mittelalter/wolken.jpg");
+    background-repeat: repeat-x;
+    background-position: left bottom;
+    background-size: auto 100%;
+    border: none;
+    z-index: 1;
+    width: 800vw;
+}
+
+#markt {
+    background-image: url("./mittelalter/mittelaltermark_pixelart_final.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 13% 100%;
+    border: none;
+    z-index: 2;
+    right: 10px;
+    width: 800vw;
+}
+
+
+#presse {
+    background-image: url("./mittelalter/Holz-Druckpresse\ im\ Retro-Stil.png");
+     background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: auto 50%;
+    border: none;
+    z-index: 9;
+    left: 300px;
+    width: 780vw;
+}
+
+#mönch {
+    background-image: url("./mittelalter/mönch.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: auto 60%;
+    border: none;
+    top: 28px;
+    z-index: 8;
+    left: 600px;
+    width: 751vw;
+}
+
+#charecter {
+  position: fixed;
+  height: 100%;
+  width: 100%;
+  top: 80px;
+  left: 0;
+  background-image: url("./mittelalter/charakter-removebg-preview.png");
+  background-repeat: no-repeat;
+  background-size: auto 70%;
+  background-position: left bottom;
+  z-index: 9;
+
+  
+}
+#trigger{
+    z-index: 9;
+    position: absolute;
+    left: 1280px;
+    width: 7659px;
+    top: 0;
+    opacity: 0;
+}
+/* horizontale Timeline */
+.timeline {
+  position: fixed; /* bleibt beim scrollen */ 
+  top: 0; /* oben positioniert*/ 
+  width: 100%; /*gesm. breite */
+  height: 80px;
+  z-index: 1000; /* über alle anderen elemente*/
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none; /*nicht klickbar*/
+}
+/* linie*/
+.timeline-container {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-color: #ccc;
+  transform: translateY(-50%);
+  z-index: 0;
+}
+
+/*icon werkzeug*/
+.timeline-item {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  background-image: url('./mittelalter/druckerpresse_icon.png'); /* Pfad zum Schwert-Bild */
+  background-color: #ccc; /* Standardfarbe für die Punkte */
+  z-index: 2;
+  background-size: 20px 20px;
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor: pointer;
+  pointer-events: all;
+  margin: 0 5vw;
+  border: none; 
+  box-shadow: 3px 4px #444;
+}
+
+.timeline-item.active {
+    background-color: #ffffff;
+    width: 50px; /* Größere Breite für das Schwert */
+    height: 50px;
+    background-size: 50px 50px;
+  }
+
+.timeline-item.active {
+    background-color: #ffffff;
+}
+
+/* Text darunter*/
+.timeline-item .label {
+  position: absolute;
+  top: 30px; /* Abstand zum Punkt */
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.7rem;
+  white-space: nowrap;
+  color: rgba(255, 255, 255, 0.51);
+  pointer-events: none;
+  text-align: center;
+}
+
+.timeline-item.active .label {
+  color: white; /* Aktiv: weiß */
+  zoom: 1.3; /*timeline zoom */
+  text-shadow: 1px 2px #4444449f;
+  top: 50px;
+}
+/*sprechbalse*/
+.pixel-sprechblase_m {
+  position: fixed;
+  left: 700px;
+  bottom: 43%;
+  background: #ffffff;
+  border: 4px solid #000000;
+  padding: 20px 15px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 12px;
+  color: #000;
+  max-width: 300px;
+  image-rendering: pixelated;
+  box-shadow: 5px 5px 0px #000000;
+  z-index: 99;
+  width: 200px;
+  height: 100px;
+}
+
+.pixel-sprechblase_m::after {
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  left: 30px;
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-top: 20px solid #ffffff;
+  z-index: 99;
+}
+
+.pixel-sprechblase_m::before {
+  content: "";
+  position: absolute;
+  bottom: -24px;
+  left: 29px;
+  width: 0;
+  height: 0;
+  border-left: 16px solid transparent;
+  border-right: 16px solid transparent;
+  border-top: 24px solid #000000;
+  z-index: 99;
+}
+
+/*Dreieck unten*/
+.sprechblase_m::after {
+  content: "";
+  position: absolute;
+  bottom: -40px;
+  left: 30px;
+  width: 0;
+  height: 0;
+  border: 25px solid transparent;
+  border-top-color: white;
+}
+/*sprechbalse*/
+.pixel-sprechblase_c {
+  position: fixed;
+  left: 100px;
+  bottom: 43%;
+  background: #ffffff;
+  border: 4px solid #000000;
+  padding: 20px 15px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 12px;
+  color: #000;
+  max-width: 300px;
+  image-rendering: pixelated;
+  box-shadow: 5px 5px 0px #000000;
+  z-index: 99;
+  width: 200px;
+  height: 100px;
+}
+
+.pixel-sprechblase_c::after {
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  left: 30px;
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-top: 20px solid #ffffff;
+  z-index: 99;
+}
+
+.pixel-sprechblase_c::before {
+  content: "";
+  position: absolute;
+  bottom: -24px;
+  left: 29px;
+  width: 0;
+  height: 0;
+  border-left: 16px solid transparent;
+  border-right: 16px solid transparent;
+  border-top: 24px solid #000000;
+  z-index: 99;
+}
+
+/*Dreieck unten*/
+.sprechblase_c::after {
+  content: "";
+  position: absolute;
+  bottom: -40px;
+  left: 30px;
+  width: 0;
+  height: 0;
+  border: 25px solid transparent;
+  border-top-color: white;
+}
+
+.pixel-sprechblase {
+  position: absolute;
+  left: 23%;
+  bottom: 65%;
+  background: #ffffff;
+  border: 4px solid #000000;
+  padding: 20px 15px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 17px;
+  color: #000;
+  max-width: 300px;
+  image-rendering: pixelated;
+  box-shadow: 5px 5px 0px #000000;
+  z-index: 99;
+}
+
+.pixel-sprechblase::after {
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  left: 30px;
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-top: 20px solid #ffffff;
+  z-index: 99;
+}
+#sb1{
+    opacity: 0;
+}
+#sb2{
+    opacity: 0;
+}
+#sb3{
+    opacity: 0;
+}
+#sb4{
+    opacity: 0;
+}
+#sb5{
+    opacity: 0;
+}
+#sb6{
+    opacity: 0;
+}
+#sb7{
+  opacity: 0;
+  width: 300px;
+}
+#sb8{
+  opacity: 0;
+}
