@@ -1,4 +1,3 @@
-
 gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
 const sprechblase = document.querySelector(".sprechblase");
