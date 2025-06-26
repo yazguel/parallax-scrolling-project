@@ -87,8 +87,9 @@ gsap.to(button, {
       duration: 10,
       ease: "none",
       scrollTrigger: {
-          trigger: "#industrialisierung",
-          start: "left+100vh left",
+          trigger: "#industrialisierung_sprechblase1",
+          start: "left left",
+          endTrigger: "#industrialisierung",
           end: "right left",
           scrub: true,
           containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
