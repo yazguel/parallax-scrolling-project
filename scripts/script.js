@@ -33,6 +33,7 @@
 
         // timelinepunkt „ursprung“ aktiv halten solange der bereich sichtbar ist
     ScrollTrigger.create({
+        id: "horizontalScroll"
         trigger: ".zoom-section",
         start: "top top",
         end: "bottom bottom",
