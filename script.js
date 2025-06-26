@@ -1,5 +1,3 @@
-
-
 //Falcos JS Abschnitt
 const totalVH = 10000;
 const totalDuration = 100; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
