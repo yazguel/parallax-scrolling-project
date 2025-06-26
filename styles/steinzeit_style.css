@@ -1,5 +1,5 @@
 @import url('style.css');
-#steinzeit{  background-image: url(images/steinzeit/back3.png) ; background-size: 17%;}
+#steinzeit{  background-image: url('../images/steinzeit/back3.png') ; background-size: 17%;}
 #steinzeit{
     width: 600vh;
     position: relative;
@@ -10,12 +10,12 @@
 .STP-layer {
     position: absolute;
     top: -64%; left: 0; right: -70%; bottom: 0;
-    background-image: url('images/steinzeit/o.png');
+    background-image: url('../images/steinzeit/o.png');
     background-repeat: repeat-x;
     background-size: auto 30%;
     background-position: left center;
     pointer-events: none;
-    z-index: 6;
+    z-index: 1;
 }
 
 .runner {
@@ -24,7 +24,7 @@
     left: -10%;
     width: 500px;
     height: 500px;
-    background: url('/images/steinzeit/figur.png') no-repeat center/contain;
+    background: url('../images/steinzeit/figur.png') no-repeat center/contain;
     pointer-events: none;
     z-index: 10;
 }
@@ -37,7 +37,7 @@
     transform: translateX(-50%);
     width: 200px;
     height: 200px;
-    background: url('images/steinzeit/axt.png') no-repeat center/contain;
+    background: url('../images/steinzeit/axt.png') no-repeat center/contain;
     opacity: 0;
     pointer-events: none;
     z-index: 3;
@@ -51,7 +51,7 @@
     left: 17.5%;
     width: 400px;
     height: 400px;
-    background: url('images/steinzeit/truhe.png') no-repeat center/contain;
+    background: url('../images/steinzeit/truhe.png') no-repeat center/contain;
     z-index: 2;
 
 }
@@ -62,7 +62,7 @@
     left: 46%;
     width: 350px;
     height: 350px;
-    background: url('images/steinzeit/feuer.png') no-repeat center/contain;
+    background: url('../images/steinzeit/feuer.png') no-repeat center/contain;
 
 
 }
@@ -73,7 +73,7 @@
     left: 50%;
     width: 350px;
     height: 350px;
-    background: url('images/steinzeit/holz.png') no-repeat center/contain;
+    background: url('../images/steinzeit/holz.png') no-repeat center/contain;
 
 
 }
@@ -122,7 +122,7 @@
     top: 50%; right: -33%;
     width: 300vh;            /* gewünschte Grafikgröße */
     height: 300vh;
-    background: url('images/steinzeit/uhr.png') center/contain no-repeat;
+    background: url('../images/steinzeit/uhr.png') center/contain no-repeat;
     opacity: 0;
     transform: translate(-50%, -50%) ;
     pointer-events: none;
@@ -136,13 +136,13 @@
         left: -10%;
         width: 500px;
         height: 500px;
-        background: url('images/steinzeit/figur1.gif') no-repeat center/contain;
+        background: url('../images/steinzeit/figur1.gif') no-repeat center/contain;
         pointer-events: none;
         z-index: 10;
     }
 
     #steinzeit {
-        background-image: url(images/steinzeit/back3.png);
+        background-image: url('../images/steinzeit/back3.png');
         background-size: 15%;
     }
 
@@ -160,7 +160,7 @@
         transform: translateX(-50%);
         width: 200px;
         height: 200px;
-        background: url('images/steinzeit/axt.png') no-repeat center/contain;
+        background: url('../images/steinzeit/axt.png') no-repeat center/contain;
         opacity: 0;
         pointer-events: none;
         z-index: 3;
@@ -172,7 +172,7 @@
         left: 20%;
         width: 400px;
         height: 400px;
-        background: url('images/steinzeit/truhe.png') no-repeat center/contain;
+        background: url('../images/steinzeit/truhe.png') no-repeat center/contain;
         z-index: 2;
 
     }
@@ -184,7 +184,7 @@
         left: 50%;
         width: 350px;
         height: 350px;
-        background: url('images/steinzeit/feuer.png') no-repeat center/contain;
+        background: url('../images/steinzeit/feuer.png') no-repeat center/contain;
 
 
     }
@@ -195,7 +195,7 @@
         left: 50%;
         width: 350px;
         height: 350px;
-        background: url('images/steinzeit/holz.png') no-repeat center/contain;
+        background: url('../images/steinzeit/holz.png') no-repeat center/contain;
 
 
     }
@@ -245,7 +245,7 @@
         right: -28%;
         width: 300vh; /* gewünschte Grafikgröße */
         height: 300vh;
-        background: url('images/steinzeit/uhr2.gif') center/contain no-repeat;
+        background: url('../images/steinzeit/uhr2.gif') center/contain no-repeat;
         opacity: 0;
         transform: translate(-50%, -50%);
         pointer-events: none;
@@ -263,13 +263,13 @@
         left: -10%;
         width: 500px;
         height: 500px;
-        background: url('images/steinzeit/figur1.gif') no-repeat center/contain;
+        background: url('../images/steinzeit/figur1.gif') no-repeat center/contain;
         pointer-events: none;
         z-index: 10;
     }
 
     #steinzeit {
-        background-image: url(images/steinzeit/back3.png);
+        background-image: url('../images/steinzeit/back3.png');
         background-size: 15%;
         z-index: 15;
     }
@@ -288,7 +288,7 @@
         transform: translateX(-50%);
         width: 200px;
         height: 200px;
-        background: url('images/steinzeit/axt.png') no-repeat center/contain;
+        background: url('../images/steinzeit/axt.png') no-repeat center/contain;
         opacity: 0;
         pointer-events: none;
         z-index: 3;
@@ -300,7 +300,7 @@
         left: 20%;
         width: 400px;
         height: 400px;
-        background: url('images/steinzeit/truhe.png') no-repeat center/contain;
+        background: url('../images/steinzeit/truhe.png') no-repeat center/contain;
         z-index: 2;
 
     }
@@ -311,7 +311,7 @@
         left: 50%;
         width: 350px;
         height: 350px;
-        background: url('images/steinzeit/feuer1.gif') no-repeat center/contain;
+        background: url('../images/steinzeit/feuer1.gif') no-repeat center/contain;
 
 
     }
@@ -322,7 +322,7 @@
         left: 50.2%;
         width: 300px;
         height: 300px;
-        background: url('images/steinzeit/holz.png') no-repeat center/contain;
+        background: url('../images/steinzeit/holz.png') no-repeat center/contain;
 
 
     }
@@ -372,7 +372,7 @@
         right: -28%;
         width: 300vh; /* gewünschte Grafikgröße */
         height: 300vh;
-        background: url('images/steinzeit/uhr2.gif') center/contain no-repeat;
+        background: url('../images/steinzeit/uhr2.gif') center/contain no-repeat;
         opacity: 0;
         transform: translate(-50%, -50%);
         pointer-events: none;

@@ -8,7 +8,7 @@
     box-sizing: border-box;
 }
 
-body {
+body,html{
     font-family: 'Press Start 2P', cursive;
     overflow-x: hidden;
     background: skyblue;
@@ -162,7 +162,7 @@ body {
 
 .horizontal-slide {
     flex-shrink: 0;
-    background: lightgray; 
+    background: lightgray;
     align-items: center;
     justify-content: center;
     font-size: 2rem;
