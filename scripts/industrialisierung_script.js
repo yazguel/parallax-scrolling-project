@@ -1,17 +1,18 @@
+/* Bestimmt wie lange in der Epoche Industrialisierung gescollt werden muss */
 function getIndustrieScrollAmount() {
     const industrie = document.querySelector("#industrialisierung");
     return -(industrie.scrollWidth - window.innerWidth);
 }
 
 const settings_industrialisierung = [
-  { selector: "#ebene1", speed: 0 },
+  { selector: "#ebene1", speed: -2 },
   { selector: "#ebene2", speed: -0.5 },
-  { selector: "#ebene3", speed: 0.1 },
-  { selector: "#ebene4", speed: 0.5 },
-  { selector: "#ebene5", speed: 0.8 },
-  { selector: "#ebene6", speed: 1.2 },
-  { selector: "#ebene7", speed: 1.7 },
-  { selector: "#ebene8", speed: 2.3 },
+  { selector: "#ebene3", speed: -1.9 },
+  { selector: "#ebene4", speed: -1.5 },
+  { selector: "#ebene5", speed: -0.8 },
+  { selector: "#ebene6", speed: -0.2 },
+  { selector: "#ebene7", speed: 0.4 },
+  { selector: "#ebene8", speed: 1 },
   { selector: "#ebene9", speed: 0 },
 ];
 
@@ -78,3 +79,20 @@ gsap.to(button, {
     }
   });
 
+  //Sprechblasen
+
+  const industrialisierung_sprechblase1 = document.getElementById("industrialisierung_sprechblase1");
+  gsap.to(industrialisierung_sprechblase1, {
+      x: () => getIndustrieScrollAmount() * -1.5,
+      duration: 10,
+      ease: "none",
+      scrollTrigger: {
+          trigger: "#industrialisierung",
+          start: "left+100vh left",
+          end: "right left",
+          scrub: true,
+          containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
+          invalidateOnRefresh: true,
+          markers: true
+      }
+    });
