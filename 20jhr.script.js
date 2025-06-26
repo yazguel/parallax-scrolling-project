@@ -159,7 +159,7 @@ ScrollTrigger.create({  //nicht in der Timeline
   invalidateOnRefresh: true,
   onEnter: () => {
     gsap.to(".auto", {left: "5vw", duration: 2, ease: "power1.out" }); //Auto fährt ein
-    gsap.to(".box1", {left: "35vw", duration: 2, ease: "power1.out" }); //Text einblenden
+    gsap.to(".box1", {left: "15vw", duration: 2, ease: "power1.out" }); //Text einblenden
   },
   onLeaveBack: () => {
     gsap.to(".auto", {left: "5vw", duration:0});
