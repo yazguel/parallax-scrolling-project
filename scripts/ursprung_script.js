@@ -29,27 +29,29 @@
             { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.7)" },
             "<+0.2"
         )
-
+        //text2
         .to(".ursprung-sprechblase", { opacity: 1, duration: 0.5 })
 
+       
         .to(".ursprung-sprechblase", { opacity: 0, duration: 0.3 }, "+=1.5")
         .add(() => {
             document.querySelector(".ursprung-sprechblase").innerText = "Sondern nur Steine!";
         })
-
+        //text3
         .to(".ursprung-sprechblase", { opacity: 1, duration: 0.5 })
 
         .to(".ursprung-sprechblase", { opacity: 0, duration: 0.3 }, "+=1.5")
         .add(() => {
             document.querySelector(".ursprung-sprechblase").innerText = "Erst später konnten wir Werkzeuge benutzen.";
         })
-
+        //text4
         .to(".ursprung-sprechblase", { opacity: 1, duration: 0.5 })
 
         .to(".ursprung-sprechblase", { opacity: 0, duration: 0.3 }, "+=1.5")
         .add(() => {
             document.querySelector(".ursprung-sprechblase").innerText = "Willst du wissen, wie wir dazu kamen?";
         })
+        //text 5
         .to(".ursprung-sprechblase", { opacity: 1, duration: 0.5 })
 
         .to(".ursprung-sprechblase", { opacity: 0, duration: 0.3 }, "+=1.5")

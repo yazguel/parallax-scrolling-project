@@ -171,7 +171,7 @@ body {
 
 
 /* Infobox------------------------------------------*/
-        .infobox_antike {
+        .infobox {
             background-color: #fffde7;
             color: #000;
             border: 4px solid #333;
@@ -187,14 +187,14 @@ body {
             margin-top: -50px;
         }
 
-        .infobox_antike h3 {
+        .infobox h3 {
             font-size: 11px;
             margin-bottom: 15px;
         }
 /* Infobox Ende-------------------------------------*/
 
 /* Sprechblase--------------------------------------*/
-        .antike-sprechblase {
+        .sprechblase {
             position: absolute;
            /* left: -1200px; /* Startet außerhalb des Bildschirms links */
             left: 16vw;
@@ -212,7 +212,7 @@ body {
             opacity: 0; /* Anfangs unsichtbar */
         }
 
-        .antike-sprechblase::after {
+        .sprechblase::after {
             content: "";
             position: absolute;
             bottom: -20px;
@@ -225,7 +225,7 @@ body {
             z-index: 20;
         }
 
-        .antike-sprechblase::before {
+        .sprechblase::before {
             content: "";
             position: absolute;
             bottom: -24px;
