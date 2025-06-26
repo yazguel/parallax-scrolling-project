@@ -176,6 +176,22 @@ body, html {
     position: relative;
     width: 20px;
     height: 20px;
+   /*  background-image: url('./images/stone.png'); Pfad zum Stein-Bild */
+    background-color: #ccc; /* Standardfarbe für die Punkte */
+    z-index: 2;
+    background-size: 50px 50px;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+    pointer-events: all;
+    margin: 0 5vw;
+    border: none;
+    box-shadow: 3px 4px #444;
+}
+.timeline-item[data-index="0"] {
+    position: relative;
+    width: 20px;
+    height: 20px;
     background-image: url('./images/stone.png'); /* Pfad zum Stein-Bild */
     background-color: #ccc; /* Standardfarbe für die Punkte */
     z-index: 2;
@@ -370,11 +386,22 @@ body, html {
 
 #steinzeit .lagerFeuer {
     position: absolute;
-    bottom: 70px;
+    bottom: 200px;
     left: 46%;
     width: 350px;
     height: 350px;
-    background: url('bilder/feuer.png') no-repeat center/contain;
+    background: url('steinzeit/feuer.png') no-repeat center/contain;
+
+
+}
+
+.lagerFeuer-Holz {
+    position: absolute;
+    bottom: -50px;
+    left: 50%;
+    width: 350px;
+    height: 350px;
+    background: url('steinzeit/holz.png') no-repeat center/contain;
 
 
 }
@@ -385,7 +412,7 @@ body, html {
     left: 50%;
     width: 900px;
     height: 900px;
-    background: url('bilder/textfeld2.png') no-repeat center/contain;
+    background: url('steinzeit/textfeld2.png') no-repeat center/contain;
     z-index: 4;
     opacity: 0;
     pointer-events: none;
@@ -397,7 +424,7 @@ body, html {
     top: 50%; right: -33%;
     width: 300vh;            /* gewünschte Grafikgröße */
     height: 300vh;
-    background: url('bilder/uhr.png') center/contain no-repeat;
+    background: url('steinzeit/uhr.png') center/contain no-repeat;
     opacity: 0;
     transform: translate(-50%, -50%) ;
     pointer-events: none;
@@ -421,12 +448,12 @@ body, html {
     left: -10%;
     width: 500px;
     height: 500px;
-    background: url('bilder/figur1.gif') no-repeat center/contain;
+    background: url('steinzeit/figur1.gif') no-repeat center/contain;
     pointer-events: none;
     z-index: 10;
   }
 
-  #steinzeit{  background-image: url(bilder/back3.png) ; background-size: 15%;}
+  #steinzeit{  background-image: url(steinzeit/back3.png) ; background-size: 15%;}
 
   #steinzeit{
 
@@ -441,7 +468,7 @@ body, html {
     transform: translateX(-50%);
     width: 200px;
     height: 200px;
-    background: url('bilder/axt.png') no-repeat center/contain;
+    background: url('steinzeit/axt.png') no-repeat center/contain;
     opacity: 0;
     pointer-events: none;
     z-index: 3;
@@ -452,7 +479,7 @@ body, html {
     left: 20%;
     width: 400px;
     height: 400px;
-    background: url('bilder/truhe.png') no-repeat center/contain;
+    background: url('steinzeit/truhe.png') no-repeat center/contain;
     z-index: 2;
 
   }
@@ -462,7 +489,7 @@ body, html {
         left: 30%;
         width: 700px;
         height: 700px;
-        background: url('bilder/textfeld.png') no-repeat center/contain;
+        background: url('steinzeit/textfeld.png') no-repeat center/contain;
         z-index: 4;
         transform: translateX(-50%);
         opacity: 0;
@@ -473,14 +500,24 @@ body, html {
 
   #steinzeit .lagerFeuer {
     position: absolute;
-    bottom: 25px;
+    bottom: 200px;
     left: 50%;
     width: 350px;
     height: 350px;
-    background: url('bilder/feuer.png') no-repeat center/contain;
+    background: url('steinzeit/feuer.png') no-repeat center/contain;
 
 
   }
+    .lagerFeuer-Holz {
+        position: absolute;
+        bottom: -50px;
+        left: 50%;
+        width: 350px;
+        height: 350px;
+        background: url('steinzeit/holz.png') no-repeat center/contain;
+
+
+    }
 
   #steinzeit .textfeld2{
     position: absolute;
@@ -488,7 +525,7 @@ body, html {
     left: 55%;
     width: 800px;
     height: 800px;
-    background: url('bilder/textfeld2.png') no-repeat center/contain;
+    background: url('steinzeit/textfeld2.png') no-repeat center/contain;
     z-index: 4;
 
 
@@ -498,7 +535,7 @@ body, html {
         top: 50%; right: -28%;
         width: 300vh;            /* gewünschte Grafikgröße */
         height: 300vh;
-        background: url('bilder/uhr2.gif') center/contain no-repeat;
+        background: url('steinzeit/uhr2.gif') center/contain no-repeat;
         opacity: 0;
         transform: translate(-50%, -50%) ;
         pointer-events: none;
@@ -506,6 +543,7 @@ body, html {
         overflow: auto;
     }
     /* -----------------------------------Steinzeit----------------------------- */
+
     jungle-layer-cave {
         z-index: 2; /* höher, also sichtbar VOR trees */
         position: absolute;
@@ -526,383 +564,421 @@ body, html {
         left: -10%;
         width: 500px;
         height: 500px;
-        background: url('bilder/figur1.gif') no-repeat center/contain;
+        background: url('steinzeit/figur1.gif') no-repeat center/contain;
         pointer-events: none;
         z-index: 10;
     }
 
-    #steinzeit{  background-image: url(bilder/back3.png) ; background-size: 15%;}
+    #steinzeit {
+        background-image: url(steinzeit/back3.png);
+        background-size: 15%;
+        z-index: 15;
+    }
 
-    #steinzeit{
+    #steinzeit {
 
         width: 700vh;
         position: relative;
         overflow: hidden;
     }
-    #steinzeit .axt{
+
+    #steinzeit .axt {
         position: absolute;
         bottom: 60px;
         left: 24%;
         transform: translateX(-50%);
         width: 200px;
         height: 200px;
-        background: url('bilder/axt.png') no-repeat center/contain;
+        background: url('steinzeit/axt.png') no-repeat center/contain;
         opacity: 0;
         pointer-events: none;
         z-index: 3;
     }
+
     #steinzeit .truhe {
         position: absolute;
         bottom: 50px;
         left: 20%;
         width: 400px;
         height: 400px;
-        background: url('bilder/truhe.png') no-repeat center/contain;
+        background: url('steinzeit/truhe.png') no-repeat center/contain;
         z-index: 2;
 
     }
 
     #steinzeit .lagerFeuer {
         position: absolute;
-        bottom: 90px;
+        bottom: 150px;
         left: 50%;
         width: 350px;
         height: 350px;
-        background: url('bilder/feuer1.gif') no-repeat center/contain;
+        background: url('steinzeit/feuer1.gif') no-repeat center/contain;
+
+
+    }
+    .lagerFeuer-Holz {
+        position: absolute;
+        bottom: -20px;
+        left: 50.2%;
+        width: 300px;
+        height: 300px;
+        background: url('steinzeit/holz.png') no-repeat center/contain;
 
 
     }
 
-    #steinzeit .textfeld2{
+    #steinzeit .textfeld2 {
         position: absolute;
         bottom: 20%;
         left: 55%;
         width: 800px;
         height: 800px;
-        background: url('bilder/textfeld2.png') no-repeat center/contain;
+        background: url('steinzeit/textfeld2.png') no-repeat center/contain;
         z-index: 4;
 
     }
-    .transition1{
+
+    .transition1 {
         position: absolute;
-        top: 50%; right: -28%;
-        width: 300vh;            /* gewünschte Grafikgröße */
+        top: 50%;
+        right: -28%;
+        width: 300vh; /* gewünschte Grafikgröße */
         height: 300vh;
-        background: url('bilder/uhr2.gif') center/contain no-repeat;
+        background: url('steinzeit/uhr2.gif') center/contain no-repeat;
         opacity: 0;
-        transform: translate(-50%, -50%) ;
+        transform: translate(-50%, -50%);
         pointer-events: none;
         z-index: 10;
         overflow: auto;
     }
+
     /* -----------------------------------Steinzeit----------------------------- */
 
+   /* -----------------------------------Antike----------------------------- */
 
-}
+        .timeline-item[data-index="2"] {
+            position: relative;
+            width: 20px;
+            height: 20px;
+            background-image: url('./antike/schwert.png'); /* Pfad zum Schwert-Bild */
+            background-color: #ccc; /* Standardfarbe für die Punkte */
+            z-index: 2;
+            background-size: 50px 50px;
+            background-repeat: no-repeat;
+            background-position: center;
+            cursor: pointer;
+            pointer-events: all;
+            margin: 0 5vw;
+            border: none;
+            box-shadow: 3px 4px #444;
+        }
 
+        .timeline-item.active {
+            background-color: #ffffff;
+            width: 50px; /* Größere Breite für das Schwert */
+            height: 50px;
+            background-size: 80px 80px;
+        }
 
-/*-----------------------Antike-------------------------------*/
+        .timeline-item.active {
+            background-color: #ffffff;
+        }
 
+        #antike {
+            position: relative; /* Container für absolute Positionierung */
+            width: 200vw;
+            height: 100vh;
+            background: #4a75a1;
+            z-index: -5;
+        }
 
-#antike {
-    position: relative; /* Container für absolute Positionierung */
-    width: 600vh;
-    position: relative;
-    overflow: hidden;
-}
+        .hintergrund_antike {
+            position: absolute;
+            width: 2880px;
+            /*width: 200vw;       oder: 2880px */
+            height: 900px;
+            bottom: -2vw;
+            background-image: url('./antike/Hintergrund_antike_laptop.png');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: left top;
+            z-index: -1;
+            image-rendering: pixelated;
+        }
 
-.hintergrund1 {
-    position: absolute;
-    bottom: -50px;
-    width: 90%;
-    height: 100%;
-    background-image: url('./images/antike/layer_full_buildings.png');
-    background-size: auto; /* Höhe auf 40% der Viewport-Höhe, Breite proportional */
-    background-repeat: no-repeat;
-    background-position: center top;
-    z-index: -1;
-    image-rendering: pixelated;
-}
+        .stimmzettel {
+            position: absolute;
+            left: 160vw;
+            bottom: 0;
+            top: 70%;
+            width: 30%;
+            height: 30%;
+            background-image: url("./antike/stimmzettel.png");
+            background-size: contain;
+            background-repeat: no-repeat; /* repeat */
+            image-rendering: pixelated;
+            z-index: 15;
+        }
 
-.stimmzettel {
-    position: absolute;
-    left: 40%;
-    bottom: 0;
-    top: 60%;
-    width: 30%;
-    height: 30%;
-    background-image: url("./images/antike/stimmzettel.png");
-    background-size: contain;
-    background-repeat: no-repeat; /* repeat */
-    image-rendering: pixelated;
-    z-index: 7;
-}
+         .pferd-wrapper {
+            position: absolute;
+            /*left: -100vw;  /* Startposition weit links */
+            left: 0vw;
+            bottom: 0;
+            top: 51%;
+            width: 20%;
+            height: auto;
+            /* background-image: url("./images/antike/pferd.gif"); */
+            background-size: contain;
+            background-repeat: no-repeat; /* repeat */
+            image-rendering: pixelated;
+            z-index: 12;
+            opacity: 1;
+        }
 
-.vordergrund_boden {
-    position: absolute;
-    bottom: -90px;
-    width: 90%;
-    height: 100%;
-    background-image: url('./images/antike/layer_ground.png');
-    background-attachment: fixed;
-    /*background-size: 1580px 790px;*/
-    background-size: auto 40vh;
-    background-repeat: no-repeat;
-    background-position: bottom center;
-    z-index: -1;
-    image-rendering: pixelated;
-}
+        .pferd-stand, .pferd-anim {
+            position: absolute;
+            width: 100%;
+            top: 0;
+            left: 0;
+        }
 
-.vordergrund_boden_links {
-    position: absolute;
-    bottom: -100px;
-    right: 100%;
-    width: 100%;
-    height: 100%;
-    background-image: url('./images/antike/layer_ground.png');
-    background-attachment: fixed;
-    background-size: auto 40vh;
-    background-repeat: no-repeat;
-    background-position: bottom center;
-    z-index: -1;
-    image-rendering: pixelated;
-}
+        .pferd-stand {
+            z-index: 4;
+        }
+       .pferd-anim {
+            z-index: 4;
+            opacity: 0;
+        }
 
-.hintergrund2 {
-    position: absolute;
-    right: 100%;
-    bottom: 25%;
-    width: 100%;
-    height: 100%;
-    background-image: url('./images/antike/antike_links_hintergrund.png');
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center top;
-    z-index: -1;
-    image-rendering: pixelated;
-}
+        .schwert {
+            position: absolute;
+            left: 11vw;
+            bottom: 0;
+            transform: rotate(10deg);
+            width: 8%;
+            height: auto;
+            background-image: url("./antike/schwert.png");
+            background-size: contain;
+            background-repeat: no-repeat; /* repeat */
+            image-rendering: pixelated;
+            z-index: 12;
+            opacity: 0;
+        }
 
-.pferd {
-    position: absolute;
-    left: -100vw;  /* Startposition weit links */
-    bottom: 0;
-    top: 50%;
-    width: 40%;
-    height: auto;
-    background-image: url("./images/antike/pferd.gif");
-    background-size: contain;
-    background-repeat: no-repeat; /* repeat */
-    image-rendering: pixelated;
-    z-index: 4;
-    transform: scaleX(-1);
-    opacity: 1;
-}
+        .column {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background-size: 980px;
+            background-image: url('./antike/säule\ neu.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            z-index: 16;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            image-rendering: pixelated;
+        }
 
-.schwert {
-    position: absolute;
-    left: -83%;
-    top: 0%;
-    bottom: 0;
-    transform: rotate(10deg);
-    width: 15%;
-    height: auto;
-    background-image: url("./images/antike/schwert.png");
-    background-size: contain;
-    background-repeat: no-repeat; /* repeat */
-    image-rendering: pixelated;
-    z-index: 7;
-    opacity: 1;
-}
+        .column2 {
+            position: absolute;
+            top: 50%;
+            left: 49%;
+            width: 100%;
+            height: 100vh;
+            background-size: 980px;
+            background-image: url('./antike/säule\ neu.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            z-index: 13;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            image-rendering: pixelated;
+        }
 
-.column {
-    position: absolute;
-    top: 50%;
-    left: 0;
-    width: 100%;
-    height: 100vh;
-    background-size: 980px;
-    background-image: url('images/antike/saule_neu.png');
-    background-repeat: no-repeat;
-    background-position: center;
-    z-index: 6;
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-    image-rendering: pixelated;
-}
+        .column3 {
+            position: absolute;
+            top: 50%;
+            left: 100%;
+            width: 100%;
+            height: 100vh;
+            background-size: 980px;
+            background-image: url('./antike/säule\ neu.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            z-index: 13;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+        }
 
-.column2 {
-    position: absolute;
-    top: 50%;
-    left: 100%;
-    width: 100%;
-    height: 100vh;
-    background-size: 980px;
-    background-image: url('images/antike/saule_neu.png');
-    background-repeat: no-repeat;
-    background-position: center;
-    z-index: 6;
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-    image-rendering: pixelated;
-}
+        /*sprechbalse*/
+        .antike-sprechblase {
+            position: absolute;
+           /* left: -1200px; /* Startet außerhalb des Bildschirms links */
+            left: 16vw;
+            bottom: 43%;
+            background: #ffffff;
+            border: 4px solid #000000;
+            padding: 20px 15px;
+            font-family: 'Press Start 2P', monospace;
+            font-size: 11px;
+            color: #000;
+            max-width: 300px;
+            image-rendering: pixelated;
+            box-shadow: 5px 5px 0px #000000;
+            z-index: 20;
+            opacity: 0; /* Anfangs unsichtbar */
+        }
 
-.column3 {
-    position: absolute;
-    top: 50%;
-    right: 100%;
-    width: 100%;
-    height: 100vh;
-    background-size: 980px;
-    background-image: url('images/antike/saule_neu.png');
-    background-repeat: no-repeat;
-    background-position: center;
-    z-index: 6;
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-}
+        .antike-sprechblase::after {
+            content: "";
+            position: absolute;
+            bottom: -20px;
+            left: 30px;
+            width: 0;
+            height: 0;
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-top: 20px solid #ffffff;
+            z-index: 20;
+        }
 
-/*sprechbalse*/
-.pixel-sprechblase {
-    position: absolute;
-    left: -1200px; /* Startet außerhalb des Bildschirms links */
-    bottom: 43%;
-    background: #ffffff;
-    border: 4px solid #000000;
-    padding: 20px 15px;
-    font-family: 'Press Start 2P', monospace;
-    font-size: 11px;
-    color: #000;
-    max-width: 300px;
-    image-rendering: pixelated;
-    box-shadow: 5px 5px 0px #000000;
-    z-index: 5;
-    opacity: 1; /* Anfangs unsichtbar */
-}
+        .antike-sprechblase::before {
+            content: "";
+            position: absolute;
+            bottom: -24px;
+            left: 29px;
+            width: 0;
+            height: 0;
+            border-left: 16px solid transparent;
+            border-right: 16px solid transparent;
+            border-top: 24px solid #000000;
+            z-index: 20;
+        }
 
-.pixel-sprechblase::after {
-    content: "";
-    position: absolute;
-    bottom: -20px;
-    left: 30px;
-    width: 0;
-    height: 0;
-    border-left: 15px solid transparent;
-    border-right: 15px solid transparent;
-    border-top: 20px solid #ffffff;
-    z-index: 3;
-}
+        /*Dreieck unten*/
+        .sprechblase::after {
+            content: "";
+            position: absolute;
+            bottom: -40px;
+            left: 30px;
+            width: 0;
+            height: 0;
+            border: 25px solid transparent;
+            border-top-color: white;
+        }
 
-.pixel-sprechblase::before {
-    content: "";
-    position: absolute;
-    bottom: -24px;
-    left: 29px;
-    width: 0;
-    height: 0;
-    border-left: 16px solid transparent;
-    border-right: 16px solid transparent;
-    border-top: 24px solid #000000;
-    z-index: 2;
-}
+        .infobox_antike {
+            background-color: #fffde7;
+            color: #000;
+            border: 4px solid #333;
+            padding: 0.8rem 0.9rem;
+            font-family: 'Press Start 2P', monospace;
+            font-size: 9px;
+            max-width: 500px;
+            line-height: 1.5;
+            box-shadow: 8px 8px 0 #000;
+            image-rendering: pixelated;
+            z-index: 11;
+            margin-left: 100px;
+            margin-top: -50px;
+        }
 
-/*Dreieck unten*/
-.sprechblase::after {
-    content: "";
-    position: absolute;
-    bottom: -40px;
-    left: 30px;
-    width: 0;
-    height: 0;
-    border: 25px solid transparent;
-    border-top-color: white;
-}
+        .infobox_antike h3 {
+            font-size: 11px;
+            margin-bottom: 15px;
+        }
 
-.infobox {
-    background-color: #fffde7;
-    color: #000;
-    border: 4px solid #333;
-    padding: 0.8rem 0.9rem;
-    font-family: 'Press Start 2P', monospace;
-    font-size: 9px;
-    max-width: 500px;
-    line-height: 1.5;
-    box-shadow: 8px 8px 0 #000;
-    image-rendering: pixelated;
-    z-index: 5;
-    margin-left: 100px;
-    margin-top: -50px;
-}
+        .info1_a {
+            position: absolute;
+            /*bottom: 60px;*/
+            bottom: 0;
+            left: 10%;
+            opacity: 0;
+        }
 
-.infobox h3 {
-    font-size: 11px;
-    margin-bottom: 15px;
-}
+        .info2_a {
+            position: absolute;
+            bottom: 65%;
+            left: 20%;
+            opacity: 0;
+        }
 
-.info1 {
-    position: absolute;
-    /*bottom: 60px;*/
-    top: 30%;
-    left: 350px;
-    opacity: 1;
-}
+        .info3_a {
+            position: absolute;
+            /* bottom: 15%; */
+            bottom: 64%;
+            left: 120vw;
+            opacity: 0;
+        }
 
-.info2 {
-    position: relative;
-    bottom: -10px;
-    left: 315px;
-    opacity: 1;
-}
+        .info4_a {
+            position: absolute;
+            bottom: 50%;
+            left: 130vw;
+            opacity: 0;
+        }
 
-.info3 {
-    position: absolute;
-    bottom: 57%;
-    left: -1050px;
-    opacity: 1;
-}
+        /* wolken antike */
+        .sky-antike img {
+            position: absolute;
+            opacity: 0.7;
+            z-index: -2;
+        }
 
-.info4 {
-    position: absolute;
-    bottom: 40%;
-    left: -700px;
-    opacity: 1;
-}
+        /*.cloud1_a { top: 24%; left: -10%; width: 150px;}/*das erste links*/
+        .cloud2_a { top: 20%; left: 34%; width: 140px;}
+        .cloud3_a { top: 10%; left: 10%; width: 150px;}
+        .cloud4_a { top: 30%; left: 45%; width: 130px;}
+        .cloud5_a { top: 15%; left: 65%; width: 150px;}
+        .cloud6_a { top: 28%; left: 70%; width: 100px;}
 
-/* wolken antike */
-.sky-antike img {
-    position: absolute;
-    opacity: 0.7;
-    z-index: -3;
-}
-
-.cloud5 { top: 15%; left: 25%; width: 150px;}
-.cloud6 { top: 25%; left: 40%; width: 150px;}
-.cloud1 { top: 15%; left: -20%; width: 150px;}
-.cloud2 {top: 15%; left: -65%; width: 100px;}
-.cloud3 {top: 30%; left: -54%; width: 150px;}
-.cloud4 {top: 24%; left: -83%; width: 150px;}/*das erste links*/
-
-/* responsive */
-@media (max-width: 768px) {
-    .infobox {
+        /* responsive */
+        @media (max-width: 768px) {
+    .infobox_antike {
         width: 30vw; /* Breiter auf kleineren Bildschirmen */
         left: 10vw; /* Zentrierter */
         font-size: 0.5rem;
 
     }
-    .pixel-sprechblase {
-        top: 60px; /* Position anpassen */
+    .antike-sprechblase {
+        top: 60; /* Position anpassen */
         font-size: 0.6rem;
     }
 
-    .pferd {
+    .pferd-wrapper {
         width: 60%;
     }
-
-    .hintergrund2 {
-        top: 0;
-        z-index: -2;
+    .schwert {
+        width: 20%;
+        left: 20%;
     }
-    /* ... weitere Anpassungen für andere Elemente im Antike-Panel */
+
+    .infobox_a {
+        transform: scale(0.6);
+        font-size: 0.6rem;
+    }
+    .info4_a { /*ändern!! */
+        left: 40%;
+        bottom: 40%;
+    }
+
+    .info3_a {
+        left: 20%;
+        bottom: 50%;
+    }
+
+    .info1_a {
+        left: 100%;
+        bottom: 40%;
+    }
+
+    .info2_a {
+        left: 120%;
+        bottom: 40%;
+    }
+        /* ... weitere Anpassungen für andere Elemente im Antike-Panel */
+    }
 }
-
-
