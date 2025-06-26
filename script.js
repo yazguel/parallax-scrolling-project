@@ -547,7 +547,7 @@ ScrollTrigger.create({
 });
 
 // Animationen für die Wolken in der Antike-Sektion
-const antikePanel = document.getElementById("antike");
+
 
 if (antikePanel) {
     gsap.fromTo(".sky-antike img",

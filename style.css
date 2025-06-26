@@ -316,7 +316,7 @@ body, html {
 
 
 /* -----------------------------------Steinzeit----------------------------- */
-#steinzeit{  background-image: url(bilder/back3.png) ; background-size: 17%;}
+#steinzeit{  background-image: url(steinzeit/back3.png) ; background-size: 17%;}
 #steinzeit{
     width: 600vh;
     position: relative;
@@ -327,7 +327,7 @@ body, html {
 .STP-layer {
     position: absolute;
     top: -64%; left: 0; right: -70%; bottom: 0;
-    background-image: url('bilder/o.png');
+    background-image: url('steinzeit/o.png');
     background-repeat: repeat-x;
     background-size: auto 30%;
     background-position: left center;
@@ -341,7 +341,7 @@ body, html {
     left: -10%;
     width: 500px;
     height: 500px;
-    background: url('bilder/figur.png') no-repeat center/contain;
+    background: url('steinzeit/figur.png') no-repeat center/contain;
     pointer-events: none;
     z-index: 10;
 }
@@ -354,7 +354,7 @@ body, html {
     transform: translateX(-50%);
     width: 200px;
     height: 200px;
-    background: url('bilder/axt.png') no-repeat center/contain;
+    background: url('steinzeit/axt.png') no-repeat center/contain;
     opacity: 0;
     pointer-events: none;
     z-index: 3;
@@ -368,7 +368,7 @@ body, html {
     left: 17.5%;
     width: 400px;
     height: 400px;
-    background: url('bilder/truhe.png') no-repeat center/contain;
+    background: url('steinzeit/truhe.png') no-repeat center/contain;
     z-index: 2;
 
 }
@@ -378,7 +378,7 @@ body, html {
     left: 25%;
     width: 700px;
     height: 700px;
-    background: url('bilder/textfeld.png') no-repeat center/contain;
+    background: url('steinzeit/textfeld.png') no-repeat center/contain;
     z-index: 4;
 
 
