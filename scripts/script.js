@@ -1,3 +1,5 @@
+ gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
+ 
  // horizontale elemente vorbereiten
     const horizontalWrapper = document.querySelector(".horizontal-wrapper");
     const horizontalSection = document.querySelector(".horizontal-scroll-section");

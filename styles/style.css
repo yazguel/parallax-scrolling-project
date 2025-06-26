@@ -196,7 +196,6 @@ body {
 /* Sprechblase--------------------------------------*/
         .sprechblase {
             position: absolute;
-           /* left: -1200px; /* Startet außerhalb des Bildschirms links */
             left: 16vw;
             bottom: 43%;
             background: #ffffff;
