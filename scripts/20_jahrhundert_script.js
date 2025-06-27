@@ -74,13 +74,13 @@ clouds.forEach(cloud => {
 
 
 //=== AUTO.ANIMATIION ==========================================
-gsap.to(".autoWrapper", {
+gsap.to(".autoWrapper, .box1", {
     x: () => `${getCityScrollAmount() * 2.2}px`,
     ease: "none",
     scrollTrigger: {
         trigger: container,
-        start: "left-=100 left",
-        end: "right+=10 left",
+        start: "left-=100vw left",
+        end: "right+=10vw left",
         scrub: true,
         containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
         invalidateOnRefresh: true,
@@ -99,7 +99,7 @@ gsap.to(".autoWrapper", {
       start: "left-=1500 left",
       end: "right+=1500 right",
       containerAnimation: horizontalScrollTween,
-      scrub: true,  
+      scrub: 1,  
       toggleActions: "play pause resume reset",
       invalidateOnRefresh: true,
       id: "auto",
@@ -121,16 +121,6 @@ auto.style.bottom = `${window.innerHeight-straße.bottom-autoHeight}px`
 auto.style.width = `${straße.width*0.2}px`
 //console.log("bis hier");
 
-
-//=== TEXTBOX.ANIMATION ==========================================
-//Größe der Textbox je nach Fenstergröße skalieren
-const box = document.querySelectorAll(".text");
-const boxWidth = straße.width * 0.25;
-//NUR Schriftgröße proportional zur Box skalieren
-//und nicht die Breite. Sie passt sich automatisch an den Inhalt an :)
-box.forEach(box => {
-  box.style.fontSize = `${boxWidth*0.015}px`;
-})
 
 
 // /*---------------------------------------------------------------------------------------------------------------------------------------------*/ 
@@ -211,11 +201,11 @@ box.forEach(box => {
 // });
 
 // gsap.to(".box2, .box3, .box4", {
-//   x: -350, // exakt entgegengesetzt zur containerAnimation
+//   x: 350, // exakt entgegengesetzt zur containerAnimation
 //   scrollTrigger: {
 //     trigger: container,
 //     containerAnimation: horizontalScrollTween,  // deine Timeline
-//     start: "left left",
+//     start: "left+=1500 left",
 //     end: "right right",     // passe nach Bedarf an
 //     scrub: true                  // wichtig: kontinuierliche Bewegung!
 //   }
@@ -351,27 +341,93 @@ box.forEach(box => {
 //   }
 // });
 
-// //=== POPUP ==========================================
-// //Wenn man auf die box9 klickt, dann wird das Fenster sichtbar.
-// document.getElementById("openPopup").addEventListener("click", () => {
-//   document.getElementById("popup").style.display = "block";
-// });
+//=== TEXTBOX.ANIMATION ==========================================
+//Größe der Textbox je nach Fenstergröße skalieren
+const box = document.querySelectorAll(".text");
+const boxWidth = straße.width * 0.25;
+//NUR Schriftgröße proportional zur Box skalieren
+//und nicht die Breite. Sie passt sich automatisch an den Inhalt an :)
+box.forEach(box => {
+  box.style.fontSize = `${boxWidth*0.015}px`;
+})
 
-// //Wenn man auf den Button klickt, dann wird das Fenster geschlossen.
-// document.getElementById("closePopup").addEventListener("click", () => {
-//   document.getElementById("popup").style.display = "none";
-// });
+//=== SPRECHBLASEN.ANIMATION ==========================================
+let box1 = document.querySelector(".box1");
 
-// //Fenster skalieren
-// const img = document.querySelector(".popup");
-// const button = document.getElementById("closePopup");
-
-// if(window.innerWidth > 1000) {
-//   img.style.width = `${window.innerWidth * 0.3}px`;
-//   button.style.width = `${window.innerWidth * 0.03}px`;
-// } else {
-//   img.style.width = `${window.innerWidth * 0.6}px`;
+// function changeTextWithFade(newText) {
+//   gsap.to(box1, {
+//     opacity: 0,
+//     duration: 0.3,
+//     onComplete: () => {
+//       box1.innerHTML = newText;
+//       gsap.to(box1, { opacity: 1, duration: 0.3 });
+//     }
+//   });
 // }
+
+  ScrollTrigger.create({
+  trigger: container,
+  containerAnimation: horizontalScrollTween,
+  start: "left-=1500 left",
+  end: "left+=" + (container.scrollWidth * 0.01) + " left",
+  onEnter: () => box1.innerHTML = "Willkommen im 20. Jahrhundert!\nEin Zeitalter voller Fortschritte und Erfindungen,\n die das Leben der Menschen nachhaltig verändert haben.",
+  onEnterBack: () => box1.innerHTML = "Willkommen im 20. Jahrhundert Ein Zeitalter voller Fortschritte und Erfindungen, die das Leben der Menschen nachhaltig verändert haben.",
+  markers: true
+});
+
+ScrollTrigger.create({
+  trigger: container,
+  containerAnimation: horizontalScrollTween,
+  start: "left+=" + (container.scrollWidth * 0.1) + " left",
+  end: "left+=" + (container.scrollWidth * 0.25) + " left",
+  onEnter: () => box1.innerHTML = "Das Internet - ein riesiges Netzwerk<br>aus Computern - zählt zu den<br>bedeutesten Erfindungen.",
+  onEnterBack: () => box1.innerHTML = "Das Internet - ein riesiges Netzwerk<br>aus Computern - zählt zu den<br>bedeutesten Erfindungen.",
+  markers: true
+});
+
+ScrollTrigger.create({
+  trigger: container,
+  containerAnimation: horizontalScrollTween,
+  start: "left+=" + (container.scrollWidth * 0.3) + " left",
+  end: "left+=" + (container.scrollWidth * 0.5) + " left",
+  onEnter: () => box1.innerHTML = "Klicke hier, um die allererste Webseite zu sehen.",
+  onEnterBack: () => box1.innerHTML = "Klicke hier, um die allererste Webseite zu sehen.",
+  markers: true
+});
+
+ScrollTrigger.create({
+  trigger: container,
+  containerAnimation: horizontalScrollTween,
+  start: "left+=" + (container.scrollWidth * 0.55) + " left",
+  end: "right right",
+  onEnter: () => box1.innerHTML = "Und die technologische Entwicklung ist noch lange nicht am Ende…",
+  onEnterBack: () => box1.innerHTML = "Und die technologische Entwicklung ist noch lange nicht am Ende…",
+  markers: true
+});
+
+
+//=== POPUP ==========================================
+//Wenn man auf die box9 klickt, dann wird das Fenster sichtbar.
+document.getElementById("openPopup").addEventListener("click", () => {
+  console.log("Popup öffnen!"),
+  document.getElementById("popup").style.display = "block";
+});
+
+//Wenn man auf den Button klickt, dann wird das Fenster geschlossen.
+document.getElementById("closePopup").addEventListener("click", () => {
+  document.getElementById("popup").style.display = "none";
+});
+
+//Fenster skalieren
+const img = document.querySelector(".popup");
+const zwanzigbutton = document.getElementById("closePopup");
+
+if(window.innerWidth > 1000) {
+  img.style.width = `${window.innerWidth * 0.3}px`;
+  zwanzigbutton.style.width = `${window.innerWidth * 0.03}px`;
+} else {
+  img.style.width = `${window.innerWidth * 0.6}px`;
+}
 
 
 
