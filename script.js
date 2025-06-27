@@ -36,3 +36,6 @@ tlToday
 .to("#sb5", {opacity: "1", duration: 800  * vhToSec}, 6700 * vhToSec)
 .to("#cloud5", { x: "100vw", duration: 5000  * vhToSec }, 4350 * vhToSec)
 .to("#sb5", {opacity: "0", duration: 800  * vhToSec}, 7300 * vhToSec)
+.to("#cloud6", { x: "100vw", duration: 5000  * vhToSec }, 4930 * vhToSec)
+.to("#cloud7", { x: "100vw", duration: 5000  * vhToSec }, 5480 * vhToSec)
+.to("#cloud8", { x: "100vw", duration: 5000  * vhToSec }, 5999 * vhToSec)

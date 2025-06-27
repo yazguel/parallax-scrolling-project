@@ -33,7 +33,7 @@ body {
     z-index: 1;
 }
 
-#cloud, #cloud2, #cloud3, #cloud4, #cloud5{
+#cloud, #cloud2, #cloud3, #cloud4, #cloud5, #cloud6, #cloud7, #cloud8{
     width: 100vw;
     height: 100vh;
 }
@@ -91,6 +91,37 @@ body {
     border: none;
     z-index: 2;
 }
+#cloud6{
+    position: absolute;
+    background-image: url("images/cloud.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 14vw 14vh;
+    left: -55vw;
+    top: -5vw;
+    border: none;
+    z-index: 2;
+}
+#cloud7{
+    position: absolute;
+    background-image: url("images/cloud.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 14vw 14vh;
+    left: -55vw;
+    top: 3vw;
+    z-index: 2;
+}
+#cloud8{
+    position: absolute;
+    background-image: url("images/cloud.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 14vw 14vh;
+    left: -55vw;
+    top: -9vw;
+    z-index: 2;
+}
 
 #office {
     top: 0;
@@ -131,12 +162,25 @@ body {
 .x{
     position: absolute;
     right: 0;
-    background-color: red;
     padding: 5px;
     width: 15px;
     cursor: pointer;
 }
+.x:hover{
+    background-color: red;
+}
 
+.phone{
+    position: absolute;
+    left: 44vw;
+    top: 61vh;
+    background-color: gray;
+    padding: 8px;
+    color: white;
+    z-index: 10;
+    cursor: pointer;
+    opacity: 0;
+}
 
 #character {
     position: absolute;
@@ -159,9 +203,10 @@ body {
     width: auto;
     max-height: 80px;
     z-index: 20;
+    border: 5px solid black;
 }
 .today-info p{
-    font-size: 15px;
+    font-size: 16px;
     font-weight: bold;
     padding: 15px;
     z-index: 20;
