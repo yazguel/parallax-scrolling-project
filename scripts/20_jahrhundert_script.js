@@ -74,59 +74,6 @@ clouds.forEach(cloud => {
 
 
 //=== AUTO.ANIMATIION ==========================================
-
-// //Einfahrt-Animation abspielen wenn:
-// ScrollTrigger.create({  //nicht in der Timeline
-//   trigger: container,
-//   containerAnimation: horizontalScrollTween,
-//   start: "left-=10vw left",
-//   invalidateOnRefresh: true,
-//   onEnter: () => {
-//     gsap.to(".autoWrapper", {left: "15vw", duration: 2, ease: "power1.out" }); //Auto fährt ein
-//     //gsap.to(".box1", {left: "15vw", duration: 2, ease: "power1.out" }); //Text einblenden
-//   },
-//   onLeaveBack: () => {
-//     gsap.to(".autoWrapper", {left: "-15vw", duration:0});
-//     //gsap.to(".box1", {left: "15vw"});
-//   }
-// });
-
-// gsap.fromTo(".autoWrapper",
-//     { 
-//       x: "20vw", opacity: 1    //startet außerhalb des sichtbaren Bereichs
-//     },  
-    
-//     { //zu
-//       x: () =>`${getCityScrollAmount()*2}px`,  
-//       opacity: 1, // Wird beim Hereinkommen sichtbar
-//       scrollTrigger: {
-//           trigger: container,
-//           containerAnimation: horizontalScrollTween,
-//           start: "left left", 
-//           end: "right+=100vw right+=100vw",    
-//           scrub: true,
-//       }
-//     }
-//    );
-
-
-// gsap.fromTo(".autoWrapper", 
-//   { 
-//     x: "-7vw",
-//   },
-//   {
-//     x: () =>`${getCityScrollAmount()}px`, //läuft der containerAnimation entgegengesetzt. So bleibt das Auto stehen. 
-//     opacity: 1,
-//     ease: "none",
-//     scrollTrigger: {
-//       trigger: container,
-//       containerAnimation: horizontalScrollTween,
-//       start: "left-=100vw left",
-//       end: "right+=50vw right",
-//       scrub: true,
-//     }
-// });
-
 gsap.to(".autoWrapper", {
     x: () => `${getCityScrollAmount() * 2.2}px`,
     ease: "none",
@@ -158,26 +105,8 @@ gsap.to(".autoWrapper", {
       id: "auto",
     }
   });
-  console.log("Hier");
-
-  // //Ausfahrt-Animation abspielen wenn:
-  // ScrollTrigger.create({
-  //   trigger: container,
-  //   containerAnimation: scroll,
-  //   start: "right right",
-  //   end: "right right",
-  //   invalidateOnRefresh: true,
-  //   onEnter: () => {
-  //     gsap.to(".auto", {left: "100vw", duration: 1, ease: "power1.out" });
-  //     gsap.to(".box8", {left: "100vw", duration: 0.5, ease: "power1.out" });
-  //   },
-  //   onLeaveBack: () => {
-  //     gsap.to(".auto", {left: "5vw", duration:2});
-  //     gsap.to(".box8", {left: "15vw", duration:2})
-  //   }
-  // });
-
-
+  
+  //console.log("Hier");
   
 // Auto korrekt auf der Straße positionieren
 // Man kann auf die einzelnen Eigenschaften width, height, top, left ... zugreifen 
@@ -190,19 +119,18 @@ auto.style.bottom = `${window.innerHeight-straße.bottom-autoHeight}px`
 
 //Autogröße an die Fensterbreite anpassen
 auto.style.width = `${straße.width*0.2}px`
-console.log("bis hier");
+//console.log("bis hier");
 
 
-
-// //=== TEXTBOX.ANIMATION ==========================================
-// //Größe der Textbox je nach Fenstergröße skalieren
-// const box = document.querySelectorAll(".text");
-// const boxWidth = straße.width * 0.25;
-// //NUR Schriftgröße proportional zur Box skalieren
-// //und nicht die Breite. Sie passt sich automatisch an den Inhalt an :)
-// box.forEach(box => {
-//   box.style.fontSize = `${boxWidth*0.015}px`;
-// })
+//=== TEXTBOX.ANIMATION ==========================================
+//Größe der Textbox je nach Fenstergröße skalieren
+const box = document.querySelectorAll(".text");
+const boxWidth = straße.width * 0.25;
+//NUR Schriftgröße proportional zur Box skalieren
+//und nicht die Breite. Sie passt sich automatisch an den Inhalt an :)
+box.forEach(box => {
+  box.style.fontSize = `${boxWidth*0.015}px`;
+})
 
 
 // /*---------------------------------------------------------------------------------------------------------------------------------------------*/ 
