@@ -32,10 +32,10 @@ function getCityScrollAmount() {
 
 //Array mit selector-Elementen, die jeweils eine eigene Geschwindigkeit haben
 const zwanzigstes_Jhr_settings = [
-  {selector: ".z1", speed: 0.1 }, //vgl Verschiebung um -10%
-  {selector: ".z2", speed: 0.3 },
-  {selector: ".z3", speed: 0.5 },
-  {selector: ".z4", speed: 0.7 },
+  {selector: ".z1", speed: 0.2 }, //vgl Verschiebung um -10%
+  {selector: ".z2", speed: 0.7 },
+  {selector: ".z3", speed: 1.1 },
+  {selector: ".z4", speed: 1.5 },
 ];
 
 //Für jedes Selector-Element mache gsap.to(...)
@@ -47,8 +47,8 @@ zwanzigstes_Jhr_settings.forEach(({selector,speed}) => {
     ease: "none",
     scrollTrigger: {
       trigger: container,
-      start: "left-=1000 left",
-      end: "right right",
+      start: "left-=1500 left",
+      end: "right+=1500 right",
       scrub: true,
       containerAnimation: horizontalScrollTween,
       invalidateOnRefresh: true,
@@ -73,70 +73,123 @@ clouds.forEach(cloud => {
 });
 
 
-// //=== AUTO.ANIMATIION ==========================================
+//=== AUTO.ANIMATIION ==========================================
+
 // //Einfahrt-Animation abspielen wenn:
-// ScrollTrigger.create({ 
+// ScrollTrigger.create({  //nicht in der Timeline
 //   trigger: container,
 //   containerAnimation: horizontalScrollTween,
-//   start: "left left",
+//   start: "left-=10vw left",
 //   invalidateOnRefresh: true,
 //   onEnter: () => {
-//     gsap.to(".auto", {left: "5vw", duration: 2, ease: "power1.out" }); //Auto fährt ein
+//     gsap.to(".autoWrapper", {left: "15vw", duration: 2, ease: "power1.out" }); //Auto fährt ein
 //     //gsap.to(".box1", {left: "15vw", duration: 2, ease: "power1.out" }); //Text einblenden
 //   },
 //   onLeaveBack: () => {
-//     gsap.to(".auto", {left: "5vw", duration:0});
+//     gsap.to(".autoWrapper", {left: "-15vw", duration:0});
 //     //gsap.to(".box1", {left: "15vw"});
 //   }
 // });
 
+// gsap.fromTo(".autoWrapper",
+//     { 
+//       x: "20vw", opacity: 1    //startet außerhalb des sichtbaren Bereichs
+//     },  
+    
+//     { //zu
+//       x: () =>`${getCityScrollAmount()*2}px`,  
+//       opacity: 1, // Wird beim Hereinkommen sichtbar
+//       scrollTrigger: {
+//           trigger: container,
+//           containerAnimation: horizontalScrollTween,
+//           start: "left left", 
+//           end: "right+=100vw right+=100vw",    
+//           scrub: true,
+//       }
+//     }
+//    );
+
+
+// gsap.fromTo(".autoWrapper", 
+//   { 
+//     x: "-7vw",
+//   },
+//   {
+//     x: () =>`${getCityScrollAmount()}px`, //läuft der containerAnimation entgegengesetzt. So bleibt das Auto stehen. 
+//     opacity: 1,
+//     ease: "none",
+//     scrollTrigger: {
+//       trigger: container,
+//       containerAnimation: horizontalScrollTween,
+//       start: "left-=100vw left",
+//       end: "right+=50vw right",
+//       scrub: true,
+//     }
+// });
+
+gsap.to(".autoWrapper", {
+    x: () => `${getCityScrollAmount() * 2.2}px`,
+    ease: "none",
+    scrollTrigger: {
+        trigger: container,
+        start: "left-=100 left",
+        end: "right+=10 left",
+        scrub: true,
+        containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
+        invalidateOnRefresh: true,
+        markers: true
+    }
+  });
+
 //Auto Spritesheet-Animation
 //startet NACH Einfahren 
   gsap.to (".auto_spritesheet", {
-    backgroundPosition: () => `${getCityScrollAmount() * -0.5}px bottom`, // oder "-100%" je nach Setup             //Bild bewegen
+    opacity: 1,
+    x: "-100%",             //Bild bewegen
     ease: "steps(20)",      //in 20 Schritten, da 20 Frames
     scrollTrigger: {
       trigger: container,
-      start: "left left",
-      end: "right+=500 right",
+      start: "left-=1500 left",
+      end: "right+=1500 right",
       containerAnimation: horizontalScrollTween,
-      scrub: 1,  
+      scrub: true,  
       toggleActions: "play pause resume reset",
       invalidateOnRefresh: true,
       id: "auto",
     }
   });
+  console.log("Hier");
 
-//   //Ausfahrt-Animation abspielen wenn:
-//   ScrollTrigger.create({
-//     trigger: container,
-//     containerAnimation: horizontalScrollTween,
-//     start: "right right",
-//     end: "right right",
-//     invalidateOnRefresh: true,
-//     onEnter: () => {
-//       gsap.to(".auto", {left: "100vw", duration: 1, ease: "power1.out" });
-//       //gsap.to(".box8", {left: "100vw", duration: 0.5, ease: "power1.out" });
-//     },
-//     onLeaveBack: () => {
-//       gsap.to(".auto", {left: "5vw", duration:2});
-//       //gsap.to(".box8", {left: "15vw", duration:2})
-//     }
-//   });
+  // //Ausfahrt-Animation abspielen wenn:
+  // ScrollTrigger.create({
+  //   trigger: container,
+  //   containerAnimation: scroll,
+  //   start: "right right",
+  //   end: "right right",
+  //   invalidateOnRefresh: true,
+  //   onEnter: () => {
+  //     gsap.to(".auto", {left: "100vw", duration: 1, ease: "power1.out" });
+  //     gsap.to(".box8", {left: "100vw", duration: 0.5, ease: "power1.out" });
+  //   },
+  //   onLeaveBack: () => {
+  //     gsap.to(".auto", {left: "5vw", duration:2});
+  //     gsap.to(".box8", {left: "15vw", duration:2})
+  //   }
+  // });
+
 
   
 // Auto korrekt auf der Straße positionieren
 // Man kann auf die einzelnen Eigenschaften width, height, top, left ... zugreifen 
 const straße = stadt.getBoundingClientRect();
-const auto = document.querySelector(".auto");
+const auto = document.querySelector(".autoWrapper");
 
 //Auto höher auf die Straße setzen
-const autoHeight = auto.offsetHeight*0.1;  //relativ zur Bildschirmgröße
+const autoHeight = auto.offsetHeight*0.2;  //relativ zur Bildschirmgröße
 auto.style.bottom = `${window.innerHeight-straße.bottom-autoHeight}px`
-//!!!! hier nochmal ran
 
 //Autogröße an die Fensterbreite anpassen
-auto.style.width = `${straße.width*0.15}px`
+auto.style.width = `${straße.width*0.2}px`
 console.log("bis hier");
 
 

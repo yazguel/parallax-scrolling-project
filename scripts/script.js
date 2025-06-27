@@ -82,31 +82,31 @@
         });
     });
 
-    // nach dem zoom automatisch zur ersten epoche scrollen
-    ScrollTrigger.create({
-        trigger: ".zoom-section",
-        start: "bottom bottom",
-        once: true,
-        onEnter: () => {
-            const panelIndex = 0;
-            const targetX = panelIndex * panelWidth;
-            const scrollStart = horizontalScrollTween.scrollTrigger.start;
-            const scrollEnd = horizontalScrollTween.scrollTrigger.end;
-            const scrollRange = scrollEnd - scrollStart;
-            const totalScrollableWidth = horizontalSection.scrollWidth - panelWidth;
-            const scrollRatio = targetX / totalScrollableWidth;
-            const targetScrollY = scrollStart + scrollRange * scrollRatio;
+    // // nach dem zoom automatisch zur ersten epoche scrollen
+    // ScrollTrigger.create({
+    //     trigger: ".zoom-section",
+    //     start: "bottom bottom",
+    //     once: true,
+    //     onEnter: () => {
+    //         const panelIndex = 0;
+    //         const targetX = panelIndex * panelWidth;
+    //         const scrollStart = horizontalScrollTween.scrollTrigger.start;
+    //         const scrollEnd = horizontalScrollTween.scrollTrigger.end;
+    //         const scrollRange = scrollEnd - scrollStart;
+    //         const totalScrollableWidth = horizontalSection.scrollWidth - panelWidth;
+    //         const scrollRatio = targetX / totalScrollableWidth;
+    //         const targetScrollY = scrollStart + scrollRange * scrollRatio;
 
-            gsap.to(window, {
-                scrollTo: {
-                    y: targetScrollY,
-                    autoKill: false
-                },
-                duration: 1,
-                ease: "power2.inOut"
-            });
-        }
-    });
+    //         gsap.to(window, {
+    //             scrollTo: {
+    //                 y: targetScrollY,
+    //                 autoKill: false
+    //             },
+    //             duration: 1,
+    //             ease: "power2.inOut"
+    //         });
+    //     }
+    // });
 
     // timeline zurücksetzen, wenn man nach oben scrollt
     ScrollTrigger.create({
