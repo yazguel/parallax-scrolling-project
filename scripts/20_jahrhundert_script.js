@@ -24,7 +24,7 @@ container.style.width = `${getImageWidth()}px`;
 
 //=== Parallax Effekt ==========================================
 function getCityScrollAmount() {
-  return (stadt.scrollWidth - window.innerWidth);
+  return (container.scrollWidth - window.innerWidth);
 }
 
 //Jede Ebene scrollt unterschiedlich schnell: 
@@ -43,11 +43,11 @@ zwanzigstes_Jhr_settings.forEach(({selector,speed}) => {
   const element = document.querySelector(selector); //Element holen
   gsap.to (element, {
     //default ist left top. Ich will left bottom also "...% 100%".
-    backgroundPosition: () =>`-${getCityScrollAmount()*speed}px 100%`, 
+    backgroundPosition: () =>`-${getCityScrollAmount()*speed}px bottom`, 
     ease: "none",
     scrollTrigger: {
       trigger: container,
-      start: "left left",
+      start: "left-=1000 left",
       end: "right right",
       scrub: true,
       containerAnimation: horizontalScrollTween,
@@ -57,6 +57,20 @@ zwanzigstes_Jhr_settings.forEach(({selector,speed}) => {
   });
 });
 
+
+//=== WOLKEN.ANIMATIION ==========================================
+//Die Größe der Wolken je nach Fenstergröße skalieren
+const clouds = document.querySelectorAll(".sky");
+clouds.forEach(cloud => {
+  const cloudWidth = cloud.offsetWidth;  
+
+  // Nur skalieren, wenn Fenster kleiner 500px ist
+  if (window.innerHeight < 500) {
+    cloud.style.width  = `${cloudWidth*0.5}px`;
+  } else {
+    cloud.style.width = ""; //Originalgröße aus CSS bleibt
+  }
+});
 
 
 // //=== AUTO.ANIMATIION ==========================================
@@ -76,22 +90,22 @@ zwanzigstes_Jhr_settings.forEach(({selector,speed}) => {
 //   }
 // });
 
-// //Auto Spritesheet-Animation
-// //startet NACH Einfahren 
-//   gsap.to (".auto_spritesheet", {
-//     backgroundPosition: () => `${getCityScrollAmount() * -0.5}px bottom`, // oder "-100%" je nach Setup             //Bild bewegen
-//     ease: "steps(20)",      //in 20 Schritten, da 20 Frames
-//     scrollTrigger: {
-//       trigger: container,
-//       start: "left left",
-//       end: "right+=500 right",
-//       containerAnimation: horizontalScrollTween,
-//       scrub: 1,  
-//       toggleActions: "play pause resume reset",
-//       invalidateOnRefresh: true,
-//       id: "auto",
-//     }
-//   });
+//Auto Spritesheet-Animation
+//startet NACH Einfahren 
+  gsap.to (".auto_spritesheet", {
+    backgroundPosition: () => `${getCityScrollAmount() * -0.5}px bottom`, // oder "-100%" je nach Setup             //Bild bewegen
+    ease: "steps(20)",      //in 20 Schritten, da 20 Frames
+    scrollTrigger: {
+      trigger: container,
+      start: "left left",
+      end: "right+=500 right",
+      containerAnimation: horizontalScrollTween,
+      scrub: 1,  
+      toggleActions: "play pause resume reset",
+      invalidateOnRefresh: true,
+      id: "auto",
+    }
+  });
 
 //   //Ausfahrt-Animation abspielen wenn:
 //   ScrollTrigger.create({
@@ -125,19 +139,6 @@ auto.style.bottom = `${window.innerHeight-straße.bottom-autoHeight}px`
 auto.style.width = `${straße.width*0.15}px`
 console.log("bis hier");
 
-// //=== WOLKEN.ANIMATIION ==========================================
-// //Die Größe der Wolken je nach Fenstergröße skalieren
-// const clouds = document.querySelectorAll(".sky");
-// clouds.forEach(cloud => {
-//   const cloudWidth = cloud.offsetWidth;  
-
-//   // Nur skalieren, wenn Fenster kleiner 500px ist
-//   if (window.innerHeight < 500) {
-//     cloud.style.width  = `${cloudWidth*0.5}px`;
-//   } else {
-//     cloud.style.width = ""; //Originalgröße aus CSS bleibt
-//   }
-// });
 
 
 // //=== TEXTBOX.ANIMATION ==========================================

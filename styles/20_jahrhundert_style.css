@@ -34,19 +34,19 @@
 .z1 { /*hinten*/
     background-image: url('../images/zwanzigstesJahrhundert/skyline_hinten.png');
     background-size: auto 88%; 
-    z-index: 10; 
+    z-index: 1; 
 }
 
 .z2 { /*mittig*/
     background-image: url('../images/zwanzigstesJahrhundert/skyline_mittig.png');
     background-size: auto 65%;
-    z-index: 20; 
+    z-index: 4; 
 }
 
 .z3 { /*vorne*/
     background-image: url('../images/zwanzigstesJahrhundert/skyline_vorne.png');
     background-size: auto 50%; /*die Verhältnisse manuell angepasst*/
-    z-index: 30;
+    z-index: 8;
 }
 
 
@@ -65,7 +65,7 @@
 .z4 {
     background-image: url('../images/zwanzigstesJahrhundert/neueStadt.png');
     background-size: auto 100%; 	/*fixe Bildhöhe (100%). Bildbreite wird proportional angepasst.*/
-    z-index: 40;
+    z-index: 9;
 }
 
 
@@ -88,21 +88,21 @@
   top: 25%;
   left: 14%;
   width: 150px;
-  z-index: 15;
+  z-index: 2;
 }
 .cloud3 {
   position: absolute;
   top: 10%;
   left: 30%;
   width: 125px;
-  z-index: 10;
+  z-index: 2;
 }
 .cloud4 {
   position: absolute;
   top: 33%;
   left: 40%;
   width: 100px;
-  z-index: 10;
+  z-index: 2;
 }
 .cloud5 {
   position: absolute;
@@ -116,20 +116,23 @@
   top: 20%;
   left: 62%;
   width: 150px;
-  z-index: 25;
+  z-index: 5;
 }
 .cloud7 {
   position: absolute;
   top: 27%;
   left: 90%;
   width: 125px;
-  z-index: 20;
+  z-index: 4;
 }
 
 
-
-
 /*--------Auto---------------------------------------------------*/
+.autoWrapper {
+    position: relative;
+    height: 100vh; /*ich brauche eine höhe*/
+}
+
 .auto {
     position: absolute;
     overflow: hidden;
@@ -154,11 +157,6 @@
     position: absolute;
     z-index: 6;
     image-rendering: pixelated;
-}
-
-.autoWrapper {
-    position: relative;
-    height: 100vh; /*ich brauche eine höhe*/
 }
 
 /*--------Infotexte---------------------------------------------------
