@@ -80,8 +80,9 @@ gsap.to(button, {
   });
 
   //Sprechblasen
-const trigger_marker = document.querySelector("#trigger_marker1");
-gsap.to(trigger_marker, {
+
+      //Position alle Sprechblasen
+  gsap.to(".industrialisierung_sprechblase", {
     x: () => getIndustrieScrollAmount() * -1.1433,
     ease: "none",
     scrollTrigger: {
@@ -94,20 +95,166 @@ gsap.to(trigger_marker, {
         markers: true
     }
   });
+    //Sprechblase 1
+        //Opacity... Einblenden
+  ScrollTrigger.create({
+    trigger: "#trigger_marker1",
+    start: "left left",
+    end: "right left",
+    containerAnimation: horizontalScrollTween,
+    markers: true,
+    onEnter: () => {
+      gsap.fromTo("#industrialisierung_sprechblase1", 
+        { opacity: 0 }, 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeave: () => {
+      gsap.to("#industrialisierung_sprechblase1", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onEnterBack: () => {
+      gsap.to("#industrialisierung_sprechblase1", 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeaveBack: () => {
+      gsap.to("#industrialisierung_sprechblase1", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    }
+  });
 
-  const industrialisierung_sprechblase1 = document.getElementById("industrialisierung_sprechblase1");
+      //Sprechblase 2
+        //Opacity... Einblenden
+  ScrollTrigger.create({
+    trigger: "#trigger_marker2",
+    start: "left left",
+    end: "right left",
+    containerAnimation: horizontalScrollTween,
+    markers: true,
+    onEnter: () => {
+      gsap.fromTo("#industrialisierung_sprechblase2", 
+        { opacity: 0 }, 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeave: () => {
+      gsap.to("#industrialisierung_sprechblase2", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onEnterBack: () => {
+      gsap.to("#industrialisierung_sprechblase2", 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeaveBack: () => {
+      gsap.to("#industrialisierung_sprechblase2", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    }
+  });
+
+       //Sprechblase 3
+        //Opacity... Einblenden
+  ScrollTrigger.create({
+    trigger: "#trigger_marker3",
+    start: "left left",
+    end: "right left",
+    containerAnimation: horizontalScrollTween,
+    markers: true,
+    onEnter: () => {
+      gsap.fromTo("#industrialisierung_sprechblase3", 
+        { opacity: 0 }, 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeave: () => {
+      gsap.to("#industrialisierung_sprechblase3", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onEnterBack: () => {
+      gsap.to("#industrialisierung_sprechblase3", 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeaveBack: () => {
+      gsap.to("#industrialisierung_sprechblase3", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    }
+  });
+
+       //Sprechblase 4
+        //Opacity... Einblenden
+  ScrollTrigger.create({
+    trigger: "#trigger_marker4",
+    start: "left left",
+    end: "right left",
+    containerAnimation: horizontalScrollTween,
+    markers: true,
+    onEnter: () => {
+      gsap.fromTo("#industrialisierung_sprechblase4", 
+        { opacity: 0 }, 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeave: () => {
+      gsap.to("#industrialisierung_sprechblase4", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onEnterBack: () => {
+      gsap.to("#industrialisierung_sprechblase4", 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeaveBack: () => {
+      gsap.to("#industrialisierung_sprechblase4", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    }
+  });
+  /*
+const trigger_marker1 = document.querySelector("#trigger_marker1");
+gsap.to(trigger_marker1, {
+    x: () => getIndustrieScrollAmount() * -1.1433,
+    ease: "none",
+    scrollTrigger: {
+        trigger: "#industrialisierung",
+        start: "left left",
+        end: "right left",
+        scrub: true,
+        containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
+        invalidateOnRefresh: true,
+        markers: true
+    }
+  });
+  const trigger_marker1_center = trigger_marker1.offsetLeft + trigger_marker1.offsetWidth / 2;
+  const trigger_marker2 = document.querySelector("#trigger_marker2");
+  const trigger_marker2_center = trigger_marker2.offsetLeft + trigger_marker2.offsetWidth / 2;
   
+  const abstand_trigger_marker1_2 = trigger_marker2_center - trigger_marker1_center;
+  
+  const industrialisierung_sprechblase1_scrollAmount = abstand_trigger_marker1_2 - industrialisierung_sprechblase1.scrollWidth;
+
   gsap.to(industrialisierung_sprechblase1, {
-      x: () => getIndustrieScrollAmount() * -1.1105,
+      x: industrialisierung_sprechblase1_scrollAmount * 0.1,
       ease: "none",
       scrollTrigger: {
           trigger: "#industrialisierung_sprechblase1",
           start: () => {
-            const trigger_marker_center = trigger_marker.offsetLeft + trigger_marker.offsetWidth / 2;
-            return `left left+=${trigger_marker_center}`;
+            
+            return `left left+=${trigger_marker1_center}`;
           },
-          endTrigger: "#industrialisierung",
-          end: "right left",
+          end: () => {
+            
+            return `left+=${abstand_trigger_marker1_2} left+=${trigger_marker2_center}`;
+          },
+          
           scrub: true,
           containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
           invalidateOnRefresh: true,
@@ -118,11 +265,13 @@ gsap.to(trigger_marker, {
     ScrollTrigger.create({
       trigger: "#industrialisierung_sprechblase1",
       start: () => {
-            const trigger_marker_center = trigger_marker.offsetLeft + trigger_marker.offsetWidth / 2;
-            return `left left+=${trigger_marker_center}`;
+            
+            return `left left+=${trigger_marker1_center}`;
       },
-      endTrigger: "#industrialisierung",
-      end: "right left",
+      end: () => {
+            
+            return `left+=${abstand_trigger_marker1_2} left+=${trigger_marker2_center}`;
+          },
       containerAnimation: horizontalScrollTween,
       markers: true,
       onEnter: () => {
@@ -147,5 +296,5 @@ gsap.to(trigger_marker, {
         );
       }
     });
-
+*/
 
