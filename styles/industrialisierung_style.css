@@ -92,14 +92,36 @@
 }
 
 /* Lok */
-#lok {
-    background-image: url("../images/industrialisierung/Lok_gif_aussen.gif"); /* Innenansicht wird über js gesteuert */
-    background-repeat: no-repeat;
+/*#lok {
+    background-image: url("../images/industrialisierung/Lok_gif_aussen.gif");*/ /* Innenansicht wird über js gesteuert */
+    /*background-repeat: no-repeat;
     background-position: left bottom;
     background-size: auto 100%;
     border: none;
     z-index: 9;
+}*/
+.lok_wrapper {
+    position:absolute;
+    height: 100%;
+    width: 75vw;
+    overflow: hidden;
+    z-index:9;
 }
+
+.lok_spritesheet {
+    height: 100vh;
+
+    /*animation: moveSpritesheet 1s steps(16) infinite;*/
+}
+/*
+@keyframes moveSpritesheet {
+    from {
+        transform: translate3d(0px,0,0);
+    }
+    to {
+        transform: translate3d(-100%,0,0);
+    }
+}*/
 
 /* Infoboxen */
 #industrialisierung_info1 {

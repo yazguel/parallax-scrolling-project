@@ -34,7 +34,7 @@ settings_industrialisierung.forEach(({ selector, speed }) => {
 }); 
 
 //Lok
-const lok = document.querySelector("#lok");
+/*const lok = document.querySelector("#lok");
 gsap.to(lok, {
     backgroundPosition: () => `${getIndustrieScrollAmount() * -1.1433}px bottom`,
     ease: "none",
@@ -47,12 +47,42 @@ gsap.to(lok, {
         invalidateOnRefresh: true,
         markers: true
     }
+  });*/
+  
+  gsap.to(".lok_wrapper", {
+    x: () => getIndustrieScrollAmount() * -1.1433,
+    ease: "none",
+    scrollTrigger: {
+        trigger: "#industrialisierung",
+        start: "left left",
+        end: "right left",
+        scrub: true,
+        containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
+        invalidateOnRefresh: true,
+        markers: true
+    }
   });
+
+
+   gsap.to(".lok_spritesheet", {
+    x: "-100%",
+    ease: "steps(16)",
+    scrollTrigger: {
+        trigger: "#industrialisierung",
+        start: "left left",
+        end: "+=500",
+        scrub: true,
+        containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
+        invalidateOnRefresh: true,
+        markers: true
+    }
+  });
+
 
   //Schalterbutton Lok
 
   const button = document.getElementById("toggleButton");
-
+/*
   function toggleLok() {
   let bgimage = getComputedStyle(lok).backgroundImage;
 
@@ -64,6 +94,7 @@ gsap.to(lok, {
     button.innerHTML = "Innenansicht<br>Dampfmaschine";
   }
 }
+  */
 
 gsap.to(button, {
     x: () => getIndustrieScrollAmount() * -1.1433,
