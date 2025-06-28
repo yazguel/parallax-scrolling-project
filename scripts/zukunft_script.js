@@ -5,8 +5,8 @@ function getZukunftScrollAmount() {
 
 const settingsz = [
   { selector: "#scroll", speed: -1},
-  { selector: "#hg", speed: -0.9927},
-  { selector: "#vg", speed: -0.9927},
+  { selector: "#hg", speed: -1},
+  { selector: "#vg", speed: -1},
 ];
 
 settingsz.forEach(({ selector, speed }) => {
