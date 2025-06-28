@@ -47,28 +47,72 @@
     });
 
   
+// ==============================
+// ScrollTrigger für Timeline
+// ==============================
 
-    // bei klick auf timelinepunkte zur passenden epoche scrollen
-    timelineItems.forEach(item => {
-        item.addEventListener("click", () => {
-            const index = parseInt(item.dataset.index);
-            if (index === 0) {
-                gsap.to(window, {
-                    scrollTo: {
-                        y: document.querySelector(".zoom-section").offsetTop
-                    },
-                    duration: 1,
-                    ease: "power2.inOut"
-                });
-                return;
-            }
+// Alle Abschnitte (vertikal & horizontal) in Reihenfolge
+const sections = [
+    document.querySelector(".zoom-section"), 
+    ...document.querySelectorAll(".horizontal-slide")
+];
 
-            const panelIndex = index - 1;
-            const targetX = panelIndex * panelWidth;
+// Setzt den active-State beim Scrollen
+sections.forEach((section, i) => {
+    if (i === 0) {
+        // vertikaler Teil (ursprung)
+        ScrollTrigger.create({
+            trigger: section,
+            start: "top center",
+            end: "bottom center",
+            onEnter: () => setActive(i),
+            onEnterBack: () => setActive(i)
+        });
+    } else {
+        // horizontale Slides
+        ScrollTrigger.create({
+            trigger: section,
+            containerAnimation: horizontalScrollTween,
+            start: "left center",
+            end: "right center",
+            onEnter: () => setActive(i),
+            onEnterBack: () => setActive(i)
+        });
+    }
+});
+
+// Hilfsfunktion zum Active setzen
+function setActive(index) {
+    timelineItems.forEach((item, idx) => {
+        item.classList.toggle('active', idx === index);
+    });
+}
+
+// ==============================
+// Timeline-Scroll bei Klick
+// ==============================
+
+timelineItems.forEach(item => {
+    item.addEventListener("click", () => {
+        const index = parseInt(item.dataset.index);
+        const panel = sections[index];
+
+        if (index === 0) {
+            // Vertikal scrollen (ursprung)
+            gsap.to(window, {
+                scrollTo: {
+                    y: panel.offsetTop
+                },
+                duration: 1,
+                ease: "power2.inOut"
+            });
+        } else {
+            // Horizontal berechnen
+            const targetX = panel.offsetLeft;
             const scrollStart = horizontalScrollTween.scrollTrigger.start;
             const scrollEnd = horizontalScrollTween.scrollTrigger.end;
             const scrollRange = scrollEnd - scrollStart;
-            const totalScrollableWidth = horizontalSection.scrollWidth - panelWidth;
+            const totalScrollableWidth = horizontalSection.scrollWidth - window.innerWidth;
             const scrollRatio = targetX / totalScrollableWidth;
             const targetScrollY = scrollStart + scrollRange * scrollRatio;
 
@@ -77,10 +121,45 @@
                     y: targetScrollY,
                     autoKill: false
                 },
-                duration: 0.5
+                duration: 1,
+                ease: "power2.inOut"
             });
-        });
+        }
     });
+});
+    // bei klick auf timelinepunkte zur passenden epoche scrollen
+    // timelineItems.forEach(item => {
+    //     item.addEventListener("click", () => {
+    //         const index = parseInt(item.dataset.index);
+    //         if (index === 0) {
+    //             gsap.to(window, {
+    //                 scrollTo: {
+    //                     y: document.querySelector(".zoom-section").offsetTop
+    //                 },
+    //                 duration: 1,
+    //                 ease: "power2.inOut"
+    //             });
+    //             return;
+    //         }
+
+    //         const panelIndex = index - 1;
+    //         const targetX = panelIndex * panelWidth;
+    //         const scrollStart = horizontalScrollTween.scrollTrigger.start;
+    //         const scrollEnd = horizontalScrollTween.scrollTrigger.end;
+    //         const scrollRange = scrollEnd - scrollStart;
+    //         const totalScrollableWidth = horizontalSection.scrollWidth - panelWidth;
+    //         const scrollRatio = targetX / totalScrollableWidth;
+    //         const targetScrollY = scrollStart + scrollRange * scrollRatio;
+
+    //         gsap.to(window, {
+    //             scrollTo: {
+    //                 y: targetScrollY,
+    //                 autoKill: false
+    //             },
+    //             duration: 0.5
+    //         });
+    //     });
+    // });
 
     // // nach dem zoom automatisch zur ersten epoche scrollen
     // ScrollTrigger.create({
