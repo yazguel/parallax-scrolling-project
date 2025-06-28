@@ -15,8 +15,8 @@
     
 }
 #scroll{
-    background-image: url("../images/zukunft/scroll.jpg");
-     background-repeat: repeat-x;
+    background-image: url("../images/zukunft/scroll.png");
+    background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
     border: none;
@@ -25,13 +25,21 @@
 }
 #hg {
     background-image: url("../images/zukunft/hg.png");
-      background-repeat: no-repeat;
+    background-repeat: no-repeat;
     background-position: left bottom;
     background-size: 13% 100%;
     border: none;
+    z-index: 2;
     right: 10px;
     width: 800vw;
-    z-index: 1;
+}
+#triggerz{
+    z-index: 9;
+    position: absolute;
+    left: 1280px;
+    width: 7659px;
+    top: 0;
+    opacity: 0;
 }
 #hge2 {
     top: 0;
