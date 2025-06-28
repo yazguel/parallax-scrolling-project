@@ -5,7 +5,7 @@ function getZukunftScrollAmount() {
 
 const settingsz = [
   { selector: "#scroll", speed: -1},
-  { selector: "#hg", speed: -0.92},
+  { selector: "#hg", speed: -0.9927},
   { selector: "#vg", speed: -0.9927},
 ];
 
@@ -15,9 +15,9 @@ settingsz.forEach(({ selector, speed }) => {
     backgroundPosition: () => `${getZukunftScrollAmount() * speed}px bottom`,
     ease: "none",
     scrollTrigger: {
-        trigger: "#triggerz",
-        start: "left right",
-        end: "right left",
+        trigger: "#zukunft",
+        start: "left left",
+        end: "right right",
         scrub: true,
         containerAnimation: horizontalScrollTween, 
         invalidateOnRefresh: true,
