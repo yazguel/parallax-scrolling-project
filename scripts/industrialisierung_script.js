@@ -63,7 +63,7 @@ gsap.to(lok, {
     }
   });
 
-
+/*
    gsap.to(".lok_spritesheet", {
     x: "-100%",
     ease: "steps(16)",
@@ -77,7 +77,7 @@ gsap.to(lok, {
         markers: true
     }
   });
-
+*/
 
   //Schalterbutton Lok
 

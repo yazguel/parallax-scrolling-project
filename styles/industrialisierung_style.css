@@ -108,11 +108,13 @@
     z-index:9;
 }
 
+
+/*
 .lok_spritesheet {
     height: 100vh;
-
+*/
     /*animation: moveSpritesheet 1s steps(16) infinite;*/
-}
+/*}*/
 /*
 @keyframes moveSpritesheet {
     from {
