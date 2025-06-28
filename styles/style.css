@@ -249,3 +249,16 @@ body,html{
             border-top-color: white;
         }
 /* Sprechblase Ende---------------------------------*/
+
+/*Uhr*/
+
+#uhr {
+    position: absolute;
+    height: 100%;
+    width: auto;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 100;
+    opacity: 0;
+}

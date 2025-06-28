@@ -122,3 +122,43 @@
             timelineItems.forEach(btn => btn.classList.remove("active"));
         }
     });
+
+    /*Übergang Uhr*/
+    
+
+/*schon oben: const slides = document.querySelectorAll(".horizontal-slide");*/
+
+slides.forEach((slide) => {
+    ScrollTrigger.create({
+        trigger: slide,
+        start: "right right", 
+        end: "right left", 
+        containerAnimation: horizontalScrollTween,
+        onEnter: () => {
+            gsap.fromTo("#uhr",
+                { width: "auto", height: "100%" },
+                { width: "100vw", height: "auto", opacity: 1, duration: 0.5, ease: "power1.in" }
+            );
+        },
+        onLeave: () => {
+            gsap.fromTo("#uhr",
+                { width: "100vw", height: "auto" },
+                { width: "auto", height: "100%", opacity: 0, duration: 0.5, ease: "power1.out" }
+            );
+        },
+        onEnterBack: () => {
+            gsap.fromTo("#uhr",
+                { width: "auto", height: "100%" },
+                { width: "100vw", height: "auto", opacity: 1, duration: 0.5, ease: "power1.in" }
+            );
+        },
+        onLeaveBack: () => {
+            gsap.fromTo("#uhr",
+                { width: "100vw", height: "auto" },
+                { width: "auto", height: "100%", opacity: 0, duration: 0.5, ease: "power1.out" }
+            );
+        },
+        markers: true, // true für Debug-Zwecke
+    });
+});
+
