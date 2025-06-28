@@ -127,7 +127,7 @@
     
 
 /*schon oben: const slides = document.querySelectorAll(".horizontal-slide");*/
-
+/*
 slides.forEach((slide) => {
     ScrollTrigger.create({
         trigger: slide,
@@ -161,4 +161,4 @@ slides.forEach((slide) => {
         markers: true, // true für Debug-Zwecke
     });
 });
-
+*/
