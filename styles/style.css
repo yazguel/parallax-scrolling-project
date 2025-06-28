@@ -277,6 +277,7 @@ body,html{
 
 #uhr1 {
     left: 600vh;
+    opacity: 0;
 }
 
 #uhr2 {
