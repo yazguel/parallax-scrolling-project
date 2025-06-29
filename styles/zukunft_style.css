@@ -270,7 +270,7 @@
     z-index: 580;
     position: fixed;
     right: 60vw; 
-    top: 38vh;
+    top: 38vh; 
     opacity: 0;
 }
 #romZ {
@@ -427,23 +427,29 @@
     opacity: 0;
     position: fixed;
 }
-#sb1{
+#sb1z{
     opacity: 0;
+    position: fixed;
 }
-#sb2{
+#sb2z{
     opacity: 0;
+    position: fixed;
 }
-#sb3{
+#sb3z{
     opacity: 0;
+    position: fixed;
 }
-#sb4{
+#sb4z{
     opacity: 0;
+    position: fixed;
 }
-#sb5{
+#sb5z{
     opacity: 0;
+    position: fixed;
 }
-#sb6{
+#sb6z{
     opacity: 0;
+    position: fixed;
 }
 
 .namensschild{
