@@ -95,25 +95,33 @@ function setActive(index) {
 timelineItems.forEach(item => {
     item.addEventListener("click", () => {
         const index = parseInt(item.dataset.index);
-        const panel = sections[index];
 
         if (index === 0) {
-            // Vertikal scrollen (ursprung)
+            // Ursprung (vertikal)
             gsap.to(window, {
                 scrollTo: {
-                    y: panel.offsetTop
+                    y: sections[0].offsetTop
                 },
                 duration: 1,
                 ease: "power2.inOut"
             });
         } else {
-            // Horizontal berechnen
-            const targetX = panel.offsetLeft;
+            // Horizontal
+            const panel = sections[index];
+            let scrollRatio;
+
+            if (index === 1) {
+                scrollRatio = 0;
+            } else {
+                const targetX = panel.offsetLeft;
+                const totalScrollableWidth = horizontalSection.scrollWidth - window.innerWidth;
+                scrollRatio = targetX / totalScrollableWidth;
+            }
+
+            // WICHTIG: hole die aktuellen ScrollTrigger-Bereiche!
             const scrollStart = horizontalScrollTween.scrollTrigger.start;
             const scrollEnd = horizontalScrollTween.scrollTrigger.end;
             const scrollRange = scrollEnd - scrollStart;
-            const totalScrollableWidth = horizontalSection.scrollWidth - window.innerWidth;
-            const scrollRatio = targetX / totalScrollableWidth;
             const targetScrollY = scrollStart + scrollRange * scrollRatio;
 
             gsap.to(window, {
@@ -127,6 +135,9 @@ timelineItems.forEach(item => {
         }
     });
 });
+
+
+
     // bei klick auf timelinepunkte zur passenden epoche scrollen
     // timelineItems.forEach(item => {
     //     item.addEventListener("click", () => {
