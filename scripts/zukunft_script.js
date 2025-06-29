@@ -47,25 +47,37 @@ const tlzukunft = gsap.timeline({
 tlzukunft
 .to("#hg_f", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
 .to("#vg_f", { opacity: 1, duration: 10 * vhToSecz}, 0.0000000000000001 * vhToSecz)
+.to("#auto", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
+.to("#auto2", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
+.to("#auto3", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
+.to("#auto4", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
+.to("#auto5", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
+.to("#auto6", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
+.to("#auto7", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
+.to("#auto8", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
+.to("#auto9", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
+.to("#hge2", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
+.to("#hge3", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
 .to("#typ", { opacity: 1, duration: 300 * vhToSecz}, 300 * vhToSecz)
 
 .to(sb1z, { opacity: 1, duration: 300  * vhToSecz}, 1000 * vhToSecz)
-//auto los
+.to(auto8, { left: "10vw", duration: 600 * vhToSecz }, 1000 * vhToSecz)
 .to(sb1z, { opacity: 0, duration: 300  * vhToSecz}, 1500 * vhToSecz)
+.to(auto3, { left: "10vw", duration: 1000  * vhToSecz}, 1500 * vhToSecz) 
 .to(sb2z, { opacity: 1, duration: 300  * vhToSecz}, 1800 * vhToSecz)
-//auto3 los 
+.to(auto2, { right: "10vw", duration: 1200  * vhToSecz}, 1800 * vhToSecz)
 .to(sb2z, { opacity: 0, duration: 300  * vhToSecz}, 2300 * vhToSecz)
-//auto2 los
+.to(auto9, { left: "10vw", duration: 600 * vhToSecz }, 2300 * vhToSecz)
  .to(sb3z, { opacity: 1, duration: 300  * vhToSecz}, 2600 * vhToSecz)
- //auto8 los
+ .to(auto4, { left: "10vw", duration: 1000  * vhToSecz}, 2600 * vhToSecz) 
  .to(sb3z, { opacity: 0, duration: 300  * vhToSecz}, 3100 * vhToSecz)
- //auto6 los
+ .to(auto6, { right: "10vw", duration: 1200  * vhToSecz}, 3100 * vhToSecz)
  .to(sb4z, { opacity: 1, duration: 300  * vhToSecz}, 3400 * vhToSecz)
- //auto4
+ .to(auto, { left: "10vw", duration: 600 * vhToSecz }, 3400 * vhToSecz)
  .to(sb4z, { opacity: 0, duration: 300  * vhToSecz}, 3900 * vhToSecz)
- //auto9
+ .to(auto5, { left: "10vw", duration: 1000  * vhToSecz}, 3900 * vhToSecz) 
  .to(sb5z, { opacity: 1, duration: 300  * vhToSecz}, 4400 * vhToSecz)
- //auto7
+ .to(auto7, { right: "10vw", duration: 1200  * vhToSecz}, 4400 * vhToSecz)
  .to(sb5z, { opacity: 0, duration: 300  * vhToSecz}, 4700 * vhToSecz)
  .to(hg2, { opacity: 1, duration: 400  * vhToSecz}, 5000 * vhToSecz)
  .to(sb6z, { opacity: 1, duration: 300  * vhToSecz}, 5700 * vhToSecz)

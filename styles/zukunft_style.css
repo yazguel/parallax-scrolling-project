@@ -94,129 +94,120 @@
 }
 
 #auto {
-    width: 100vw;
-    height: 100vh;
+    width: 8vw;
+    height: 13vh;
     background-size: 8vw 13vh;
     background-image: url("../images/zukunft/auto2.png");
     background-repeat: no-repeat;
-    background-position: center;
     border: none;
     z-index: 6;
     position: fixed;
-    left: 40vw; 
-    bottom: 5vh;
+    left: 86.2vw; 
+    bottom: 48vh;
     opacity: 0;
 }
 #auto8 {
-    width: 100vw;
-    height: 100vh;
+    width: 8vw;
+    height: 13vh;
     background-size: 8vw 13vh;
     background-image: url("../images/zukunft/auto2.png");
     background-repeat: no-repeat;
-    background-position: center;
     border: none;
     z-index: 6;
     position: fixed;
-    left: 40vw; 
-    bottom: 5vh;
+    left: 86.2vw; 
+    bottom: 48vh;
     opacity: 0;
 }
 #auto9 {
-    width: 100vw;
-    height: 100vh;
+    width: 8vw;
+    height: 13vh;
     background-size: 8vw 13vh;
     background-image: url("../images/zukunft/auto2.png");
     background-repeat: no-repeat;
-    background-position: center;
     border: none;
     z-index: 6;
     position: fixed;
-    left: 40vw; 
-    bottom: 5vh;
+    left: 86.2vw; 
+    bottom: 48vh;
     opacity: 0;
 }
 #auto2 {
-    width: 100vw;
-    height: 100vh;
+    width: 2vw;
+    height: 4vh;
     background-size: 2vw 4vh;
     background-image: url("../images/zukunft/auto1.png");
     background-repeat: no-repeat;
-    background-position: center;
     border: none;
     z-index: 2;
     position: fixed;
-    right: 40vw; 
-    bottom: 20vh;
+    right: 87.5vw; 
+    bottom: 68vh;
     opacity: 0;
 }
 #auto6 {
-    width: 100vw;
-    height: 100vh;
+    width: 2vw;
+    height: 4vh;
     background-size: 2vw 4vh;
     background-image: url("../images/zukunft/auto1.png");
     background-repeat: no-repeat;
-    background-position: center;
     border: none;
     z-index: 2;
     position: fixed;
-    right: 40vw; 
-    bottom: 20vh;
+    right: 87.5vw; 
+    bottom: 68vh;
     opacity: 0;
 }
 #auto7 {
-    width: 100vw;
-    height: 100vh;
+    width: 2vw;
+    height: 4vh;
     background-size: 2vw 4vh;
     background-image: url("../images/zukunft/auto1.png");
     background-repeat: no-repeat;
-    background-position: center;
     border: none;
     z-index: 2;
     position: fixed;
-    right: 40vw; 
-    bottom: 20vh;
+    right: 87.5vw; 
+    bottom: 68vh;
     opacity: 0;
 }
 #auto3 {
-    width: 100vw;
-    height: 100vh;
+    width: 2vw;
+    height: 4vh;
     background-size: 2vw 4vh;
     background-image: url("../images/zukunft/auto2.png");
     background-repeat: no-repeat;
-    background-position: center;
     border: none;
     z-index: 4;
     position: fixed;
-    left: 40vw; 
-    bottom: -3vh;
+    left: 86.2vw; 
+    bottom: 45vh;
     opacity: 0;
 }
 #auto4 {
-    width: 100vw;
-    height: 100vh;
+    width: 2vw;
+    height: 4vh;
     background-size: 2vw 4vh;
     background-image: url("../images/zukunft/auto2.png");
     background-repeat: no-repeat;
-    background-position: center;
     border: none;
     z-index: 4;
     position: fixed;
-    left: 40vw; 
-    bottom: -3vh;
+    left: 86.2vw; 
+    bottom: 45vh;
     opacity: 0;
 }
 #auto5 {
-    width: 100vw;
-    height: 100vh;
+    width: 2vw;
+    height: 4vh;
     background-size: 2vw 4vh;
     background-image: url("../images/zukunft/auto2.png");
     background-repeat: no-repeat;
-    background-position: center;
     border: none;
     z-index: 4;
     position: fixed;
-    left: 40vw; 
-    bottom: -3vh;
+    left: 86.2vw; 
+    bottom: 45vh;
     opacity: 0;
 }
 #vg {
