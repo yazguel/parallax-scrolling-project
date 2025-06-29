@@ -28,14 +28,14 @@ settingsz.forEach(({ selector, speed }) => {
 
 
 
-const totalVWz = 15000;
-const totalDurationz = 150;
+const totalVWz = 25000;
+const totalDurationz = 250;
 const vhToSecz = totalDurationz / totalVWz;
 
 const tlzukunft = gsap.timeline({
     scrollTrigger: {
       trigger:'#triggerz',
-      start: 'left right',
+      start: 'left left',
       end:`+=${totalVWz}vw`,
       pin: true,
       scrub: true,
@@ -45,9 +45,7 @@ const tlzukunft = gsap.timeline({
 });
 
 tlzukunft
-.to("#hg_f", { opacity: 1, duration: 0.00000000000001}, 0.0000000001 * vhToSecz)
-.to("#vg_f", { opacity: 1, duration: 0.000000000000001}, 0.0000000000001 * vhToSecz)
-.to("#typ", { opacity: 1, duration: 0.0000001}, 0.000000000000001 * vhToSecz);
-
-
-
+.to("#hg_f", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
+.to("#vg_f", { opacity: 1, duration: 10 * vhToSecz}, 0.0000000000000001 * vhToSecz)
+.to("#typ", { opacity: 1, duration: 300 * vhToSecz}, 300 * vhToSecz)
+.to("#uni", { opacity: 1, duration: 90 * vhToSecz}, 25000 * vhToSecz);
