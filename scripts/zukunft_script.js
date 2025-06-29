@@ -28,8 +28,8 @@ settingsz.forEach(({ selector, speed }) => {
 
 
 
-const totalVWz = 19500;
-const totalDurationz = 200;
+const totalVWz = 10000;
+const totalDurationz = 100;
 const vhToSecz = totalDurationz / totalVWz;
 
 const tlzukunft = gsap.timeline({
@@ -76,6 +76,21 @@ tlzukunft
   .to(stuhl2, { opacity: 1, duration: 400  * vhToSecz}, 7000 * vhToSecz)
   .to(stuhl3, { opacity: 1, duration: 400  * vhToSecz}, 7000 * vhToSecz)
   .to(stuhl4, { opacity: 1, duration: 400  * vhToSecz}, 7000 * vhToSecz)
-  .to(typ, { top:"45vh",right: "65vw", duration: 100  * vhToSecz}, 7000 * vhToSecz)
-.to(typ, { opacity: 1, duration: 300  * vhToSecz}, 7800 * vhToSec)
-.to("#uni", { opacity: 1, duration: 90 * vhToSecz}, 19500 * vhToSecz);
+  .to(typ, { top:"52vh",right: "66vw",backgroundSize: "25vw 50vh", duration: 100  * vhToSecz}, 7000 * vhToSecz)
+  .to(typ, { opacity: 1, duration: 300  * vhToSecz}, 7800 * vhToSecz)
+  .to(lasse, { opacity: 1, duration: 300  * vhToSecz}, 7800 * vhToSecz)
+  .to(yazguel, { opacity: 1, duration: 300  * vhToSecz}, 8100 * vhToSecz)
+  .to(romZ, { opacity: 1, duration: 300  * vhToSecz}, 8100 * vhToSecz)
+  .to(falco, { opacity: 1, duration: 300  * vhToSecz}, 8400 * vhToSecz)
+  .to(infoZ, { opacity: 1, duration: 300  * vhToSecz}, 8400 * vhToSecz)
+  .to(samedcan, { opacity: 1, duration: 300  * vhToSecz}, 8700 * vhToSecz)
+  .to(steinzeitZ, { opacity: 1, duration: 300  * vhToSecz}, 8700 * vhToSecz)
+  .to(maria, { opacity: 1, duration: 300  * vhToSecz}, 9000 * vhToSecz)
+  .to(nycZ, { opacity: 1, duration: 300  * vhToSecz}, 9000 * vhToSecz)
+  .to(adelia, { opacity: 1, duration: 300  * vhToSecz}, 9300 * vhToSecz)
+  .to(ursprungZ, { opacity: 1, duration: 300  * vhToSecz}, 9300 * vhToSecz)
+  .to(emma, { opacity: 1, duration: 300  * vhToSecz}, 9600 * vhToSecz)
+  .to(zugeZ, { opacity: 1, duration: 300  * vhToSecz}, 9600 * vhToSecz)
+  .to(nils, { opacity: 1, duration: 300  * vhToSecz}, 9900 * vhToSecz)
+  .to(mittelalterZ, { opacity: 1, duration: 300  * vhToSecz}, 9900 * vhToSecz)
+.to("#uni", { opacity: 1, duration: 90 * vhToSecz}, 10000 * vhToSecz);
