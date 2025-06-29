@@ -8,7 +8,7 @@
 }
 #zukunft {
      position: relative;
-    width: 1500vw;
+    width: 990vw;
     height: 100%;
     border: none;
     overflow: hidden;
@@ -18,10 +18,10 @@
     background-image: url("../images/zukunft/scroll.png");
     background-repeat: repeat-x;
     background-position: left bottom;
-    background-size: 1500vw 100vh;
+    background-size: 990vw 100vh;
     border: none;
     z-index: -6;
-    width: 1500vw;
+    width: 990vw;
 }
 #hg {
     background-image: url("../images/zukunft/hg.png");
@@ -31,7 +31,7 @@
     border: none;
     z-index: 1;
     right: 10px;
-    width: 1500vw;
+    width: 990vw;
     
 }
 #hg_f {
@@ -227,7 +227,7 @@
     background-size: 100vw 100vh;
     border: none;
     right: 10px;
-    width: 1500vw;
+    width: 990vw;
    
 }
 #vg_f {
@@ -270,26 +270,25 @@
     z-index: 580;
     position: fixed;
     right: 60vw; 
-    top: 38vh;
+    top: 38vh; 
     opacity: 0;
 }
 #romZ {
-     width: 100vw;
-    height: 100vh;
+     width: 38vw;
+    height: 75vh;
     background-size: 38vw 75vh;
     background-image: url("../images/zukunft/yazguel.png");
     background-repeat: no-repeat;
-    background-position: center;
     border: none;
     z-index: 580;
     position: fixed;
-    right: -17.5vw; 
-    top: 19vh;
+    right: 13vw; 
+    top: 31vh;
     opacity: 0;
 }
 #steinzeitZ{
-     width: 100vw;
-    height: 100vh;
+     width: 24vw;
+    height: 50vh;
     background-size: 24vw 50vh;
     background-image: url("../images/zukunft/samedcan.png");
     background-repeat: no-repeat;
@@ -297,13 +296,13 @@
     border: none;
     z-index: 599;
     position: fixed;
-    right: -43vw; 
-    top: 25vh;
+    right: -6vw; 
+    top: 50vh;
     opacity: 0;
 }
 #mittelalterZ{
-      width: 100vw;
-    height: 100vh;
+      width: 43vw;
+    height: 86vh;
     background-size: 43vw 86vh;
     background-image: url("../images/zukunft/nils.png");
     background-repeat: no-repeat;
@@ -311,13 +310,13 @@
     border: none;
     z-index: 580;
     position: fixed;
-    right: -4vw; 
-    top: 21vh;
+    right: 23.5vw; 
+    top: 28vh;
     opacity: 0;
 }
 #nycZ{
-      width: 100vw;
-    height: 100vh;
+      width: 30vw;
+    height: 45vh;
     background-size: 30vw 45vh;
     background-image: url("../images/zukunft/maria.png");
     background-repeat: no-repeat;
@@ -325,13 +324,13 @@
     border: none;
     z-index: 501;
     position: fixed;
-    right: 22vw; 
-    top: 15vh;
+    right: 55.5vw; 
+    top: 42.2vh;
     opacity: 0;
 }
 #infoZ{
-      width: 100vw;
-    height: 100vh;
+      width: 24vw;
+    height: 49vh;
     background-size: 24vw 49vh;
     background-image: url("../images/zukunft/falco.png");
     background-repeat: no-repeat;
@@ -339,13 +338,13 @@
     border: none;
     z-index: 501;
     position: fixed;
-    right: 5vw; 
-    top: 12vh;
+    right: 42vw; 
+    top: 37.5vh;
     opacity: 0;
 }
 #zugeZ{
-      width: 100vw;
-    height: 100vh;
+      width: 13.5vw;
+    height: 55vh;
     background-size: 13.5vw 55vh;
     background-image: url("../images/zukunft/emma.png");
     background-repeat: no-repeat;
@@ -353,13 +352,13 @@
     border: none;
     z-index: 600;
     position: fixed;
-    right: 14vw; 
-    top: 35vh;
+    right: 56vw; 
+    top: 57vh;
     opacity: 0;
 }
 #ursprungZ{
-      width: 100vw;
-    height: 100vh;
+      width: 30vw;
+    height: 60vh;
     background-size: 30vw 60vh;
     background-image: url("../images/zukunft/adelia.png");
     background-repeat: no-repeat;
@@ -367,8 +366,8 @@
     border: none;
     z-index: 600;
     position: fixed;
-    right: -30vw; 
-    top: 35vh;
+    right: 4vw; 
+    top: 54vh;
     opacity: 0;
 }
 #stuhl {
@@ -427,23 +426,29 @@
     opacity: 0;
     position: fixed;
 }
-#sb1{
+#sb1z{
     opacity: 0;
+    position: fixed;
 }
-#sb2{
+#sb2z{
     opacity: 0;
+    position: fixed;
 }
-#sb3{
+#sb3z{
     opacity: 0;
+    position: fixed;
 }
-#sb4{
+#sb4z{
     opacity: 0;
+    position: fixed;
 }
-#sb5{
+#sb5z{
     opacity: 0;
+    position: fixed;
 }
-#sb6{
+#sb6z{
     opacity: 0;
+    position: fixed;
 }
 
 .namensschild{
