@@ -32,11 +32,11 @@ const totalVWz = 15000;
 const totalDurationz = 150;
 const vhToSecz = totalDurationz / totalVWz;
 
-const tlmittelalter = gsap.timeline({
+const tlzukunft = gsap.timeline({
     scrollTrigger: {
       trigger:'#triggerz',
       start: 'left right',
-      end:'right left',
+      end:`+=${totalVWz}vw`,
       pin: true,
       scrub: true,
       markers: true,
@@ -44,9 +44,10 @@ const tlmittelalter = gsap.timeline({
     }
 });
 
-tlmittelalter
-.to("#hg_f", { opacity: 1, duration: 0  * vhToSecz}, 0 * vhToSecz)
-.to("#vg_f", { opacity: 1, duration: 0  * vhToSecz}, 0 * vhToSecz);
+tlzukunft
+.to("#hg_f", { opacity: 1, duration: 0.00000000000001}, 0.0000000001 * vhToSecz)
+.to("#vg_f", { opacity: 1, duration: 0.000000000000001}, 0.0000000000001 * vhToSecz)
+.to("#typ", { opacity: 1, duration: 0.0000001}, 0.000000000000001 * vhToSecz);
 
 
 
