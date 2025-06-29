@@ -63,25 +63,45 @@ gsap.to(lok, {
     }
   });
 
-/*
+
    gsap.to(".lok_spritesheet", {
     x: "-100%",
-    ease: "steps(16)",
+    ease: "steps(64)",
     scrollTrigger: {
         trigger: "#industrialisierung",
         start: "left left",
-        end: "+=500",
+        end: "right left",
         scrub: true,
         containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
         invalidateOnRefresh: true,
         markers: true
     }
   });
-*/
+
 
   //Schalterbutton Lok
+  // Bilder für die Lok-Ansichten vorladen
+  const preloadAussen = new Image();
+  preloadAussen.src = "/images/industrialisierung/Lok_spriteSheet64_aussen.png";
 
+  const preloadInnen = new Image();
+  preloadInnen.src = "/images/industrialisierung/Lok_spriteSheet64_innen.png";
+
+  
   const button = document.getElementById("toggleButton");
+  const lokImage = document.querySelector(".lok_spritesheet");
+
+  function toggleLok() {
+  const currentSrc = lokImage.getAttribute("src");
+
+  if (currentSrc.includes("aussen")) {
+    lokImage.setAttribute("src", "/images/industrialisierung/Lok_spriteSheet64_innen.png");
+    button.innerHTML = "Außenansicht<br>Lok";
+  } else {
+    lokImage.setAttribute("src", "/images/industrialisierung/Lok_spriteSheet64_aussen.png");
+    button.innerHTML = "Innenansicht<br>Dampfmaschine";
+  }
+}
 /*
   function toggleLok() {
   let bgimage = getComputedStyle(lok).backgroundImage;
@@ -94,7 +114,7 @@ gsap.to(lok, {
     button.innerHTML = "Innenansicht<br>Dampfmaschine";
   }
 }
-  */
+*/  
 
 gsap.to(button, {
     x: () => getIndustrieScrollAmount() * -1.1433,
