@@ -25,3 +25,28 @@ settingsz.forEach(({ selector, speed }) => {
     }
   });
 }); 
+
+
+
+const totalVWz = 15000;
+const totalDurationz = 150;
+const vhToSecz = totalDurationz / totalVWz;
+
+const tlmittelalter = gsap.timeline({
+    scrollTrigger: {
+      trigger:'#triggerz',
+      start: 'left right',
+      end:'right left',
+      pin: true,
+      scrub: true,
+      markers: true,
+      containerAnimation: horizontalScrollTween,
+    }
+});
+
+tlmittelalter
+.to("#hg_f", { opacity: 1, duration: 0  * vhToSecz}, 0 * vhToSecz)
+.to("#vg_f", { opacity: 1, duration: 0  * vhToSecz}, 0 * vhToSecz);
+
+
+
