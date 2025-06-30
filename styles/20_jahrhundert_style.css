@@ -351,3 +351,9 @@
   background: #888;
   border-radius: 10px;
 }
+
+@media (max-width: 685px) {
+  body {
+    border: solid 10px royalblue;
+  }
+}

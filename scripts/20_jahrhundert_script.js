@@ -76,18 +76,18 @@ clouds.forEach(cloud => {
 //=== AUTO.ANIMATIION ==========================================
 //Fahrt
 gsap.to(".autoWrapper, .box1", {
-    x: () => `${getCityScrollAmount() * 2.2}px`,
-    ease: "none",
-    scrollTrigger: {
-        trigger: container,
-        start: "left-=100vw left",
-        end: "right+=10vw left",
-        scrub: true,
-        containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
-        invalidateOnRefresh: true,
-        markers: true
-    }
-  });
+  x: () => getCityScrollAmount() * 2.2,
+  ease: "none",
+  scrollTrigger: {
+      trigger: container,
+      start: "left-=100vw left",
+      end: "right+=10vw left",
+      scrub: true,
+      containerAnimation: horizontalScrollTween,
+      invalidateOnRefresh: true,
+      markers: true
+  }
+}); 
 
 //Auto Spritesheet-Animation
 gsap.to (".auto_spritesheet", {
@@ -123,223 +123,9 @@ auto.style.width = `${straße.width*0.2}px`
 
 
 
-// /*---------------------------------------------------------------------------------------------------------------------------------------------*/ 
-// //Arrays für die korrekte Positionierung definieren. Die Position richtet sich je nach Fenstergröße
-
-
-// /*---------------------------------------------------------------------------------------------------------------------------------------------*/
-
-
-// //Ab hier taucht die nächste Box auf
-// //Das sind die realen Pixelwerte 
-
-// //>>TEXT1
-// function getFirstTarget() {
-//   const posProzent1 = 500 / straße.width;
-//       const target1 = getCityScrollAmount() * posProzent1;
-//       return target1;
-// }
-
-// //Ausblenden
-// gsap.to(".box1", {
-//   opacity: 0,
-//   scrollTrigger: {
-//     trigger: container,
-//     containerAnimation: horizontalScrollTween,
-//     scrub: true,
-//     start: () => `${getFirstTarget()}px left`,
-//     end:() => `${getFirstTarget()}px left`,
-//     invalidateOnRefresh: true,
-//     markers: true,
-//     id: "box",
-//   }
-// });
 
 
 
-// /*=========================================================================================================================*/
-// //>>Text2, 3, 4 für die 20TH CENTURY TECHNOLOGY
-// ScrollTrigger.create({
-//     trigger: container,
-//     containerAnimation: horizontalScrollTween,
-//     start: "left+=40% center", // Startet etwas früher als das Schwert
-//     end: "left+=45% center",   // Endet kurz danach
-//     toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
-//     invalidateOnRefresh: true,
-//     onEnter: () => gsap.fromTo(".box2, .box3, .box4",
-//         {
-//             opacity: 0,
-//             y: 20, // Startet leicht unterhalb und wird hochbewegt
-//         },
-//         {
-//             opacity: 1,
-//             y: 0,
-//             duration: 0.6, // Schnell einblenden
-//             ease: "power2.out",
-//         }
-//     ),
-//     onLeaveBack: () => gsap.to(".box2, .box3, .box4", {
-//         opacity: 0,
-//         y: 20,
-//         duration: 0.3, // Schnell ausblenden
-//         ease: "power1.in"
-//     }),
-
-//     // onEnterBack: () => gsap.to(".box2, .box3, .box4", {
-//     //     opacity: 1,
-//     //     y: 0,
-//     //     duration: 0.6, // Schnell einblenden
-//     //     ease: "power2.out",
-//     //   }
-//     // ),
-    
-//     // onLeave: () => gsap.to(".box2, .box3, .box4", {
-//     //     opacity: 0,
-//     //     duration: 0.3,
-//     //     ease: "power1.in"
-//     // }),
-// });
-
-// gsap.to(".box2, .box3, .box4", {
-//   x: 350, // exakt entgegengesetzt zur containerAnimation
-//   scrollTrigger: {
-//     trigger: container,
-//     containerAnimation: horizontalScrollTween,  // deine Timeline
-//     start: "left+=1500 left",
-//     end: "right right",     // passe nach Bedarf an
-//     scrub: true                  // wichtig: kontinuierliche Bewegung!
-//   }
-// });
-
-// //>>Text5, 6 für das INTERNET
-// ScrollTrigger.create({
-//     trigger: container,
-//     containerAnimation: horizontalScrollTween,
-//     start: "left+=51% center", // Startet etwas früher als das Schwert
-//     end: "left+=58% center",   // Endet kurz danach
-//     toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
-//     invalidateOnRefresh: true,
-//     markers: { startColor: "black", endColor: "purple"},
-//     onEnter: () => gsap.fromTo(".box5, .box6",
-//         {
-//             opacity: 0,
-//             y: 20, // Startet leicht unterhalb und wird hochbewegt
-//         },
-//         {
-//             opacity: 1,
-//             y: 0,
-//             duration: 0.6, // Schnell einblenden
-//             ease: "power2.out",
-//         }),
-//     onLeaveBack: () => gsap.to(".box5, .box6", {
-//         opacity: 0,
-//         y: 20,
-//         duration: 0.3, // Schnell ausblenden
-//         ease: "power1.in"
-//     }),
-
-//     // onEnterBack: () => gsap.to(".box5, .box6", {
-//     //     opacity: 1,
-//     //     y: 0,
-//     //     duration: 0.6, // Schnell einblenden
-//     //     ease: "power2.out",
-//     //   }
-//     // ),
-    
-//     // onLeave: () => gsap.to(".box5, .box6", {
-//     //     opacity: 0,
-//     //     y: 0,
-//     //     duration: 0.3,
-//     //     ease: "power1.in"
-//     // }),
-// });
-
-// gsap.to(".box6", {
-//   x: -350, //entgegengesetzt zum horizontalen Scroll
-//   scrollTrigger: {
-//     trigger: container,
-//     containerAnimation: horizontalScrollTween,
-//     start: "left left",
-//     end: "right right",     // passe nach Bedarf an
-//     scrub: true                  // wichtig: kontinuierliche Bewegung!
-//   }
-// });
-
-// //>>Text7, 9 für das WWW
-// ScrollTrigger.create({
-//     trigger: container,
-//     containerAnimation: horizontalScrollTween,
-//     start: "left+=63% center", // Startet etwas früher als das Schwert
-//     end: "left+=67% center",   // Endet kurz danach
-//     toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
-//     invalidateOnRefresh: true,
-//     markers: { startColor: "black", endColor: "purple"},
-//     onEnter: () => gsap.fromTo(".box7, .box9",
-//         {
-//             opacity: 0,
-//             y: 20, // Startet leicht unterhalb und wird hochbewegt
-//         },
-//         {
-//             opacity: 1,
-//             y: 0,
-//             duration: 0.6, // Schnell einblenden
-//             ease: "power2.out",
-//     }),
-//     onLeaveBack: () => gsap.to(".box7, .box9", {
-//         opacity: 0,
-//         y: 20,
-//         duration: 0.3, // Schnell ausblenden
-//         ease: "power1.in"
-//     }),
-    
-//     // onEnterBack: () => gsap.to(".box7, .box9", {
-//     //     opacity: 1,
-//     //     y: 0,
-//     //     duration: 0.6, // Schnell einblenden
-//     //     ease: "power2.out",
-//     //   }
-//     // ),
-    
-//     // onLeave: () => gsap.to(".box7, .box9", {
-//     //     opacity: 0,
-//     //     y: 0,
-//     //     duration: 0.3,
-//     //     ease: "power1.in"
-//     // }),
-// });
-
-// gsap.to(".box9", {
-//   x: -350,  //entgegengesetzt zum scroll
-//   scrollTrigger: {
-//     trigger: container,
-//     containerAnimation: horizontalScrollTween,
-//     start: "left left",
-//     end: "right right",
-//     scrub: true                  
-//   }
-// });
-
-
-// //>>TEXT8
-// function getLastTarget() {
-//   const posProzent1 = 2600 / straße.width;
-//       const target1 = getCityScrollAmount() * posProzent1;
-//       return target1;
-// }
-// const lastTarget = getLastTarget();
-
-// //Einblenden
-// gsap.to(".box8", {
-//   opacity: 1,
-//   scrollTrigger: {
-//     trigger: container,
-//     containerAnimation: horizontalScrollTween,
-//     scrub: true,
-//     start:  () => `+=${lastTarget}px left`,
-//     end:() => `+=${lastTarget+150}px left`,
-//     invalidateOnRefresh: true,
-//   }
-// });
 
 //=== TEXTBOX.ANIMATION ==========================================
 //Größe der Textbox je nach Fenstergröße skalieren
@@ -393,7 +179,7 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.2) + " left",
+  start: "left+=" + (container.scrollWidth * 0.21) + " left",
   end: "left+=" + (container.scrollWidth * 0.4) + " left",
   onEnter: () => {box1.innerHTML = "Das Internet ist ein riesiges<br>Netzwerk aus Computern und zählt<br>zu den bedeutesten Erfindungen.", 
                  gsap.to(box1, {opacity:1})},
@@ -404,7 +190,7 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.4) + " left",
+  start: "left+=" + (container.scrollWidth * 0.41) + " left",
   end: "left+=" + (container.scrollWidth * 0.7) + " left",
   onEnter: () => box1.innerHTML = "Klicke hier, um die allererste<br>Webseite zu sehen.",
   onEnterBack: () => box1.innerHTML = "Klicke hier, um die allererste<br>Webseite zu sehen.",
@@ -414,7 +200,7 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.7) + " left",
+  start: "left+=" + (container.scrollWidth * 0.75) + " left",
   end: "right right",
   onEnter: () => box1.innerHTML = "Und die technologische Entwicklung<br>ist noch lange nicht am Ende…",
   onEnterBack: () => box1.innerHTML = "Und die technologische Entwicklung<br>ist noch lange nicht am Ende…",
@@ -574,9 +360,12 @@ ScrollTrigger.create({
 //=============================================
 //=== Responsiv ===============================
 //=============================================
-//Autofahrt ist ab 600 langsamer
+//Autofahrt ist ab 925px Bildschirmgröße langsamer
+
 
 //die letzte Sprechblase erscheint früher
+//bei genau 1100 ist noch ok
+//bei allem drunter, muss man die letzte Sprechblase einen Tick früher anzeigen 
 
 
 //=== POPUP ==========================================
