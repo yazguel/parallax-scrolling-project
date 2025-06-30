@@ -2,7 +2,7 @@
     position: relative;     /*relativ, da absolute skyline*/
     height: 100vh;   
     image-rendering: pixelated;
-    width: 200vw; /*Habe ich jetzt hier geändert. Funktioniert eigenlicht*/
+    width: 200vw;
 }
 
 /*--------Skyline---------------------------------------------------*/
@@ -46,7 +46,7 @@
 .z3 { /*vorne*/
     background-image: url('../images/zwanzigstesJahrhundert/skyline_vorne.png');
     background-size: auto 50%; /*die Verhältnisse manuell angepasst*/
-    z-index: 8;
+    z-index: 7;
 }
 
 
@@ -155,7 +155,7 @@
 }*/
 
 
-/*--------Infotexte---------------------------------------------------
+/*--------Infotexte---------------------------------------------------*/
 .infobox {
   background-color: #fffde7;
   color: #000;
@@ -170,7 +170,7 @@
   z-index: 50;
   margin-left: 100px;
   margin-top: -50px;
-}*/
+}
 
 /*----------------------------------------------------------------------*/
 /*sprechbalse*/
@@ -230,7 +230,7 @@
 .box1 { /*Willkommen*/
     position: absolute;
     left: 25vw;
-    bottom: 40vh; 
+    bottom: 33vh; 
     opacity: 1;
 }
 
@@ -238,24 +238,24 @@
     position: absolute;
     left: 32vw;
     bottom: 67vh; 
-    opacity: 1;
-    transition: opacity 0.3s ease;
+    opacity: 0;
+    z-index: 8;
 }
 
 .box3 { /*Telefon*/
     position: absolute;
     left: 34vw;
     bottom: 55vh; 
-    opacity: 1;
-    transition: opacity 0.3s ease;
+    opacity: 0;
+    z-index: 8;
 }
 
 .box4 { /*Computer*/
     position: absolute;
     left: 36vw;
     bottom: 43vh; 
-    opacity: 1;
-    transition: opacity 0.3s ease;
+    opacity: 0;
+    z-index: 8;
 }
 
 .box6 { /*APARNET*/
@@ -264,7 +264,7 @@
     bottom: 57vh; 
     max-width: 400px;
     opacity: 0;
-    transition: opacity 0.3s ease;
+    z-index: 8;
 }
 
 .box7 { /*WWW*/
@@ -273,17 +273,7 @@
     bottom: 53vh;
     max-width: 400px;
     opacity: 0;
-    transition: opacity 0.3s ease;
-}
-
-.box8 { /*Ende*/
-    position: absolute;
-    left: 35vw;
-    bottom: 40vh; 
-    max-width: 400px;
-    opacity: 0;
-    transition: opacity 0.3s ease;
-    width: 400px;
+    z-index: 8;
 }
 
 /*--------PopUp---------------------------------------------------*/
@@ -317,8 +307,8 @@
 /*Die Position des Kreuzes muss noch responsiv gemacht werden.*/
 #closePopup {
   position: absolute;
-  left: 2vw;
-  top: 0vh;
+  left: 3.5vw;
+  top: 4.5vh;
   aspect-ratio: 1/1;
   width: 15vw;
   height: auto;
@@ -341,7 +331,6 @@
 #openPopup {
   z-index: 999;
   pointer-events: auto;
-  background-color: aqua;
 }
 
 /* Das Grundgerüst der Scrollbar*/ 

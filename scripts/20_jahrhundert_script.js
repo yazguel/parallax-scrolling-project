@@ -365,14 +365,28 @@ let box1 = document.querySelector(".box1");
 //   });
 // }
 
-  ScrollTrigger.create({
+ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
   start: "left-=1500 left",
   end: "left+=" + (container.scrollWidth * 0.01) + " left",
-  onEnter: () => box1.innerHTML = "Willkommen im 20. Jahrhundert!\nEin Zeitalter voller Fortschritte und Erfindungen,\n die das Leben der Menschen nachhaltig verändert haben.",
-  onEnterBack: () => box1.innerHTML = "Willkommen im 20. Jahrhundert Ein Zeitalter voller Fortschritte und Erfindungen, die das Leben der Menschen nachhaltig verändert haben.",
+  onEnter: () => box1.innerHTML = "Willkommen im 20. Jahrhundert!<br>Ein Zeitalter voller Fortschritte<br>und Erfindungen, die das Leben der<br> Menschen nachhaltig verändert haben.",
+  onEnterBack: () => box1.innerHTML = "Willkommen im 20. Jahrhundert!<br>Ein Zeitalter voller Fortschritte<br>und Erfindungen, die das Leben der<br> Menschen nachhaltig verändert haben.",
   markers: true
+});
+
+ScrollTrigger.create({
+  trigger: container,
+  containerAnimation: horizontalScrollTween,
+  start: "left+=" + (container.scrollWidth * 0.01) + " left",
+  end: "left+=" + (container.scrollWidth * 0.2) + " left",
+  onEnter: () => gsap.to (box1, {
+    opacity:0
+  }),
+  onEnterBack: () => gsap.to(box1, {
+    opacity:1
+  }),
+  markers: true,
 });
 
 ScrollTrigger.create({
@@ -380,8 +394,9 @@ ScrollTrigger.create({
   containerAnimation: horizontalScrollTween,
   start: "left+=" + (container.scrollWidth * 0.1) + " left",
   end: "left+=" + (container.scrollWidth * 0.25) + " left",
-  onEnter: () => box1.innerHTML = "Das Internet - ein riesiges Netzwerk<br>aus Computern - zählt zu den<br>bedeutesten Erfindungen.",
-  onEnterBack: () => box1.innerHTML = "Das Internet - ein riesiges Netzwerk<br>aus Computern - zählt zu den<br>bedeutesten Erfindungen.",
+  onEnter: () => {box1.innerHTML = "Das Internet - ein riesiges<br>Netzwerkaus Computern - zählt<br>zu den bedeutesten Erfindungen.", 
+                 gsap.to(box1, {opacity:1})},
+  onEnterBack: () => box1.innerHTML = "Das Internet - ein riesiges<br>Netzwerk aus Computern - zählt<br>zu den bedeutesten Erfindungen.",
   markers: true
 });
 
@@ -390,8 +405,8 @@ ScrollTrigger.create({
   containerAnimation: horizontalScrollTween,
   start: "left+=" + (container.scrollWidth * 0.3) + " left",
   end: "left+=" + (container.scrollWidth * 0.5) + " left",
-  onEnter: () => box1.innerHTML = "Klicke hier, um die allererste Webseite zu sehen.",
-  onEnterBack: () => box1.innerHTML = "Klicke hier, um die allererste Webseite zu sehen.",
+  onEnter: () => box1.innerHTML = "Klicke hier, um die allererste<br>Webseite zu sehen.",
+  onEnterBack: () => box1.innerHTML = "Klicke hier, um die allererste<br>Webseite zu sehen.",
   markers: true
 });
 
@@ -400,9 +415,158 @@ ScrollTrigger.create({
   containerAnimation: horizontalScrollTween,
   start: "left+=" + (container.scrollWidth * 0.55) + " left",
   end: "right right",
-  onEnter: () => box1.innerHTML = "Und die technologische Entwicklung ist noch lange nicht am Ende…",
-  onEnterBack: () => box1.innerHTML = "Und die technologische Entwicklung ist noch lange nicht am Ende…",
+  onEnter: () => box1.innerHTML = "Und die technologische Entwicklung<br>ist noch lange nicht am Ende…",
+  onEnterBack: () => box1.innerHTML = "Und die technologische Entwicklung<br>ist noch lange nicht am Ende…",
   markers: true
+});
+
+
+//=== INFOBOX.ANIMATION ==========================================
+//>>Fernsehen, Radio Text
+ScrollTrigger.create({
+  trigger: container,
+  containerAnimation: horizontalScrollTween,
+  start: "left+=" + (container.scrollWidth * 0.02) + " left",
+  end: "left+=" + (container.scrollWidth * 0.1) + " left",
+  toggleActions: "play none none reverse",
+  invalidateOnRefresh: true,
+  onEnter: () => gsap.fromTo(".box2",
+      //Wenn man den Triggerbereich betritt, tauchen die Boxen von unten nach oben auf
+      {
+      bottom: "-100px",
+      opacity: 0
+      },
+      {
+      bottom:"67vh",
+      opacity: 1,
+      duration: 0.8,
+      ease: "back.out(2)"
+      }
+  ),
+  onLeaveBack: () => gsap.to(".box2", {
+      bottom: "-100px",
+      opacity: 0,
+      duration: 0.4,
+      ease: "power1.in"
+  })
+  //Kein onLeave/onEnterBack, weil der Text einfach stehen bleiben soll. Der Nutzer scrollt aus dem Bereich einfach heraus, an den Infoboxen vorbei. 
+});
+
+
+//>>Telefon Text
+ScrollTrigger.create({
+  trigger: container,
+  containerAnimation: horizontalScrollTween,
+  start: "left+=" + (container.scrollWidth * 0.022) + " left",
+  end: "left+=" + (container.scrollWidth * 0.1) + " left",
+  toggleActions: "play none none reverse",
+  invalidateOnRefresh: true,
+  onEnter: () => gsap.fromTo(".box3",
+      //Wenn man den Triggerbereich betritt, tauchen die Boxen von unten nach oben auf
+      {
+      bottom: "-100px",
+      opacity: 0
+      },
+      {
+      bottom: "55vh",
+      opacity: 1,
+      duration: 0.8,
+      ease: "back.out(2)"
+      }
+  ),
+  onLeaveBack: () => gsap.to(".box3", {
+      bottom: "-100px",
+      opacity: 0,
+      duration: 0.4,
+      ease: "power1.in"
+  })
+  //Kein onLeave/onEnterBack, weil der Text einfach stehen bleiben soll. Der Nutzer scrollt aus dem Bereich einfach heraus, an den Infoboxen vorbei. 
+});
+
+//>>Computer Text
+ScrollTrigger.create({
+  trigger: container,
+  containerAnimation: horizontalScrollTween,
+  start: "left+=" + (container.scrollWidth * 0.024) + " left",
+  end: "left+=" + (container.scrollWidth * 0.1) + " left",
+  toggleActions: "play none none reverse",
+  invalidateOnRefresh: true,
+  onEnter: () => gsap.fromTo(".box4",
+      //Wenn man den Triggerbereich betritt, tauchen die Boxen von unten nach oben auf
+      {
+      bottom: "-100px",
+      opacity: 0
+      },
+      {
+      bottom:"43vh",
+      opacity: 1,
+      duration: 0.8,
+      ease: "back.out(2)"
+      }
+  ),
+  onLeaveBack: () => gsap.to(".box4", {
+      bottom: "-100px",
+      opacity: 0,
+      duration: 0.4,
+      ease: "power1.in"
+  })
+  //Kein onLeave/onEnterBack, weil der Text einfach stehen bleiben soll. Der Nutzer scrollt aus dem Bereich einfach heraus, an den Infoboxen vorbei. 
+});
+
+//>>>ARPANET Text
+ScrollTrigger.create({
+  trigger: container,
+  containerAnimation: horizontalScrollTween,
+  start: "left+=" + (container.scrollWidth * 0.2) + " left",
+  end: "left+=" + (container.scrollWidth * 0.3) + " left",
+  toggleActions: "play none none reverse",
+  invalidateOnRefresh: true,
+  onEnter: () => gsap.fromTo(".box6",
+      {
+      bottom:"-100px",
+      opacity: 0
+      },
+      {
+      bottom: "57vh",
+      opacity: 1,
+      duration: 0.8,
+      ease: "back.out(2)",
+      }
+  ),
+  onLeaveBack: () => gsap.to(".box6", {
+      bottom: "-100px",
+      opacity: 0,
+      duration: 0.4,
+      ease: "power1.in"
+  })
+});
+
+//>>>ARPANET Text
+ScrollTrigger.create({
+  trigger: container,
+  containerAnimation: horizontalScrollTween,
+  start: "left+=" + (container.scrollWidth * 0.4) + " left",
+  end: "left+=" + (container.scrollWidth * 0.5) + " left",
+  toggleActions: "play none none reverse",
+  invalidateOnRefresh: true,
+  onEnter: () => gsap.fromTo(".box7",
+      {
+      bottom:"-100px",
+      opacity: 0
+      },
+      {
+      bottom: "53vh",
+      opacity: 1,
+      duration: 0.8,
+      ease: "back.out(2)",
+      }
+  ),
+  onLeaveBack: () => gsap.to(".box7", {
+      bottom: "-100px",
+      opacity: 0,
+      duration: 0.4,
+      ease: "power1.in"
+  })
 });
 
 
