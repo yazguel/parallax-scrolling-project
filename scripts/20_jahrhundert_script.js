@@ -74,6 +74,7 @@ clouds.forEach(cloud => {
 
 
 //=== AUTO.ANIMATIION ==========================================
+//Fahrt
 gsap.to(".autoWrapper, .box1", {
     x: () => `${getCityScrollAmount() * 2.2}px`,
     ease: "none",
@@ -89,8 +90,7 @@ gsap.to(".autoWrapper, .box1", {
   });
 
 //Auto Spritesheet-Animation
-//startet NACH Einfahren 
-  gsap.to (".auto_spritesheet", {
+gsap.to (".auto_spritesheet", {
     opacity: 1,
     x: "-100%",             //Bild bewegen
     ease: "steps(20)",      //in 20 Schritten, da 20 Frames
@@ -104,7 +104,7 @@ gsap.to(".autoWrapper, .box1", {
       invalidateOnRefresh: true,
       id: "auto",
     }
-  });
+});
   
   //console.log("Hier");
   
@@ -378,33 +378,34 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.01) + " left",
+  start: "left+=" + (container.scrollWidth * 0.009) + " left",
   end: "left+=" + (container.scrollWidth * 0.2) + " left",
   onEnter: () => gsap.to (box1, {
     opacity:0
   }),
-  onEnterBack: () => gsap.to(box1, {
+  onLeaveBack: () => gsap.to(box1, {
     opacity:1
   }),
+
   markers: true,
 });
 
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.1) + " left",
-  end: "left+=" + (container.scrollWidth * 0.25) + " left",
-  onEnter: () => {box1.innerHTML = "Das Internet - ein riesiges<br>Netzwerkaus Computern - zählt<br>zu den bedeutesten Erfindungen.", 
+  start: "left+=" + (container.scrollWidth * 0.2) + " left",
+  end: "left+=" + (container.scrollWidth * 0.4) + " left",
+  onEnter: () => {box1.innerHTML = "Das Internet ist ein riesiges<br>Netzwerk aus Computern und zählt<br>zu den bedeutesten Erfindungen.", 
                  gsap.to(box1, {opacity:1})},
-  onEnterBack: () => box1.innerHTML = "Das Internet - ein riesiges<br>Netzwerk aus Computern - zählt<br>zu den bedeutesten Erfindungen.",
+  onEnterBack: () => box1.innerHTML = "Das Internet ist ein riesiges<br>Netzwerk aus Computern und zählt<br>zu den bedeutesten Erfindungen.",
   markers: true
 });
 
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.3) + " left",
-  end: "left+=" + (container.scrollWidth * 0.5) + " left",
+  start: "left+=" + (container.scrollWidth * 0.4) + " left",
+  end: "left+=" + (container.scrollWidth * 0.7) + " left",
   onEnter: () => box1.innerHTML = "Klicke hier, um die allererste<br>Webseite zu sehen.",
   onEnterBack: () => box1.innerHTML = "Klicke hier, um die allererste<br>Webseite zu sehen.",
   markers: true
@@ -413,7 +414,7 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.55) + " left",
+  start: "left+=" + (container.scrollWidth * 0.7) + " left",
   end: "right right",
   onEnter: () => box1.innerHTML = "Und die technologische Entwicklung<br>ist noch lange nicht am Ende…",
   onEnterBack: () => box1.innerHTML = "Und die technologische Entwicklung<br>ist noch lange nicht am Ende…",
@@ -426,7 +427,7 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.02) + " left",
+  start: "left+=" + (container.scrollWidth * 0.024) + " left",
   end: "left+=" + (container.scrollWidth * 0.1) + " left",
   toggleActions: "play none none reverse",
   invalidateOnRefresh: true,
@@ -457,7 +458,7 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.022) + " left",
+  start: "left+=" + (container.scrollWidth * 0.026) + " left",
   end: "left+=" + (container.scrollWidth * 0.1) + " left",
   toggleActions: "play none none reverse",
   invalidateOnRefresh: true,
@@ -487,7 +488,7 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.024) + " left",
+  start: "left+=" + (container.scrollWidth * 0.028) + " left",
   end: "left+=" + (container.scrollWidth * 0.1) + " left",
   toggleActions: "play none none reverse",
   invalidateOnRefresh: true,
@@ -527,7 +528,7 @@ ScrollTrigger.create({
       opacity: 0
       },
       {
-      bottom: "57vh",
+      bottom: "59vh",
       opacity: 1,
       duration: 0.8,
       ease: "back.out(2)",
@@ -541,12 +542,12 @@ ScrollTrigger.create({
   })
 });
 
-//>>>ARPANET Text
+//>>>WWW Text
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
   start: "left+=" + (container.scrollWidth * 0.4) + " left",
-  end: "left+=" + (container.scrollWidth * 0.5) + " left",
+  end: "left+=" + (container.scrollWidth * 0.45) + " left",
   toggleActions: "play none none reverse",
   invalidateOnRefresh: true,
   onEnter: () => gsap.fromTo(".box7",
@@ -568,6 +569,14 @@ ScrollTrigger.create({
       ease: "power1.in"
   })
 });
+
+
+//=============================================
+//=== Responsiv ===============================
+//=============================================
+//Autofahrt ist ab 600 langsamer
+
+//die letzte Sprechblase erscheint früher
 
 
 //=== POPUP ==========================================

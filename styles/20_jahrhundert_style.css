@@ -63,7 +63,7 @@
 }
 
 .z4 {
-    background-image: url('../images/zwanzigstesJahrhundert/neueStadt.png');
+    background-image: url('../images/zwanzigstesJahrhundert/stadt.png');
     background-size: auto 100%; 	/*fixe Bildhöhe (100%). Bildbreite wird proportional angepasst.*/
     z-index: 9;
 }
@@ -261,7 +261,7 @@
 .box6 { /*APARNET*/
     position: absolute;
     left: 77vw;
-    bottom: 57vh; 
+    bottom: 59vh; 
     max-width: 400px;
     opacity: 0;
     z-index: 8;
@@ -269,7 +269,7 @@
 
 .box7 { /*WWW*/
     position: absolute;
-    left: 68vw;
+    left: 120vw;
     bottom: 53vh;
     max-width: 400px;
     opacity: 0;
@@ -302,6 +302,7 @@
 
 .popup img {
   width: 100%;
+  image-rendering: pixelated;
 }
 
 /*Die Position des Kreuzes muss noch responsiv gemacht werden.*/
