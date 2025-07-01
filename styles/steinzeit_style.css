@@ -128,7 +128,7 @@
     pointer-events: none;
     z-index: 10;
 }
-@media screen and (max-width: 2023px) {
+@media screen and (min-width: 1230px) {
     /* -----------------------------------Steinzeit----------------------------- */
     .runner {
         position: absolute;
@@ -156,7 +156,7 @@
     #steinzeit .axt {
         position: absolute;
         bottom: 60px;
-        left: 24%;
+        left: 23%;
         transform: translateX(-50%);
         width: 200px;
         height: 200px;
@@ -180,11 +180,11 @@
 
     #steinzeit .lagerFeuer {
         position: absolute;
-        bottom: 200px;
+        bottom: 145px;
         left: 50%;
         width: 350px;
         height: 350px;
-        background: url('../images/steinzeit/feuer.png') no-repeat center/contain;
+        background: url('../images/steinzeit/feuer1.gif') no-repeat center/contain;
 
 
     }
@@ -206,16 +206,16 @@
         border: 4px solid #333;
         padding: 0.8rem 0.9rem;
         font-family: 'Press Start 2P', monospace;
-        font-size: 9px;
-        max-width: 500px;
+        font-size: 15px;
+        max-width: 600px;
         line-height: 1.5;
         box-shadow: 8px 8px 0 #000;
         image-rendering: pixelated;
-        z-index: 11;
+        z-index: 1;
         margin-left: 100px;
         margin-top: -50px;
         position: absolute;
-        left: 3200px;
+        left: 3300px;
 
     }
 
@@ -225,12 +225,12 @@
         border: 4px solid #333;
         padding: 0.8rem 0.9rem;
         font-family: 'Press Start 2P', monospace;
-        font-size: 9px;
-        max-width: 500px;
+        font-size: 15px;
+        max-width: 600px;
         line-height: 1.5;
         box-shadow: 8px 8px 0 #000;
         image-rendering: pixelated;
-        z-index: 11;
+        z-index: 1;
         margin-left: 100px;
         margin-top: -50px;
         position: absolute;
@@ -254,14 +254,14 @@
 }
 
 
-@media screen and (max-width: 3700px) {
+@media screen and (min-width: 2000px) {
     /* -----------------------------------Steinzeit----------------------------- */
     .runner {
         position: absolute;
         bottom: -1%;
         left: -10%;
-        width: 500px;
-        height: 500px;
+        width: 600px;
+        height: 600px;
         background: url('../images/steinzeit/figur1.gif') no-repeat center/contain;
         pointer-events: none;
         z-index: 10;
@@ -283,7 +283,7 @@
     #steinzeit .axt {
         position: absolute;
         bottom: 60px;
-        left: 24%;
+        left: 22%;
         transform: translateX(-50%);
         width: 200px;
         height: 200px;
@@ -295,7 +295,7 @@
 
     #steinzeit .truhe {
         position: absolute;
-        bottom: 50px;
+        bottom: 80px;
         left: 20%;
         width: 400px;
         height: 400px;
@@ -306,10 +306,10 @@
 
     #steinzeit .lagerFeuer {
         position: absolute;
-        bottom: 150px;
+        bottom: 200px;
         left: 50%;
-        width: 350px;
-        height: 350px;
+        width:  400px;
+        height: 400px;
         background: url('../images/steinzeit/feuer1.gif') no-repeat center/contain;
 
 
@@ -317,10 +317,10 @@
 
     .lagerFeuer-Holz {
         position: absolute;
-        bottom: -20px;
+        bottom: 20px;
         left: 50.2%;
-        width: 300px;
-        height: 300px;
+        width: 350px;
+        height: 350px;
         background: url('../images/steinzeit/holz.png') no-repeat center/contain;
 
     }
@@ -331,8 +331,8 @@
         border: 4px solid #333;
         padding: 0.8rem 0.9rem;
         font-family: 'Press Start 2P', monospace;
-        font-size: 9px;
-        max-width: 500px;
+        font-size: 20px;
+        max-width: 650px;
         line-height: 1.5;
         box-shadow: 8px 8px 0 #000;
         image-rendering: pixelated;
@@ -340,7 +340,7 @@
         margin-left: 100px;
         margin-top: -50px;
         position: absolute;
-        left: 3200px;
+        left: 4970px;
 
     }
 
@@ -350,8 +350,9 @@
         border: 4px solid #333;
         padding: 0.8rem 0.9rem;
         font-family: 'Press Start 2P', monospace;
-        font-size: 9px;
-        max-width: 500px;
+        font-size: 20px;
+        max-width: 1000px;
+        max-height: 1000px;
         line-height: 1.5;
         box-shadow: 8px 8px 0 #000;
         image-rendering: pixelated;
@@ -359,7 +360,7 @@
         margin-left: 100px;
         margin-top: -50px;
         position: absolute;
-        left: 1600px;
+        left: 2300px;
 
     }
 
