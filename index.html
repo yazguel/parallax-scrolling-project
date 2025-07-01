@@ -63,7 +63,7 @@
     <!-- Intro Anfang-->
         <div class="intro">
             <div class="intro-text">
-                <p>Reise durch die Zeit beginnt – scroll runter</p>
+                <p>Die Reise durch die Zeit beginnt – scroll runter</p>
                 <div class="scroll-down1">
                     <i class="fa fa-angle-down"></i>
                 </div>
@@ -284,11 +284,44 @@
                     <section class="horizontal-slide" id="zwanzigstes_jahrhundert">
 
                         <!--Auto-->
-                         <div class="autoWrapper">
+                        <div class="autoWrapper">
                             <div class="auto">
                                 <img class="auto_spritesheet animieren" src="../images/zwanzigstesJahrhundert/auto20FR.png" alt="auto">
                             </div>
                         </div>
+
+                        <!--Textboxen-->
+                        <div class="text infobox box2">
+                            <p>Das Radio und Fernsehen ermöglichten<br>es erstmals, Informationen an die<br>breite Öffentlichkeit zu verbreiten.</p>
+                        </div>
+
+                        <div class="text infobox box3">
+                            <p> Mit der Erfindung des Telefons konnten<br>Menschen direkt über weite<br>Entfernungen miteinander sprechen.</p>
+                        </div>
+
+                        <div class="text infobox box4">
+                            <p>Der Computer wird in allen Lebens-<br>bereichen eigesetzt - ob in Bildung,<br>Kommunikation oder Unterhaltung.</p>
+                        </div>
+
+                        <div class="text infobox box6">
+                            <p>Das ARPANET wurde 1969 in den USA angeschaltet. Ziel war es ein schnellen und stabilen Informationsautausch zwischen wissenschaftlichen und militärischen Einrichrichtungen zu gewährleisten.</p>
+                        </div>
+
+                        <div class="text infobox box7">
+                            <p>In den 1990er-Jahren entwickelt Tim Berners-Lee das World Wide Web und gab es an alle Menschen frei. Über diesen Dienst wurde es möglich auf Webseiten mit Text und anderen Medieninhalten weltweit zugreifen.</p>
+                        </div>
+
+                        <!--Sprechblasen-->
+                        <div class="text sprechblase box1" id="openPopup">
+                            <p class="box1"></p>
+                        </div>
+
+
+                        <div id="popup" class="popup">
+                            <button id="closePopup" title="Schließen">X</button>
+                            <img src="../images/zwanzigstesJahrhundert/neueErsteWebseite.png" alt="erste Website" />
+                        </div>
+
 
                         <!--Stadt-->
                         <div class="stadt z4"></div>
@@ -308,58 +341,6 @@
                         <div class="skyline z1"></div>
                         <div class="back"></div> 
                         <div class="skyline z0"></div>
-                        
-                        <!--Textboxen
-                        <div class="text infobox box2">
-                            <p>Das Radio und Fernsehen ermöglichten<br>es erstmals, Informationen an die<br>breite Öffentlichkeit zu verbreiten.</p>
-                        </div>
-
-                        <div class="text infobox box3">
-                            <p> Mit der Erfindung des Telefons konnten<br>Menschen direkt über weite<br>Entfernungen miteinander sprechen.</p>
-                        </div>
-
-                        <div class="text infobox box4">
-                            <p>Der Computer wird in allen Lebens-<br>bereichen eigesetzt - ob in Bildung,<br>Kommunikation oder Unterhaltung.</p>
-                        </div>
-
-                        <div class="text infobox box6">
-                            <p>Das APARNET wurde 1969 in den USA angeschaltet. Ziel war es ein<br>schnellen und stabilen<br>Informationsautausch zwischen wissenschaftlichen und<br>militärischen Einrichrichtungen zu gewährleisten.</p>
-                        </div>
-
-                        <div class="text infobox box7">
-                            <p>In den 1990er-Jahren entwickelt Tim Berners-Lee das World Wide Web und gab es an alle Menschen frei. Über diesen Dienst wurde es möglich auf Webseiten mit Text und anderen Medieninhalten weltweit zugreifen.</p>
-                        </div>
--->
-                        <!--Auto usw sind unten, außerhalb des Scrollbereichs.-->
-
-                        <!--20.Jahrhundert Extras: Auto und Infoboxen-->
-                         <!--20Jhr Extras
-                        <div class="autoWrapper">
-                            <div class="auto">
-                                <div class="auto_spritesheet animieren"></div>
-                            </div>
-
-                            <div class="text sprechblase box1">
-                                <p>Willkommen im 20. Jahrhundert!<br>Ein Zeitalter voller Fortschritte<br>und Erfindungen, die das Leben der<br>Menschen nachhaltig verändert haben.</p>
-                            </div>
-
-                            <div class="text sprechblase box5">
-                                <p>Das Internet - ein riesiges Netzwerk<br>aus Computern - zählt zu den<br>bedeutesten Erfindungen.</p>
-                            </div>
-
-                            <div class="text sprechblase box9" id="openPopup">
-                                <p>Klicke hier, um die allererste Webseite zu sehen.</p>
-                            </div>
-
-                            <div id="popup" class="popup">
-                                <button id="closePopup" title="Schließen">X</button>
-                                <img src="../images/zwanzigstesJahrhundert/ersteWebseite.png" alt="erste Website" />
-                            </div>
-
-                            <div class="text sprechblase box8">
-                                <p>Und die technologische Entwicklung ist noch lange nicht am Ende…</p>
-                            </div>
-                        </div>-->
                         
                     </section>
                 <!--20. Jahrhundert Ende-->
@@ -412,7 +393,10 @@
 
                 <!--Zukunft Anfang-->
                     <section class="horizontal-slide" id="zukunft">
-                        Zukunft
+                        <div class="ebenez" id="scroll"></div>
+                        <div class="ebenez" id="hg"></div>
+                        <div class="ebenez" id="vg"></div>
+                        <div id="triggerz">Trigger</div>
                     </section>
                 <!--Zukunft Ende-->
                 </div>
@@ -445,6 +429,86 @@
         <div class="pixel-sprechblase_c" id="sb7m">
         Durch die verstellbaren Buchstaben lassen sich unterschideliche Seiten auf einen Druck schreiben. Dazu kann man die selbe seite mehrfach drucken.
         </div>
+
+        <!--Mittelalter extras ende-->
+
+        <!--Zukunft extras-->
+
+                <div id="hg_f"></div>
+                <div id="vg_f"></div>
+
+             <div  id="auto3"></div>
+                 <div id="auto4"></div>
+                 <div  id="auto5"></div>
+                 <div class="ebenez" id="hge3"></div>
+                 <div  id="auto2"></div>
+                 <div  id="auto6"></div>
+                 <div  id="auto7"></div>
+                 <div class="ebenez" id="hge2"></div>
+                <div class="ebenez" id="hg2"></div>
+                <div  id="auto"></div>
+                <div  id="auto8"></div>
+                <div  id="auto9"></div>
+                
+                <div class="ebenez" id="uni"></div>
+                <div id="typ"></div>
+                <div id="romZ"></div>
+                <div id="steinzeitZ"></div>
+                <div id="nycZ"></div>
+                <div id="infoZ"></div>
+                <div class="ebenez" id="stuhl"></div>
+                <div class="ebenez" id="stuhl2"></div>
+                <div id="mittelalterZ"></div>
+                <div class ="ebenez" id="stuhl3"></div>
+                <div class="ebenez" id="stuhl4"></div>
+                <div id="zugeZ"></div>
+                <div id="ursprungZ"></div>
+
+                  <div class="pixel-sprechblase" id="sb1z">
+                     Au weia, da sind wir wohl etwas zu weit gereist!
+                </div>
+                <div class="pixel-sprechblase" id="sb2z">
+                    Aber wenn wir schon einmal hier sind kann ich dir auch was über die Zukunft erzählen!
+                </div>
+                <div class="pixel-sprechblase" id="sb3z">
+                    Hier hat sich die Technologie der virtuellen Realität so weit entwickelt, dass sie das tägliche Leben der Menschen revolutioniert hat.
+                </div>
+                <div class="pixel-sprechblase" id="sb4z">
+                    Menschen können in vollständig digitale Welten eintauchen, die so realistisch sind, dass sie oft nicht mehr von der Realität zu unterscheiden sind.
+                </div>
+                <div class="pixel-sprechblase" id="sb5z">
+                    Dieses Zimmer ist zum Beispiel gar nicht wirklich so wie es jetzt aussieht und ich kann es verändern wie ich möchte!
+                </div>
+                <div class="pixel-sprechblase" id="sb6z">
+                    Zur Uni muss ich nun auch gar nicht mehr hinfahren sondern kann wenn ich möchte in die virtuelle Universität wechseln.
+                </div>
+                <div class="namensschild" id ="lasse">
+                    Lasse
+                </div>
+                <div class="namensschild" id ="yazguel">
+                    Yazgül
+                </div>
+                <div class="namensschild" id="samedcan"> 
+                    Samedcan    
+                </div>
+                <div class="namensschild" id="nils">
+                    Nils
+                </div>
+                <div class="namensschild" id="maria">
+                    Maria
+                </div>
+                <div class="namensschild" id="falco">
+                    Falco
+                </div>
+                <div class="namensschild" id="emma">
+                    Emma
+                </div>
+                <div class="namensschild" id="adelia">
+                    Adelia
+                </div>
+
+
+        <!--Zukunft extras ende-->
 
 
        

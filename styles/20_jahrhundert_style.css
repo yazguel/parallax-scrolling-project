@@ -2,7 +2,7 @@
     position: relative;     /*relativ, da absolute skyline*/
     height: 100vh;   
     image-rendering: pixelated;
-    width: 200vw; /*Habe ich jetzt hier geändert. Funktioniert eigenlicht*/
+    width: 200vw;
 }
 
 /*--------Skyline---------------------------------------------------*/
@@ -46,7 +46,7 @@
 .z3 { /*vorne*/
     background-image: url('../images/zwanzigstesJahrhundert/skyline_vorne.png');
     background-size: auto 50%; /*die Verhältnisse manuell angepasst*/
-    z-index: 8;
+    z-index: 7;
 }
 
 
@@ -63,7 +63,7 @@
 }
 
 .z4 {
-    background-image: url('../images/zwanzigstesJahrhundert/neueStadt.png');
+    background-image: url('../images/zwanzigstesJahrhundert/stadt.png');
     background-size: auto 100%; 	/*fixe Bildhöhe (100%). Bildbreite wird proportional angepasst.*/
     z-index: 9;
 }
@@ -155,7 +155,7 @@
 }*/
 
 
-/*--------Infotexte---------------------------------------------------
+/*--------Infotexte---------------------------------------------------*/
 .infobox {
   background-color: #fffde7;
   color: #000;
@@ -170,10 +170,10 @@
   z-index: 50;
   margin-left: 100px;
   margin-top: -50px;
-}*/
+}
 
 /*----------------------------------------------------------------------*/
-/*sprechbalse
+/*sprechbalse*/
 .sprechblase {
   position: absolute;
   background: #ffffff;
@@ -215,7 +215,7 @@
   z-index: 200;
 }
 
-/*Dreieck unten
+/*Dreieck unten*/
 .sprechblase::after {
   content: "";
   position: absolute;
@@ -227,89 +227,63 @@
   border-top-color: white;
 }
 
-.box1 { Willkommen
+.box1 { /*Willkommen*/
     position: absolute;
-    left: -50vw;
-    bottom: 40vh; 
+    left: 25vw;
+    bottom: 33vh; 
     opacity: 1;
-    transition: opacity 0.3s ease;
 }
 
-.box2 { Rundfunk
+.box2 { /*Rundfunk*/
     position: absolute;
     left: 32vw;
     bottom: 67vh; 
     opacity: 0;
-    transition: opacity 0.3s ease;
+    z-index: 8;
 }
 
-.box3 { Telefon
+.box3 { /*Telefon*/
     position: absolute;
     left: 34vw;
     bottom: 55vh; 
     opacity: 0;
-    transition: opacity 0.3s ease;
+    z-index: 8;
 }
 
-.box4 { Computer
+.box4 { /*Computer*/
     position: absolute;
     left: 36vw;
     bottom: 43vh; 
     opacity: 0;
-    transition: opacity 0.3s ease;
+    z-index: 8;
 }
 
-.box5 { Internet
-    position: absolute;
-    left: 15vw;
-    bottom: 40vh; 
-    opacity: 0;
-    transition: opacity 0.3s ease;
-}
-
-.box6 { APARNET
+.box6 { /*APARNET*/
     position: absolute;
     left: 77vw;
-    bottom: 57vh; 
+    bottom: 59vh; 
     max-width: 400px;
     opacity: 0;
-    transition: opacity 0.3s ease;
+    z-index: 8;
 }
 
-.box7 { WWW
+.box7 { /*WWW*/
     position: absolute;
-    left: 68vw;
+    left: 120vw;
     bottom: 53vh;
     max-width: 400px;
     opacity: 0;
-    transition: opacity 0.3s ease;
+    z-index: 8;
 }
-
-.box8 { Ende
-    position: absolute;
-    left: 35vw;
-    bottom: 40vh; 
-    max-width: 400px;
-    opacity: 0;
-    transition: opacity 0.3s ease;
-    width: 400px;
-}
-
-.box9 { WWW
-    position: absolute;
-    left: 37vw;
-    bottom: 40vh;
-    max-width: 400px;
-    opacity: 0;
-}*/
 
 /*--------PopUp---------------------------------------------------*/
-/*.popup {
+.popup {
   display: none;
-  position: fixed;
+  position: absolute;
   top: 50%;
   left: 50%;
-  transform: translate(-50%, -50%); /*zentrieren
+  transform: translate(-50%, -50%);
+  
   background: white;
   padding: 1em;
   padding-left: 1.5em;
@@ -321,51 +295,59 @@
   height: auto;
   overflow: auto;
 
-   x-Verschiebung, y-Verschiebung, blur, Farbe*/
- /* box-shadow: 10px 20px 30px rgba(0, 0, 0, 0.9);
+  /*x-Verschiebung, y-Verschiebung, blur, Farbe*/
+  box-shadow: 10px 20px 30px rgba(0, 0, 0, 0.9);
   border-radius: 8px;
 }
 
 .popup img {
   width: 100%;
+  image-rendering: pixelated;
 }
 
+/*Die Position des Kreuzes muss noch responsiv gemacht werden.*/
 #closePopup {
   position: absolute;
-  left: 2.2em;
-  top: 1.7em;
+  left: 3.5vw;
+  top: 4.5vh;
   aspect-ratio: 1/1;
-  width: 6.7vw;
+  width: 15vw;
   height: auto;
   background: transparent;
   border: none;
-  cursor: pointer; Mauszeiger ändert sich zur Hand.
+  cursor: pointer; /*Mauszeiger ändert sich zur Hand.*/
+
+  font-family: 'Press Start 2P', monospace;
+
+  z-index: 50;
 }
 
 #closePopup:hover {
   transform: scale(1.5);
   color: rgb(223, 64, 64);
+  
+  z-index: 50;
 }
 
 #openPopup {
   z-index: 999;
   pointer-events: auto;
-}*/
+}
 
-/* Das Grundgerüst der Scrollbar 
+/* Das Grundgerüst der Scrollbar*/ 
 .popup::-webkit-scrollbar {
   width: 12px;
   height: 12px;
-}*/
+}
 
-/* Der "Hintergrund" der Scrollbar (Track) 
+/* Der "Hintergrund" der Scrollbar (Track) */
 ::-webkit-scrollbar-track {
   background: #d1d0d0;
   border-radius: 8px;
-}*/
+}
 
-/* Der Scroll-Teil 
+/* Der Scroll-Teil*/
 ::-webkit-scrollbar-thumb {
   background: #888;
   border-radius: 10px;
-}*/
+}

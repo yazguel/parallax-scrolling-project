@@ -1,3 +1,510 @@
+.ebenez{
+    position: absolute;
+    width: 100vw;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border: none;
+}
 #zukunft {
-    width: 200vw;
+     position: relative;
+    width: 990vw;
+    height: 100%;
+    border: none;
+    overflow: hidden;
+    
+}
+#scroll{
+    background-image: url("../images/zukunft/scroll.png");
+    background-repeat: repeat-x;
+    background-position: left bottom;
+    background-size: 990vw 100vh;
+    border: none;
+    z-index: -6;
+    width: 990vw;
+}
+#hg {
+    background-image: url("../images/zukunft/hg.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 100vw 100vh;
+    border: none;
+    z-index: 1;
+    right: 10px;
+    width: 990vw;
+    
+}
+#hg_f {
+    background-image: url("../images/zukunft/hg.png");
+    z-index: 1;
+   background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 100vw 100vh;
+    border: none;
+    position: fixed;
+    opacity:0;
+    width: 100vw;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border: none;
+}
+
+#hge2 {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url("../images/zukunft/hgebene2.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 2;
+    position: fixed;
+    opacity:0;
+}
+#hge3 {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url("../images/zukunft/hgebene3.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 4;
+    position: fixed;
+    opacity:0;
+}
+#hg2 {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url("../images/zukunft/hg_tag.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 7;
+    opacity: 0;
+    position: fixed;
+}
+
+#auto {
+    width: 8vw;
+    height: 13vh;
+    background-size: 8vw 13vh;
+    background-image: url("../images/zukunft/auto2.png");
+    background-repeat: no-repeat;
+    border: none;
+    z-index: 6;
+    position: fixed;
+    left: 86.2vw; 
+    bottom: 48vh;
+    opacity: 0;
+}
+#auto8 {
+    width: 8vw;
+    height: 13vh;
+    background-size: 8vw 13vh;
+    background-image: url("../images/zukunft/auto2.png");
+    background-repeat: no-repeat;
+    border: none;
+    z-index: 6;
+    position: fixed;
+    left: 86.2vw; 
+    bottom: 48vh;
+    opacity: 0;
+}
+#auto9 {
+    width: 8vw;
+    height: 13vh;
+    background-size: 8vw 13vh;
+    background-image: url("../images/zukunft/auto2.png");
+    background-repeat: no-repeat;
+    border: none;
+    z-index: 6;
+    position: fixed;
+    left: 86.2vw; 
+    bottom: 48vh;
+    opacity: 0;
+}
+#auto2 {
+    width: 2vw;
+    height: 4vh;
+    background-size: 2vw 4vh;
+    background-image: url("../images/zukunft/auto1.png");
+    background-repeat: no-repeat;
+    border: none;
+    z-index: 2;
+    position: fixed;
+    right: 87.5vw; 
+    bottom: 68vh;
+    opacity: 0;
+}
+#auto6 {
+    width: 2vw;
+    height: 4vh;
+    background-size: 2vw 4vh;
+    background-image: url("../images/zukunft/auto1.png");
+    background-repeat: no-repeat;
+    border: none;
+    z-index: 2;
+    position: fixed;
+    right: 87.5vw; 
+    bottom: 68vh;
+    opacity: 0;
+}
+#auto7 {
+    width: 2vw;
+    height: 4vh;
+    background-size: 2vw 4vh;
+    background-image: url("../images/zukunft/auto1.png");
+    background-repeat: no-repeat;
+    border: none;
+    z-index: 2;
+    position: fixed;
+    right: 87.5vw; 
+    bottom: 68vh;
+    opacity: 0;
+}
+#auto3 {
+    width: 2vw;
+    height: 4vh;
+    background-size: 2vw 4vh;
+    background-image: url("../images/zukunft/auto2.png");
+    background-repeat: no-repeat;
+    border: none;
+    z-index: 4;
+    position: fixed;
+    left: 86.2vw; 
+    bottom: 45vh;
+    opacity: 0;
+}
+#auto4 {
+    width: 2vw;
+    height: 4vh;
+    background-size: 2vw 4vh;
+    background-image: url("../images/zukunft/auto2.png");
+    background-repeat: no-repeat;
+    border: none;
+    z-index: 4;
+    position: fixed;
+    left: 86.2vw; 
+    bottom: 45vh;
+    opacity: 0;
+}
+#auto5 {
+    width: 2vw;
+    height: 4vh;
+    background-size: 2vw 4vh;
+    background-image: url("../images/zukunft/auto2.png");
+    background-repeat: no-repeat;
+    border: none;
+    z-index: 4;
+    position: fixed;
+    left: 86.2vw; 
+    bottom: 45vh;
+    opacity: 0;
+}
+#vg {
+    background-image: url("../images/zukunft/zimmer.png");
+    z-index: 8;
+      background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 100vw 100vh;
+    border: none;
+    right: 10px;
+    width: 990vw;
+   
+}
+#vg_f {
+    background-image: url("../images/zukunft/zimmer.png");
+    z-index: 8;
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 100vw 100vh;
+    border: none;
+    position: fixed;
+    opacity:0;
+    width: 100vw;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border: none;
+   
+}
+#uni {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url("../images/zukunft/hg_uni.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 9;
+    opacity: 0;
+    position: fixed;
+}
+#typ {
+    height: 60vh;
+    width: 30vw;
+    background-size: 30vw 60vh;
+    background-image: url("../images/zukunft/lasse.png");
+    background-repeat: no-repeat;
+    border: none;
+    z-index: 580;
+    position: fixed;
+    right: 60vw; 
+    top: 38vh; 
+    opacity: 0;
+}
+#romZ {
+     width: 38vw;
+    height: 75vh;
+    background-size: 38vw 75vh;
+    background-image: url("../images/zukunft/yazguel.png");
+    background-repeat: no-repeat;
+    border: none;
+    z-index: 580;
+    position: fixed;
+    right: 13vw; 
+    top: 31vh;
+    opacity: 0;
+}
+#steinzeitZ{
+     width: 24vw;
+    height: 50vh;
+    background-size: 24vw 50vh;
+    background-image: url("../images/zukunft/samedcan.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 599;
+    position: fixed;
+    right: -6vw; 
+    top: 50vh;
+    opacity: 0;
+}
+#mittelalterZ{
+      width: 43vw;
+    height: 86vh;
+    background-size: 43vw 86vh;
+    background-image: url("../images/zukunft/nils.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 580;
+    position: fixed;
+    right: 23.5vw; 
+    top: 28vh;
+    opacity: 0;
+}
+#nycZ{
+      width: 30vw;
+    height: 45vh;
+    background-size: 30vw 45vh;
+    background-image: url("../images/zukunft/maria.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 501;
+    position: fixed;
+    right: 55.5vw; 
+    top: 42.2vh;
+    opacity: 0;
+}
+#infoZ{
+      width: 24vw;
+    height: 49vh;
+    background-size: 24vw 49vh;
+    background-image: url("../images/zukunft/falco.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 501;
+    position: fixed;
+    right: 42vw; 
+    top: 37.5vh;
+    opacity: 0;
+}
+#zugeZ{
+      width: 13.5vw;
+    height: 55vh;
+    background-size: 13.5vw 55vh;
+    background-image: url("../images/zukunft/emma.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 600;
+    position: fixed;
+    right: 56vw; 
+    top: 57vh;
+    opacity: 0;
+}
+#ursprungZ{
+      width: 30vw;
+    height: 60vh;
+    background-size: 30vw 60vh;
+    background-image: url("../images/zukunft/adelia.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    z-index: 600;
+    position: fixed;
+    right: 4vw; 
+    top: 54vh;
+    opacity: 0;
+}
+#stuhl {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url("../images/zukunft/stuhl_uni.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 590;
+    opacity: 0;
+    position: fixed;
+}
+#stuhl2 {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url("../images/zukunft/stuhl.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 507;
+    opacity: 0;
+    position: fixed;
+}
+#stuhl3 {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url("../images/zukunft/stuhl2.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 508;
+    opacity: 0;
+    position: fixed;
+}
+#stuhl4 {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url("../images/zukunft/stuhl3.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100vw 100%;
+    border: none;
+    z-index: 590;
+    opacity: 0;
+    position: fixed;
+}
+#sb1z{
+    opacity: 0;
+    position: fixed;
+}
+#sb2z{
+    opacity: 0;
+    position: fixed;
+}
+#sb3z{
+    opacity: 0;
+    position: fixed;
+}
+#sb4z{
+    opacity: 0;
+    position: fixed;
+}
+#sb5z{
+    opacity: 0;
+    position: fixed;
+}
+#sb6z{
+    opacity: 0;
+    position: fixed;
+}
+
+.namensschild{
+     position: fixed;
+  left: 13.5%;
+  bottom: 61%;
+  background: #ffffff;
+  border: 3px solid #000000;
+  padding: 8px 5px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.9rem;
+  color: #000;
+  max-width: 300px;
+  image-rendering: pixelated;
+  z-index: 502;
+}
+.namensschild::after {
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  left: 30%;
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-top: 20px solid #ffffff;
+  z-index: 3;
+}
+#lasse{
+    left: 12.5%;
+  bottom: 51.5%;
+  opacity: 0;
+}
+#yazguel{
+    left: 64.5%;
+  bottom: 57.5%;
+  opacity: 0;
+}
+#samedcan{
+    left: 89.5%;
+  bottom: 50.5%;
+  opacity: 0;
+}
+#nils{
+    left: 51%;
+  bottom: 53.5%;
+  opacity: 0;
+}
+#maria{
+    left: 25.5%;
+  bottom: 57%;
+  opacity: 0;
+}
+#falco{
+    left: 41%;
+  bottom: 60%;
+  opacity: 0;
+}
+#emma{
+    left: 33.5%;
+  bottom: 45%;
+  opacity: 0;
+}
+#adelia{
+    left: 76%;
+  bottom: 45.5%;
+  opacity: 0;
 }
