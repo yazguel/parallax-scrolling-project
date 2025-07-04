@@ -1,7 +1,7 @@
 /* Industrialisierungs Container-Section*/
 #industrialisierung {
     position: relative;
-    width: 300vw;
+    width: 800vw;
     height: 100%;
     border: none;
     overflow: hidden;
@@ -12,7 +12,7 @@
 /* Hintergrundebenen Parallax-Effekt */
 .ebene {
     position: absolute;
-    width: 300vw;
+    width: 800vw;
     height: 100%;
     top: 0;
     left: 0;
@@ -112,7 +112,6 @@
     position: absolute;
     font-size: 9px;
     z-index: 8;
-    height: 100px;
     top: 20vh;
     left: 10vw;
 }
@@ -121,7 +120,6 @@
     position: absolute;
     font-size: 9px;
     z-index: 8;
-    height: 100px;
     top: 20vh;
     right: 10vw;
 }

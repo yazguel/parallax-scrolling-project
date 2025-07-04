@@ -82,8 +82,9 @@ settings_industrialisierung.forEach(({ selector, speed }) => {
 }
 
 
+
 gsap.to(button, {
-    x: () => getIndustrieScrollAmount() * -1.5,
+    x: () => getIndustrieScrollAmount() * -1.1433,
     ease: "none",
     scrollTrigger: {
         trigger: "#industrialisierung",
@@ -95,4 +96,145 @@ gsap.to(button, {
         markers: true
     }
   });
+
+  //Sprechblasen
+
+      //Position alle Sprechblasen
+  gsap.to(".industrialisierung_sprechblase", {
+    x: () => getIndustrieScrollAmount() * -1.1433,
+    ease: "none",
+    scrollTrigger: {
+        trigger: "#industrialisierung",
+        start: "left left",
+        end: "right left",
+        scrub: true,
+        containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
+        invalidateOnRefresh: true,
+        markers: true
+    }
+  });
+    //Sprechblase 1
+        //Opacity... Einblenden
+  ScrollTrigger.create({
+    trigger: "#trigger_marker1",
+    start: "left left",
+    end: "right left",
+    containerAnimation: horizontalScrollTween,
+    markers: true,
+    onEnter: () => {
+      gsap.fromTo("#industrialisierung_sprechblase1", 
+        { opacity: 0 }, 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeave: () => {
+      gsap.to("#industrialisierung_sprechblase1", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onEnterBack: () => {
+      gsap.to("#industrialisierung_sprechblase1", 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeaveBack: () => {
+      gsap.to("#industrialisierung_sprechblase1", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    }
+  });
+
+      //Sprechblase 2
+        //Opacity... Einblenden
+  ScrollTrigger.create({
+    trigger: "#trigger_marker2",
+    start: "left left",
+    end: "right left",
+    containerAnimation: horizontalScrollTween,
+    markers: true,
+    onEnter: () => {
+      gsap.fromTo("#industrialisierung_sprechblase2", 
+        { opacity: 0 }, 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeave: () => {
+      gsap.to("#industrialisierung_sprechblase2", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onEnterBack: () => {
+      gsap.to("#industrialisierung_sprechblase2", 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeaveBack: () => {
+      gsap.to("#industrialisierung_sprechblase2", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    }
+  });
+
+       //Sprechblase 3
+        //Opacity... Einblenden
+  ScrollTrigger.create({
+    trigger: "#trigger_marker3",
+    start: "left left",
+    end: "right left",
+    containerAnimation: horizontalScrollTween,
+    markers: true,
+    onEnter: () => {
+      gsap.fromTo("#industrialisierung_sprechblase3", 
+        { opacity: 0 }, 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeave: () => {
+      gsap.to("#industrialisierung_sprechblase3", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onEnterBack: () => {
+      gsap.to("#industrialisierung_sprechblase3", 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeaveBack: () => {
+      gsap.to("#industrialisierung_sprechblase3", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    }
+  });
+
+       //Sprechblase 4
+        //Opacity... Einblenden
+  ScrollTrigger.create({
+    trigger: "#trigger_marker4",
+    start: "left left",
+    end: "right left",
+    containerAnimation: horizontalScrollTween,
+    markers: true,
+    onEnter: () => {
+      gsap.fromTo("#industrialisierung_sprechblase4", 
+        { opacity: 0 }, 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeave: () => {
+      gsap.to("#industrialisierung_sprechblase4", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onEnterBack: () => {
+      gsap.to("#industrialisierung_sprechblase4", 
+        { opacity: 1, duration: 0.4, ease: "power1.out" }
+      );
+    },
+    onLeaveBack: () => {
+      gsap.to("#industrialisierung_sprechblase4", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    }
+  });
+
 
