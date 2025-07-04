@@ -92,14 +92,20 @@
 }
 
 /* Lok */
-#lok {
-    background-image: url("../images/industrialisierung/Lok_gif_aussen.gif"); /* Innenansicht wird über js gesteuert */
-    background-repeat: no-repeat;
-    background-position: left bottom;
-    background-size: auto 100%;
-    border: none;
-    z-index: 9;
+.lok_wrapper {
+    position:absolute;
+    height: 100%;
+    width: 75vw;
+    overflow: hidden;
+    z-index:9;
 }
+
+
+
+.lok_spritesheet {
+    height: 100vh;
+}
+
 
 /* Infoboxen */
 #industrialisierung_info1 {
@@ -164,29 +170,41 @@
 }
 
 /* Positionierung Sprechblasen */
-#industrialisierung_sprechblase1 {
+.industrialisierung_sprechblase {
     font-size: 11px;
-    left: 100vh;
+    left: 59vh;
     bottom: 50vh;
 }
 
-#industrialisierung_sprechblase2 {
-    font-size: 11px;
-    left: 180vh;
-    bottom: 50vh;
+/* Trigger Marker für das Ein- und Ausblenden der Sprechblasen */
+.trigger_marker{
+    position: absolute;
+    /*background-color: rgb(255, 0, 191); zum sichtbar machen*/
+    z-index: 100;
+    height: 2vh;
+    width: 200vh;
 }
 
-#industrialisierung_sprechblase3 {
-    font-size: 11px;
-    left: 260vh;
+#trigger_marker1{
     bottom: 50vh;
+    left: 57vh;
 }
 
-#industrialisierung_sprechblase4 {
-    font-size: 11px;
-    left: 340vh;
+#trigger_marker2{
     bottom: 50vh;
+    left: 357vh;
 }
+
+#trigger_marker3{
+    bottom: 50vh;
+    left: 657vh;
+}
+
+#trigger_marker4{
+    bottom: 50vh;
+    left: 957vh;
+}
+
 
 /*Button Lok*/
 #toggleButton{
