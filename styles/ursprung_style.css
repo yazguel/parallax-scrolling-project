@@ -44,7 +44,7 @@
 
 .jungle-character {
     position: absolute;
-    bottom: -30px;
+    bottom: -15px;
     left: 51%;
     transform: translateX(-50%);
     width: 400px;
@@ -56,7 +56,7 @@
 
 .char2 {
     position: absolute;
-    bottom: -30px;
+    bottom: -15px;
     left: 51%;
     transform: translateX(-50%);
     width: 400px;
@@ -67,7 +67,7 @@
 
 .char3 {
     position: absolute;
-    bottom: -30px;
+    bottom: -15px;
     left: 51%;
     transform: translateX(-50%);
     width: 400px;
@@ -85,12 +85,46 @@
     z-index: 2; /* höher, also sichtbar VOR trees */
 }
 
+.zoom-overlay {
+  position: absolute; /* NICHT fixed */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0; /* Hinter allen anderen Elementen */
+  overflow: hidden;
+}
+.zoom-fade-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgb(36, 18, 7);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 6; /* zwischen Höhlenbild (z-index: 2?) und Char/Sprechblasen (z-index: 10+) */
+}
+
 .ursprung-sprechblase {
+    position: absolute;
     left: 50%;
     bottom: 45%;
     transform: translateX(-50%);
     background: #ffffff;
+    border: 4px solid #000000;
+    padding: 20px 15px;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 12px;
+    color: #000;
+    max-width: 300px;
+    text-align: center;
+    z-index: 20; /* höher als .layer */
+    box-shadow: 5px 5px 0px #000000;
+    image-rendering: pixelated;
 }
+
 
 .ursprung-sprechblase::after {
     content: "";
@@ -117,9 +151,10 @@
 }
 
 .ursprung-info1 {
-    position: absolute;
-    bottom: 10%;
-    left: 10%;
+     position: absolute;
+     left: 1%;
+     bottom:25%;
+    transform: translateX(-25%); /* optional für echte Zentrierung */
     background-color: white;
     color: #000;
     border: 4px solid #333;
@@ -137,7 +172,7 @@
 .ursprung-info2 {
     position: absolute;
     bottom: 30%;
-    left: 65%;
+    left: 55%;
     background-color: white;
     color: #000;
     border: 4px solid #333;
