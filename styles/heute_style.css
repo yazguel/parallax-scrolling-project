@@ -1,3 +1,11 @@
+.ebenez{
+    position: absolute;
+    width: 100vw;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border: none;
+}
 #heute{
     height: 100%;
     width: 100vw; /* oder wie breit dein Inhalt ist */
@@ -10,7 +18,7 @@
     left: 0;
     width: 100vw;
     height: 100vh;
-    background-image: url("images/citiy.png");
+    background-image: url("../images/heute/citiy.png");
     background-repeat: no-repeat;
     background-position: left bottom;
     background-attachment: fixed;
@@ -26,7 +34,7 @@
 }
 #cloud {
     position: absolute;
-    background-image: url("images/cloud.webp");
+    background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
     background-size: 14vw 14vh;
@@ -37,7 +45,7 @@
 }
 #cloud2 {
     position: absolute;
-    background-image: url("images/cloud.webp");
+    background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
     background-size: 14vw 14vh;
@@ -48,7 +56,7 @@
 }
 #cloud3{
     position: absolute;
-    background-image: url("images/cloud.webp");
+    background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
     background-size: 14vw 14vh;
@@ -59,7 +67,7 @@
 }
 #cloud4{
     position: absolute;
-    background-image: url("images/cloud.webp");
+    background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
     background-size: 14vw 14vh;
@@ -70,7 +78,7 @@
 }
 #cloud5{
     position: absolute;
-    background-image: url("images/cloud.webp");
+    background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
     background-size: 14vw 14vh;
@@ -80,7 +88,7 @@
 }
 #cloud6{
     position: absolute;
-    background-image: url("images/cloud.webp");
+    background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
     background-size: 14vw 14vh;
@@ -91,7 +99,7 @@
 }
 #cloud7{
     position: absolute;
-    background-image: url("images/cloud.webp");
+    background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
     background-size: 14vw 14vh;
@@ -101,7 +109,7 @@
 }
 #cloud8{
     position: absolute;
-    background-image: url("images/cloud.webp");
+    background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
     background-size: 14vw 14vh;
@@ -116,7 +124,7 @@
     width: 100vw;
     height: 100vh;
     position: absolute;
-    background-image: url("images/office_transparent.png");
+    background-image: url("../images/heute/office_transparent.png");
     background-repeat: no-repeat;
     background-position: left bottom;
     background-size: 100vw 100%;
@@ -171,7 +179,7 @@
 
 #character {
     position: absolute;
-    background-image: url("images/falco.png");
+    background-image: url("../images/heute/falco.png");
     background-repeat: no-repeat;
     background-position-x: 5%;
     background-position-y: 100%;
