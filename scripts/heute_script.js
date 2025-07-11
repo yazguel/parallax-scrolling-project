@@ -1,22 +1,44 @@
 //Falcos JS Abschnitt
-//const totalVH = 10000;
-//const totalDuration = 100; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
-//const vhToSec = totalDuration / totalVH;
+const totalVH = 10000;
+const totalDuration = 100; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
+const vhToSec = totalDuration / totalVH;
 
-const cloud1 = document.querySelector('#cloud')
-const cloud2 = document.querySelector('#cloud2')
+function getHeuteScrollAmount() {
+    const heute = document.querySelector("#heute");
+    return -(heute.scrollWidth - window.innerWidth);
+}
 
-const heute = document.querySelector('#heute')
+const settingsh = [
+   {selector: "#city", speed: -1},
+   {selector: "#office", speed: -1}
+]
+
+settingsh.forEach(({selector, speed}) => {
+  const el = document.querySelector(selector);
+  gsap.to(el, {
+    backgroundPosition: () => `${getHeuteScrollAmount() * speed}px bottom`,
+    ease: "none",
+    scrollTrigger: {
+        trigger: "#heute",
+        start: "left left",
+        end: "right right",
+        scrub: true,
+        containerAnimation: horizontalScrollTween, 
+        invalidateOnRefresh: true,
+        markers: true
+    }
+  });
+})
 
 const tlToday = gsap.timeline({
     scrollTrigger: {
-      trigger: heute,
-      start: "top top",
+      trigger: '#triggerh',
+      start: 'left left',
       end: `+=${totalVH}vh`, // wie lange der Scrollbereich sein soll
       pin: true,
       scrub: true,
       markers: true, // nur zur visuellen Kontrolle
-      invalidateOnRefresh: true,
+      containerAnimation: horizontalScrollTween,
     }
 })
 tlToday

@@ -33,7 +33,7 @@
     height: 100vh;
 }
 #cloud {
-    position: absolute;
+    position: fixed;
     background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
@@ -44,7 +44,7 @@
     z-index: 2;
 }
 #cloud2 {
-    position: absolute;
+    position: fixed;
     background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
@@ -55,7 +55,7 @@
     z-index: 2;
 }
 #cloud3{
-    position: absolute;
+    position: fixed;
     background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
@@ -66,7 +66,7 @@
     z-index: 2;
 }
 #cloud4{
-    position: absolute;
+    position: fixed;
     background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
@@ -77,7 +77,7 @@
     z-index: 2;
 }
 #cloud5{
-    position: absolute;
+    position: fixed;
     background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
@@ -87,7 +87,7 @@
     z-index: 2;
 }
 #cloud6{
-    position: absolute;
+    position: fixed;
     background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
@@ -98,7 +98,7 @@
     z-index: 2;
 }
 #cloud7{
-    position: absolute;
+    position: fixed;
     background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
@@ -108,7 +108,7 @@
     z-index: 2;
 }
 #cloud8{
-    position: absolute;
+    position: fixed;
     background-image: url("../images/heute/cloud.webp");
     background-repeat: no-repeat;
     background-position: center;
@@ -134,7 +134,7 @@
 }
 
 .btn{
-    position: absolute;
+    position: fixed;
     left: 58vw;
     top: 56vh;
     background-color: gray;
@@ -146,7 +146,7 @@
 }
 .desktop{
     display: none;
-    position: absolute;
+    position: fixed;
     left: 25vw;
     top: 2vh;
     background-color: gray;
@@ -155,7 +155,7 @@
     z-index: 21;
 }
 .x{
-    position: absolute;
+    position: fixed;
     right: 0;
     padding: 5px;
     width: 15px;
@@ -166,7 +166,7 @@
 }
 
 .phone{
-    position: absolute;
+    position: fixed;
     left: 44vw;
     top: 61vh;
     background-color: gray;
@@ -178,7 +178,7 @@
 }
 
 #character {
-    position: absolute;
+    position: fixed;
     background-image: url("../images/heute/falco.png");
     background-repeat: no-repeat;
     background-position-x: 5%;
@@ -191,7 +191,7 @@
 }
 
 .today-info{
-    position: absolute;
+    position: fixed;
     background-color: grey;
     top: 50px;
     left: 50px;
