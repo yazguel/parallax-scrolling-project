@@ -69,7 +69,7 @@ body,html{
     background-image: url('../images/antike/schwert.png'); /* Schwert/Demokratie? */
 }
 .timeline-item[data-index="3"] {
-    background-image: url('../images/ursprung/stone.png'); /* Druckerpresse? */
+    background-image: url('../images/mittelalter/druckerpresse_icon.png'); /* Druckerpresse? */
 }
 .timeline-item[data-index="4"] {
     background-image: url('../images/industrialisierung/Lok_Dampfmaschine_Icon_mitDampf.png'); /* Dampfmaschine */
