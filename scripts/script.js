@@ -14,7 +14,8 @@
         let horizontalSectionWidth = horizontalSection.scrollWidth; //scrollWidth --> width of an element, including padding, excluding borders, scrollbars or margins
         return -(horizontalSectionWidth - window.innerWidth);
     }
-      // horizontales scrollen für die slides (epochen)
+    
+      // horizontales Scrollen für die Slides (Epochen)
     const horizontalScrollTween = gsap.to(horizontalSection, {
         x: getScrollAmount,
         duration: 3, //hier nicht relevant, da die Animation mit Scrub im Scroll Trigger an die Scroll-Position geknüpft wird
