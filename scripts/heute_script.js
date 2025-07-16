@@ -1,7 +1,7 @@
 //Falcos JS Abschnitt
-const totalVH = 10000;
-const totalDuration = 100; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
-const vhToSec = totalDuration / totalVH;
+const totalVHh = 10000;
+const totalDurationh = 100; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
+const vhToSech = totalDurationh / totalVHh;
 
 function getHeuteScrollAmount() {
     const heute = document.querySelector("#heute");
@@ -34,7 +34,7 @@ const tlToday = gsap.timeline({
     scrollTrigger: {
       trigger: '#triggerh',
       start: 'left left',
-      end: `+=${totalVH}vh`, // wie lange der Scrollbereich sein soll
+      end: `+=${totalVHh}vh`, // wie lange der Scrollbereich sein soll
       pin: true,
       scrub: true,
       markers: true, // nur zur visuellen Kontrolle
