@@ -2,7 +2,7 @@
     position: relative;     /*relativ, da absolute skyline*/
     height: 100vh;   
     image-rendering: pixelated;
-    width: 200vw;
+    width: 300vw;
 }
 
 /*--------Skyline---------------------------------------------------*/

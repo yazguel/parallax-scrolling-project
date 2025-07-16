@@ -15,11 +15,11 @@ function getImageWidth() {
   return aktuelleBreite;
 }
 
-stadt.style.width = `${getImageWidth()}px`;
-skyline.style.width = `${getImageWidth()}px`;
-container.style.width = `${getImageWidth()}px`;
-
-
+// stadt.style.width = `${getImageWidth()}px`;
+// skyline.style.width = `${getImageWidth()}px`;
+//container.style.width = `${getImageWidth()}px`;
+//console.log(stadt.style.width + ", " + skyline.style.width + ", " + container.style.width );
+//2722.61px, 2722.61px, 2722.61px
 
 
 //=== Parallax Effekt ==========================================
@@ -76,7 +76,7 @@ clouds.forEach(cloud => {
 //=== AUTO.ANIMATIION ==========================================
 //Fahrt
 gsap.to(".autoWrapper, .box1", {
-  x: () => getCityScrollAmount() * 2.2,
+  x: () => getCityScrollAmount() * 1.5,
   ease: "none",
   scrollTrigger: {
       trigger: container,
@@ -117,8 +117,15 @@ const auto = document.querySelector(".autoWrapper");
 const autoHeight = auto.offsetHeight*0.2;  //relativ zur Bildschirmgröße
 auto.style.bottom = `${window.innerHeight-straße.bottom-autoHeight}px`
 
+
+
+// console.log(straße.bottom); //10848.7998046875
+// console.log(window.innerHeight-straße.bottom-autoHeight); //-9957.7998046875
+
 //Autogröße an die Fensterbreite anpassen
-auto.style.width = `${straße.width*0.2}px`
+auto.style.width = `${stadt.offsetWidth*0.12}px`
+//straße.offsetWidth ist undefined
+
 //console.log("bis hier");
 
 
