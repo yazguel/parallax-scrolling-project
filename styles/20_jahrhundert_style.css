@@ -239,7 +239,7 @@
     left: 52vw; /*32*/
     bottom: 67vh; 
     opacity: 0;
-    z-index: 8;
+    z-index: 18;
 }
 
 .box3 { /*Telefon*/
@@ -247,7 +247,7 @@
     left: 54vw;
     bottom: 55vh; 
     opacity: 0;
-    z-index: 8;
+    z-index: 18;
 }
 
 .box4 { /*Computer*/
@@ -255,7 +255,7 @@
     left: 56vw;
     bottom: 43vh; 
     opacity: 0;
-    z-index: 8; /*falls die Texte von "Heute" nicht weggehen, dann den index erhöhen.*/
+    z-index: 18; /*falls die Texte von "Heute" nicht weggehen, dann den index erhöhen.*/
 }
 
 .box6 { /*APARNET*/

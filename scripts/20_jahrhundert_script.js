@@ -362,7 +362,7 @@ ScrollTrigger.create({
       opacity: 0
       },
       {
-      bottom: "53vh",
+      bottom: "63vh",
       opacity: 1,
       duration: 0.8,
       ease: "back.out(2)",
