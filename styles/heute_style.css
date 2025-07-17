@@ -1,4 +1,5 @@
-.ebenez{
+
+.ebeneh{
     position: absolute;
     width: 100vw;
     height: 100%;
@@ -8,29 +9,50 @@
 }
 #heute{
     height: 100%;
-    width: 100vw; /* oder wie breit dein Inhalt ist */
+    width: 700vw;
     border: none;
     overflow: hidden;
     position: relative;
 }
+#scrollh{
+    background-image: url("../images/zukunft/scroll.png");
+    background-repeat: repeat-x;
+    background-position: left bottom;
+    background-size: 990vw 100vh;
+    border: none;
+    z-index: -10;
+    width: 700vw;
+}
 #city {
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
     background-image: url("../images/heute/citiy.png");
     background-repeat: no-repeat;
     background-position: left bottom;
-    background-attachment: fixed;
     background-size: 100vw 100%;
-    position: absolute;
     border: none;
     z-index: 1;
+    width: 700vw;
+}
+#city_f {
+    background-image: url("../images/heute/citiy.png");
+    z-index: 1;
+     background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 100vw 100vh;
+    border: none;
+    position: fixed;
+    opacity:0;
+    width: 100vw;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border: none;
 }
 
 #cloud, #cloud2, #cloud3, #cloud4, #cloud5, #cloud6, #cloud7, #cloud8{
     width: 100vw;
     height: 100vh;
+    opacity: 0;
+
 }
 #cloud {
     position: fixed;
@@ -42,6 +64,7 @@
     top: 10vh;
     border: none;
     z-index: 2;
+    
 }
 #cloud2 {
     position: fixed;
@@ -119,18 +142,29 @@
 }
 
 #office {
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    position: absolute;
     background-image: url("../images/heute/office_transparent.png");
     background-repeat: no-repeat;
     background-position: left bottom;
     background-size: 100vw 100%;
     border: none;
     z-index: 5;
+    width: 700vw;
    
+}
+#office_f {
+    background-image: url("../images/heute/office_transparent.png");
+    z-index: 5;
+     background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 100vw 100vh;
+    border: none;
+    position: fixed;
+    opacity:0;
+    width: 100vw;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border: none;
 }
 
 .btn{
@@ -177,7 +211,7 @@
     opacity: 0;
 }
 
-#character {
+#characterH {
     position: fixed;
     background-image: url("../images/heute/falco.png");
     background-repeat: no-repeat;
@@ -188,17 +222,19 @@
     height: 100vh;
     border: none;
     z-index: 7;
+    opacity: 0;
 }
 
 .today-info{
     position: fixed;
     background-color: grey;
-    top: 50px;
+    top: 100px;
     left: 50px;
     width: auto;
     max-height: 80px;
     z-index: 20;
     border: 5px solid black;
+    opacity: 0;
 }
 .today-info p{
     font-size: 16px;

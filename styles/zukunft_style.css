@@ -30,8 +30,7 @@
     background-size: 100vw 100vh;
     border: none;
     z-index: 1;
-    right: 10px;
-    width: 990vw;
+    
     
 }
 #hg_f {
@@ -217,8 +216,7 @@
     background-position: left bottom;
     background-size: 100vw 100vh;
     border: none;
-    right: 10px;
-    width: 990vw;
+
    
 }
 #vg_f {
