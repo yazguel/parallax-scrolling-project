@@ -1,4 +1,23 @@
 //Falcos JS Abschnitt
+const desktop = document.getElementById('desktop')
+
+function showDesktop(){
+  desktop.style.display = 'block'
+  document.body.style.overflow = 'hidden'
+}
+
+function closeDesktop(){
+  desktop.style.display = 'none'
+  document.body.style.overflow = 'auto' 
+}
+
+const phone = document.getElementById('phone')
+
+function call(){
+  
+}
+
+
 const totalVHh = 11000;
 const totalDurationh = 110; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
 const vhToSech = totalDurationh / totalVHh;
@@ -56,6 +75,8 @@ tlToday
 .to("#cloud8", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
 .to("#cloud", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
 .to("#cloud", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
+.to("#characterH", {opacity: 1, duration: 300 *vhToSech}, 50 *vhToSech)
+.to("#btn", {opacity: 1, duration: 300 *vhToSech}, 50 *vhToSech)
 
 .to("#sb1Heute", {opacity: "1", duration: 800  * vhToSech}, 600 * vhToSech)
 .to("#cloud", { left: "80vw", duration: 5000  * vhToSech }, 750 * vhToSech)
@@ -89,3 +110,5 @@ tlToday
 .to("#cloud8", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
 .to("#cloud", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
 .to("#cloud", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
+.to("#characterH", {opacity: 0, duration: 300 *vhToSech}, 11000 *vhToSech)
+.to("#btn", {opacity: 0, duration: 300 *vhToSech}, 11000 *vhToSech)

@@ -228,7 +228,7 @@
 .today-info{
     position: fixed;
     background-color: grey;
-    top: 50px;
+    top: 100px;
     left: 50px;
     width: auto;
     max-height: 80px;
