@@ -133,7 +133,7 @@
   width: 30vw;
   height: auto;
   aspect-ratio: 1/1;
-  top: 45vh;
+  top: 49vh;
   left: 5vw;
   overflow: hidden;
   z-index: 12;
@@ -236,31 +236,31 @@
 
 .box2 { /*Rundfunk*/
     position: absolute;
-    left: 32vw;
+    left: 52vw; /*32*/
     bottom: 67vh; 
     opacity: 0;
-    z-index: 8;
+    z-index: 18;
 }
 
 .box3 { /*Telefon*/
     position: absolute;
-    left: 34vw;
+    left: 54vw;
     bottom: 55vh; 
     opacity: 0;
-    z-index: 8;
+    z-index: 18;
 }
 
 .box4 { /*Computer*/
     position: absolute;
-    left: 36vw;
+    left: 56vw;
     bottom: 43vh; 
     opacity: 0;
-    z-index: 8;
+    z-index: 18; /*falls die Texte von "Heute" nicht weggehen, dann den index erhöhen.*/
 }
 
 .box6 { /*APARNET*/
     position: absolute;
-    left: 77vw;
+    left: 117vw;
     bottom: 59vh; 
     max-width: 400px;
     opacity: 0;
@@ -269,7 +269,7 @@
 
 .box7 { /*WWW*/
     position: absolute;
-    left: 120vw;
+    left: 170vw;
     bottom: 53vh;
     max-width: 400px;
     opacity: 0;

@@ -32,11 +32,18 @@ function getCityScrollAmount() {
 
 //Array mit selector-Elementen, die jeweils eine eigene Geschwindigkeit haben
 const zwanzigstes_Jhr_settings = [
-  {selector: ".z1", speed: 0.2 }, //vgl Verschiebung um -10%
-  {selector: ".z2", speed: 0.7 },
-  {selector: ".z3", speed: 1.1 },
-  {selector: ".z4", speed: 1.5 },
+  {selector: ".z1", speed: 0.02 }, //vgl Verschiebung um -10%
+  {selector: ".z2", speed: 0.07 },
+  {selector: ".z3", speed: 1.01 },
+  {selector: ".z4", speed: 1.05 },
 ];
+
+// const zwanzigstes_Jhr_settings = [
+//   {selector: ".z1", speed: 0 }, //vgl Verschiebung um -10%
+//   {selector: ".z2", speed: 0.1 },
+//   {selector: ".z3", speed: 0.2 },
+//   {selector: ".z4", speed: 0.3 },
+// ];
 
 //Für jedes Selector-Element mache gsap.to(...)
 zwanzigstes_Jhr_settings.forEach(({selector,speed}) => {
@@ -81,7 +88,7 @@ gsap.to(".autoWrapper, .box1", {
   scrollTrigger: {
       trigger: container,
       start: "left-=100vw left",
-      end: "right+=10vw left",
+      end: "right left",
       scrub: true,
       containerAnimation: horizontalScrollTween,
       invalidateOnRefresh: true,
@@ -114,30 +121,21 @@ const straße = stadt.getBoundingClientRect();
 const auto = document.querySelector(".autoWrapper");
 
 //Auto höher auf die Straße setzen
-const autoHeight = auto.offsetHeight*0.2;  //relativ zur Bildschirmgröße
-auto.style.bottom = `${window.innerHeight-straße.bottom-autoHeight}px`
-
-
-
-// console.log(straße.bottom); //10848.7998046875
-// console.log(window.innerHeight-straße.bottom-autoHeight); //-9957.7998046875
+//const autoHeight = auto.offsetHeight*0.2;  //relativ zur Bildschirmgröße
+//auto.style.bottom = `${straße.bottom-window.innerHeight}px`
+//auto.style.top = `${straße.bottom - window.innerHeight - autoHeight}px`;
+//>>> nicht notwendig, da ich das Auto in CSS relativ zur Bildschirmgröße platziere.
 
 //Autogröße an die Fensterbreite anpassen
-auto.style.width = `${stadt.offsetWidth*0.12}px`
+auto.style.width = `${stadt.offsetHeight*0.6}px`
 //straße.offsetWidth ist undefined
-
-//console.log("bis hier");
-
-
-
-
-
 
 
 //=== TEXTBOX.ANIMATION ==========================================
 //Größe der Textbox je nach Fenstergröße skalieren
 const box = document.querySelectorAll(".text");
-const boxWidth = straße.width * 0.25;
+const boxWidth = straße.width * 0.15;
+console.log(straße.width);
 //NUR Schriftgröße proportional zur Box skalieren
 //und nicht die Breite. Sie passt sich automatisch an den Inhalt an :)
 box.forEach(box => {
@@ -162,7 +160,7 @@ ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
   start: "left-=1500 left",
-  end: "left+=" + (container.scrollWidth * 0.01) + " left",
+  end: "left+=" + (container.scrollWidth * 0.02) + " left",
   onEnter: () => box1.innerHTML = "Willkommen im 20. Jahrhundert!<br>Ein Zeitalter voller Fortschritte<br>und Erfindungen, die das Leben der<br> Menschen nachhaltig verändert haben.",
   onEnterBack: () => box1.innerHTML = "Willkommen im 20. Jahrhundert!<br>Ein Zeitalter voller Fortschritte<br>und Erfindungen, die das Leben der<br> Menschen nachhaltig verändert haben.",
   markers: true
@@ -171,8 +169,8 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.009) + " left",
-  end: "left+=" + (container.scrollWidth * 0.2) + " left",
+  start: "left+=" + (container.scrollWidth * 0.019) + " left",
+  end: "left+=" + (container.scrollWidth * 0.3) + " left",
   onEnter: () => gsap.to (box1, {
     opacity:0
   }),
@@ -186,8 +184,8 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.21) + " left",
-  end: "left+=" + (container.scrollWidth * 0.4) + " left",
+  start: "left+=" + (container.scrollWidth * 0.25) + " left",
+  end: "left+=" + (container.scrollWidth * 0.41) + " left",
   onEnter: () => {box1.innerHTML = "Das Internet ist ein riesiges<br>Netzwerk aus Computern und zählt<br>zu den bedeutesten Erfindungen.", 
                  gsap.to(box1, {opacity:1})},
   onEnterBack: () => box1.innerHTML = "Das Internet ist ein riesiges<br>Netzwerk aus Computern und zählt<br>zu den bedeutesten Erfindungen.",
@@ -197,7 +195,7 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.41) + " left",
+  start: "left+=" + (container.scrollWidth * 0.42) + " left",
   end: "left+=" + (container.scrollWidth * 0.7) + " left",
   onEnter: () => box1.innerHTML = "Klicke hier, um die allererste<br>Webseite zu sehen.",
   onEnterBack: () => box1.innerHTML = "Klicke hier, um die allererste<br>Webseite zu sehen.",
@@ -207,11 +205,26 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.75) + " left",
-  end: "right right",
+  start: "left+=" + (container.scrollWidth * 0.65) + " left",
+  end: "left+=" + (container.scrollWidth * 0.75) + " left",
   onEnter: () => box1.innerHTML = "Und die technologische Entwicklung<br>ist noch lange nicht am Ende…",
   onEnterBack: () => box1.innerHTML = "Und die technologische Entwicklung<br>ist noch lange nicht am Ende…",
   markers: true
+});
+
+ScrollTrigger.create({
+  trigger: container,
+  containerAnimation: horizontalScrollTween,
+  start: "left+=" + (container.scrollWidth * 0.85) + " left",
+  end: "right right",
+  onEnter: () => gsap.to (box1, {
+    opacity:0
+  }),
+  onLeaveBack: () => gsap.to(box1, {
+    opacity:1
+  }),
+
+  markers: true,
 });
 
 
@@ -311,7 +324,7 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.2) + " left",
+  start: "left+=" + (container.scrollWidth * 0.25) + " left",
   end: "left+=" + (container.scrollWidth * 0.3) + " left",
   toggleActions: "play none none reverse",
   invalidateOnRefresh: true,
@@ -339,7 +352,7 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.4) + " left",
+  start: "left+=" + (container.scrollWidth * 0.42) + " left",
   end: "left+=" + (container.scrollWidth * 0.45) + " left",
   toggleActions: "play none none reverse",
   invalidateOnRefresh: true,
@@ -349,7 +362,7 @@ ScrollTrigger.create({
       opacity: 0
       },
       {
-      bottom: "53vh",
+      bottom: "63vh",
       opacity: 1,
       duration: 0.8,
       ease: "back.out(2)",
