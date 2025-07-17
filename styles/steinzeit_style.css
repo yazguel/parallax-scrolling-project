@@ -465,7 +465,7 @@
         line-height: 1.5;
         box-shadow: 8px 8px 0 #000;
         image-rendering: pixelated;
-        z-index: 14;
+        z-index: 8;
         margin-left: 100px;
         margin-top: -50px;
         position: absolute;
@@ -485,7 +485,7 @@
         line-height: 1.5;
         box-shadow: 8px 8px 0 #000;
         image-rendering: pixelated;
-        z-index: 9;
+        z-index: 8;
         margin-left: 100px;
         margin-top: -50px;
         position: absolute;
