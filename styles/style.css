@@ -78,7 +78,7 @@ body,html{
     background-image: url('../images/zwanzigstesJahrhundert/telefonicon.png'); /* Auto/Telefon/...? */
 }
 .timeline-item[data-index="6"] {
-    background-image: url('../images/ursprung/stone.png'); /* Computer? */
+    background-image: url('../images/heute/pc.png'); /* Computer? */
 }
 .timeline-item[data-index="7"] {
     background-image: url('../images/zukunft/zukunft_icon.png'); /* VR? */
