@@ -1,6 +1,6 @@
 //Falcos JS Abschnitt
-const totalVHh = 10000;
-const totalDurationh = 100; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
+const totalVHh = 11000;
+const totalDurationh = 110; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
 const vhToSech = totalDurationh / totalVHh;
 
 function getHeuteScrollAmount() {
@@ -9,6 +9,7 @@ function getHeuteScrollAmount() {
 }
 
 const settingsh = [
+  { selector: "#scrollh", speed: -1},
    {selector: "#city", speed: -1},
    {selector: "#office", speed: -1}
 ]
@@ -42,21 +43,49 @@ const tlToday = gsap.timeline({
     }
 })
 tlToday
-.to("#sb1Heute", {opacity: "1", duration: 800  * vhToSec}, 600 * vhToSec)
-.to("#cloud", { left: "80vw", duration: 5000  * vhToSec }, 750 * vhToSec)
-.to("#sb1Heute", {opacity: "0", duration: 800  * vhToSec}, 1450 * vhToSec)
-.to("#sb2Heute", {opacity: "1", duration: 800  * vhToSec}, 2500 * vhToSec)
-.to("#cloud2", { x: "100vw", duration: 5000  * vhToSec }, 1050 * vhToSec)
-.to("#sb2Heute", {opacity: "0", duration: 800  * vhToSec}, 3500 * vhToSec)
-.to("#sb3Heute", {opacity: "1", duration: 800  * vhToSec}, 4020 * vhToSec)
-.to("#cloud3", { x: "100vw", duration: 5000  * vhToSec }, 2010 * vhToSec)
-.to("#sb3Heute", {opacity: "0", duration: 800  * vhToSec}, 5020 * vhToSec)
-.to("#sb4Heute", {opacity: "1", duration: 800  * vhToSec}, 5800 * vhToSec)
-.to("#cloud4", { x: "100vw", duration: 5000  * vhToSec }, 3720 * vhToSec)
-.to("#sb4Heute", {opacity: "0", duration: 800  * vhToSec}, 6230 * vhToSec)
-.to("#sb5Heute", {opacity: "1", duration: 800  * vhToSec}, 6700 * vhToSec)
-.to("#cloud5", { x: "100vw", duration: 5000  * vhToSec }, 4350 * vhToSec)
-.to("#sb5Heute", {opacity: "0", duration: 800  * vhToSec}, 7300 * vhToSec)
-.to("#cloud6", { x: "100vw", duration: 5000  * vhToSec }, 4930 * vhToSec)
-.to("#cloud7", { x: "100vw", duration: 5000  * vhToSec }, 5480 * vhToSec)
-.to("#cloud8", { x: "100vw", duration: 5000  * vhToSec }, 5999 * vhToSec)
+.to("#office_f", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
+.to("#city_f", { opacity: 1, duration: 10 * vhToSech}, 0.0000000000000001 * vhToSech)
+.to("#cloud", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
+.to("#cloud1", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
+.to("#cloud2", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
+.to("#cloud3", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
+.to("#cloud4", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
+.to("#cloud5", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
+.to("#cloud6", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
+.to("#cloud7", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
+.to("#cloud8", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
+.to("#cloud", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
+.to("#cloud", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
+
+.to("#sb1Heute", {opacity: "1", duration: 800  * vhToSech}, 600 * vhToSech)
+.to("#cloud", { left: "80vw", duration: 5000  * vhToSech }, 750 * vhToSech)
+.to("#sb1Heute", {opacity: "0", duration: 800  * vhToSech}, 1450 * vhToSech)
+.to("#sb2Heute", {opacity: "1", duration: 800  * vhToSech}, 2500 * vhToSech)
+.to("#cloud2", { x: "100vw", duration: 5000  * vhToSech }, 1050 * vhToSech)
+.to("#sb2Heute", {opacity: "0", duration: 800  * vhToSech}, 3500 * vhToSech)
+.to("#sb3Heute", {opacity: "1", duration: 800  * vhToSech}, 4020 * vhToSech)
+.to("#cloud3", { x: "100vw", duration: 5000  * vhToSech }, 2010 * vhToSech)
+.to("#sb3Heute", {opacity: "0", duration: 800  * vhToSech}, 5020 * vhToSech)
+.to("#sb4Heute", {opacity: "1", duration: 800  * vhToSech}, 5800 * vhToSech)
+.to("#cloud4", { x: "100vw", duration: 5000  * vhToSech }, 3720 * vhToSech)
+.to("#sb4Heute", {opacity: "0", duration: 800  * vhToSech}, 6230 * vhToSech)
+.to("#sb5Heute", {opacity: "1", duration: 800  * vhToSech}, 6700 * vhToSech)
+.to("#cloud5", { x: "100vw", duration: 5000  * vhToSech }, 4350 * vhToSech)
+.to("#sb5Heute", {opacity: "0", duration: 800  * vhToSech}, 7300 * vhToSech)
+.to("#cloud6", { x: "100vw", duration: 5000  * vhToSech }, 4930 * vhToSech)
+.to("#cloud7", { x: "100vw", duration: 5000  * vhToSech }, 5480 * vhToSech)
+.to("#cloud8", { x: "100vw", duration: 5000  * vhToSech }, 5999 * vhToSech)
+
+.to("#office_f", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
+.to("#city_f", { opacity: 0, duration: 10 * vhToSech}, 11000 * vhToSech)
+.to("#cloud", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
+.to("#cloud1", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
+.to("#cloud2", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
+.to("#cloud3", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
+.to("#cloud4", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
+.to("#cloud5", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
+.to("#cloud6", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
+.to("#cloud7", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
+.to("#cloud8", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
+.to("#cloud", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
+.to("#cloud", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
