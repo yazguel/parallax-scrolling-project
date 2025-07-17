@@ -250,6 +250,7 @@
     height: 6vh;
     width: 22vh;
     z-index: 11;
+    cursor: pointer;
 }
 
 
