@@ -52,6 +52,7 @@
 // ScrollTrigger für Timeline
 // ==============================
 
+// Alle Abschnitte (vertikal & horizontal) in Reihenfolge
 const sections = [
     document.querySelector(".zoom-section"), 
     ...document.querySelectorAll(".horizontal-slide")
@@ -60,16 +61,16 @@ const sections = [
 // Setzt den active-State beim Scrollen
 sections.forEach((section, i) => {
     if (i === 0) {
-        // zoom-section bleibt so
+        // vertikaler Teil (ursprung)
         ScrollTrigger.create({
             trigger: section,
-            start: "top top",
+            start: "top center",
             end: "bottom center",
             onEnter: () => setActive(i),
             onEnterBack: () => setActive(i)
         });
     } else {
-        // alle horizontalen Slides inkl. Index 1 bekommen containerAnimation
+        // horizontale Slides
         ScrollTrigger.create({
             trigger: section,
             containerAnimation: horizontalScrollTween,
@@ -80,6 +81,8 @@ sections.forEach((section, i) => {
         });
     }
 });
+
+// Hilfsfunktion zum Active setzen
 function setActive(index) {
     timelineItems.forEach((item, idx) => {
         item.classList.toggle('active', idx === index);
@@ -87,7 +90,7 @@ function setActive(index) {
 }
 
 // ==============================
-// Timeline-Klick-Scrolling
+// Timeline-Scroll bei Klick
 // ==============================
 
 timelineItems.forEach(item => {
@@ -95,6 +98,7 @@ timelineItems.forEach(item => {
         const index = parseInt(item.dataset.index);
 
         if (index === 0) {
+            // Ursprung (vertikal)
             gsap.to(window, {
                 scrollTo: {
                     y: sections[0].offsetTop
@@ -102,40 +106,36 @@ timelineItems.forEach(item => {
                 duration: 1,
                 ease: "power2.inOut"
             });
-            return;
-        }
-
-        const panel = sections[index];
-        const totalScrollableWidth = horizontalSection.scrollWidth - window.innerWidth;
-
-        let scrollRatio;
-
-        if (index === 1) {
-            scrollRatio = 0.0001; // Mini-Offset, damit ScrollTrigger anspringt
         } else {
-            const targetX = panel.offsetLeft;
-            scrollRatio = targetX / totalScrollableWidth;
-        }
+            // Horizontal
+            const panel = sections[index];
+            let scrollRatio;
 
-        const scrollStart = horizontalScrollTween.scrollTrigger.start;
-        const scrollEnd = horizontalScrollTween.scrollTrigger.end;
-        const scrollRange = scrollEnd - scrollStart;
-        const targetScrollY = scrollStart + scrollRange * scrollRatio;
-
-        gsap.to(window, {
-            scrollTo: {
-                y: targetScrollY,
-                autoKill: false
-            },
-            duration: 1,
-            ease: "power2.inOut",
-            onComplete: () => {
-                setActive(index); // Optional: Active manuell setzen zur Sicherheit
+            if (index === 1) {
+                scrollRatio = 0;
+            } else {
+                const targetX = panel.offsetLeft;
+                const totalScrollableWidth = horizontalSection.scrollWidth - window.innerWidth;
+                scrollRatio = targetX / totalScrollableWidth;
             }
-        });
+
+            // WICHTIG: hole die aktuellen ScrollTrigger-Bereiche!
+            const scrollStart = horizontalScrollTween.scrollTrigger.start;
+            const scrollEnd = horizontalScrollTween.scrollTrigger.end;
+            const scrollRange = scrollEnd - scrollStart;
+            const targetScrollY = scrollStart + scrollRange * scrollRatio;
+
+            gsap.to(window, {
+                scrollTo: {
+                    y: targetScrollY,
+                    autoKill: false
+                },
+                duration: 1,
+                ease: "power2.inOut"
+            });
+        }
     });
 });
-
 
 
 
@@ -201,20 +201,18 @@ timelineItems.forEach(item => {
 
     // timeline zurücksetzen, wenn man nach oben scrollt
     ScrollTrigger.create({
-    trigger: horizontalWrapper,
-    start: "top top",
-    onEnter: () => {
-        if (horizontalScrollTween.progress() < 0.01) {
-            horizontalScrollTween.invalidate().progress(0);
+        trigger: horizontalWrapper,
+        start: "top top",
+        onEnter: () => {
+            if (horizontalScrollTween.progress() < 0.01) {
+                horizontalScrollTween.invalidate().progress(0);
+            }
+        },
+        onLeaveBack: () => {
+            timelineItems.forEach(btn => btn.classList.remove("active"));
         }
-<<<<<<< HEAD
-    },
-    onLeaveBack: () => {
-        setActive(0); // ← Ursprung wieder aktiv setzen
-    }
-});
-=======
     });
+
 
      ScrollTrigger.create({
     trigger: "#steinzeit",
@@ -327,4 +325,4 @@ timelineItems.forEach(item => {
       );
     }
   });
->>>>>>> 08aedfbfaba90d4133834494116428cd67658998
+
