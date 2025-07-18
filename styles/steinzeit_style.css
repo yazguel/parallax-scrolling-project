@@ -113,7 +113,7 @@
     margin-left: 100px;
     margin-top: -50px;
     position: absolute;
-    left: 1600px;
+    left: 1200px;
 
 }
 
@@ -128,7 +128,7 @@
     pointer-events: none;
     z-index: 10;
 }
-@media screen and (max-width: 1230px) {
+@media screen and (min-width: 1300px) and (max-width: 1999px) {
     /* -----------------------------------Steinzeit----------------------------- */
     .runner {
         position: absolute;
@@ -255,12 +255,12 @@
 
 
 
-@media screen and (max-width: 2560px) {
+@media screen and (min-width: 2000px) and (max-width: 4639px) {
     /* -----------------------------------Steinzeit----------------------------- */
     .runner {
         position: absolute;
         bottom: -1%;
-        left: -10%;
+        left: -5%;
         width: 600px;
         height: 600px;
         background: url('../images/steinzeit/figur1.gif') no-repeat center/contain;
@@ -383,7 +383,7 @@
 
 
 
-@media screen and (max-width: 3640px) {
+@media screen and (min-width: 4640px) {
     /* -----------------------------------Steinzeit----------------------------- */
     .runner {
         position: absolute;

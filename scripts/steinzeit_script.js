@@ -14,7 +14,7 @@ ScrollTrigger.matchMedia({
      *
      *****************************************************/
 
-    "(max-width: 1230px)": () => {
+    "(min-width:1300px) and (max-width:1999px)": () => {
 
 
 //Parallax Layer
@@ -175,7 +175,7 @@ ScrollTrigger.matchMedia({
             toggleActions: 'play none none reverse',
             invalidateOnRefresh:true,
             markers: {
-                startColor:  "#edf2ff",  // Farbe für "start"-Label (oben/links)
+                startColor:  "#3fb1b1",  // Farbe für "start"-Label (oben/links)
                 endColor:    "#887a7a", // Farbe für "end"-Label (unten/rechts)
                 fontSize:    "14px",     // Schriftgröße der Marker-Labels
                 indent:      20,         // Abstand vom linken Rand der Seite
@@ -219,7 +219,7 @@ ScrollTrigger.matchMedia({
      *   Trigger je nach Bildschirmgröße oder Auflösung.
      *
      *****************************************************/
-    "(min-width: 2000px)": () => {
+    "(min-width:2000px) and (max-width:3639px)": () => {
         //Parallax Layer
         const layer = document.querySelector('#steinzeit .STP-layer');
 
@@ -352,7 +352,7 @@ ScrollTrigger.matchMedia({
         });
     },
 
-    "(max-width: 3640px)": () => {
+    "(min-width: 4640px)": () => {
 
 
 //Parallax Layer
@@ -540,9 +540,11 @@ ScrollTrigger.matchMedia({
             })
         });
 
-    },
+    }
 
 
 
 });
+
+
 //---------------------------Steinzeit ende ------------------------------
