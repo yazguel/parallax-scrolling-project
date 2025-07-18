@@ -81,11 +81,11 @@ gsap.to(lok, {
 
   //Schalterbutton Lok
   // Bilder für die Lok-Ansichten vorladen
-  const preloadAussen = new Image();
-  preloadAussen.src = "/images/industrialisierung/Lok_spriteSheet64_aussen.png";
+  //const preloadAussen = new Image();
+  //preloadAussen.src = "/images/industrialisierung/Lok_spriteSheet64_aussen.png";
 
-  const preloadInnen = new Image();
-  preloadInnen.src = "/images/industrialisierung/Lok_spriteSheet64_innen.png";
+  //const preloadInnen = new Image();
+  //preloadInnen.src = "/images/industrialisierung/Lok_spriteSheet64_innen.png";
 
   
   const button = document.getElementById("toggleButton");
@@ -95,10 +95,10 @@ gsap.to(lok, {
   const currentSrc = lokImage.getAttribute("src");
 
   if (currentSrc.includes("aussen")) {
-    lokImage.setAttribute("src", "/images/industrialisierung/Lok_spriteSheet64_innen.png");
+    lokImage.setAttribute("src", "/images/industrialisierung/Lok_gif_innen_klein_test.png");
     button.innerHTML = "Außenansicht<br>Lok";
   } else {
-    lokImage.setAttribute("src", "/images/industrialisierung/Lok_spriteSheet64_aussen.png");
+    lokImage.setAttribute("src", "/images/industrialisierung/Lok_gif_aussen_klein_test.png");
     button.innerHTML = "Innenansicht<br>Dampfmaschine";
   }
 }
