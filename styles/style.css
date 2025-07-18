@@ -263,37 +263,44 @@ body,html{
     width: auto;
     transform: translateX(+50%);
     z-index: 500000;
+    pointer-events: none;
 }
 
 #uhr1 {
     left: 600vh;
     opacity: 0;
+    pointer-events: none;
 }
 
 #uhr2 {
     left: 600vh;
     transform: translateX(200vw);
+    pointer-events: none;
 }
 
 #uhr3 {
     left: 600vh;
     transform: translateX(1000vw);
+    pointer-events: none;
 }
 
 #uhr4 {
     left: 600vh;
     transform: translateX(1800vw);
+    pointer-events: none;
 }
 
 #uhr5 {
     left: 600vh;
     transform: translateX(2100vw);
     z-index: 40000;
+    pointer-events: none;
 }
 
 #uhr6 {
     left: 600vh;
     transform: translateX(2800vw);
     z-index: 40000;
+    pointer-events: none;
 }
 

@@ -2,6 +2,7 @@
 const stadt = document.querySelector(".stadt");
 const skyline = document.querySelector(".skyline");
 const container = document.querySelector("#zwanzigstes_jahrhundert");
+const popup = document.querySelector("#openPopup");
 
 //=== Bildbreite setzen ==========================================
 function getImageWidth() {
@@ -32,17 +33,17 @@ function getCityScrollAmount() {
 
 //Array mit selector-Elementen, die jeweils eine eigene Geschwindigkeit haben
 const zwanzigstes_Jhr_settings = [
-  {selector: ".z1", speed: 0.02 }, //vgl Verschiebung um -10%
-  {selector: ".z2", speed: 0.07 },
-  {selector: ".z3", speed: 1.01 },
-  {selector: ".z4", speed: 1.05 },
+  {selector: ".z1", speed: 0.07 }, //vgl Verschiebung um -10%
+  {selector: ".z2", speed: 0.2 },
+  {selector: ".z3", speed: 0.7 },
+  {selector: ".z4", speed: 0.9 },
 ];
 
 // const zwanzigstes_Jhr_settings = [
-//   {selector: ".z1", speed: 0 }, //vgl Verschiebung um -10%
-//   {selector: ".z2", speed: 0.1 },
-//   {selector: ".z3", speed: 0.2 },
-//   {selector: ".z4", speed: 0.3 },
+//   {selector: ".z1", speed: 0.01 }, //vgl Verschiebung um -10%
+//   {selector: ".z2", speed: 0.07 },
+//   {selector: ".z3", speed: 0.25 },
+//   {selector: ".z4", speed: 0.55 },
 // ];
 
 //Für jedes Selector-Element mache gsap.to(...)
