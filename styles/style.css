@@ -263,44 +263,41 @@ body,html{
     width: auto;
     transform: translateX(+50%);
     z-index: 500000;
-    pointer-events: none;
 }
 
 #uhr1 {
     left: 600vh;
     opacity: 0;
-    pointer-events: none;
 }
 
 #uhr2 {
     left: 600vh;
     transform: translateX(200vw);
-    pointer-events: none;
 }
 
 #uhr3 {
     left: 600vh;
-    transform: translateX(1000vw);
-    pointer-events: none;
+    transform: translateX(776vw);
+    /*transform: translateX(1000vw);*/
 }
 
 #uhr4 {
     left: 600vh;
-    transform: translateX(1800vw);
-    pointer-events: none;
+    /*transform: translateX(1800vw);*/
+    transform: translateX(1576vw);
 }
 
 #uhr5 {
     left: 600vh;
-    transform: translateX(2100vw);
+    transform: translateX(1876vw);
+    /*transform: translateX(2100vw);*/
     z-index: 40000;
-    pointer-events: none;
 }
 
 #uhr6 {
     left: 600vh;
-    transform: translateX(2800vw);
+    transform: translateX(2000vw); /*hier nochmal an die neuen VW-Werte angepasst. Bei Änderungen ggf hier ändern.*/
+    /*transform: translateX(2800vw);*/
     z-index: 40000;
-    pointer-events: none;
 }
 

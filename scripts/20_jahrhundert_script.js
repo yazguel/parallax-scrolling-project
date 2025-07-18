@@ -161,7 +161,7 @@ ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
   start: "left-=1500 left",
-  end: "left+=" + (container.scrollWidth * 0.02) + " left",
+  end: "left+=" + (container.scrollWidth * 0.85) + " left",
   onEnter: () => box1.innerHTML = "Willkommen im 20. Jahrhundert!<br>Ein Zeitalter voller Fortschritte<br>und Erfindungen, die das Leben der<br> Menschen nachhaltig verändert haben.",
   onEnterBack: () => box1.innerHTML = "Willkommen im 20. Jahrhundert!<br>Ein Zeitalter voller Fortschritte<br>und Erfindungen, die das Leben der<br> Menschen nachhaltig verändert haben.",
   markers: true
@@ -170,8 +170,8 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.019) + " left",
-  end: "left+=" + (container.scrollWidth * 0.3) + " left",
+  start: "left+=" + (container.scrollWidth * 0.084) + " left",
+  end: "left+=" + (container.scrollWidth * 0.1) + " left",
   onEnter: () => gsap.to (box1, {
     opacity:0
   }),
@@ -234,8 +234,8 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.024) + " left",
-  end: "left+=" + (container.scrollWidth * 0.1) + " left",
+  start: "left+=" + (container.scrollWidth * 0.094) + " left",
+  end: "left+=" + (container.scrollWidth * 1) + " left",
   toggleActions: "play none none reverse",
   invalidateOnRefresh: true,
   onEnter: () => gsap.fromTo(".box2",
@@ -265,8 +265,8 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.026) + " left",
-  end: "left+=" + (container.scrollWidth * 0.1) + " left",
+  start: "left+=" + (container.scrollWidth * 0.096) + " left",
+  end: "left+=" + (container.scrollWidth * 1) + " left",
   toggleActions: "play none none reverse",
   invalidateOnRefresh: true,
   onEnter: () => gsap.fromTo(".box3",
@@ -295,8 +295,8 @@ ScrollTrigger.create({
 ScrollTrigger.create({
   trigger: container,
   containerAnimation: horizontalScrollTween,
-  start: "left+=" + (container.scrollWidth * 0.028) + " left",
-  end: "left+=" + (container.scrollWidth * 0.1) + " left",
+  start: "left+=" + (container.scrollWidth * 0.098) + " left",
+  end: "left+=" + (container.scrollWidth * 1) + " left",
   toggleActions: "play none none reverse",
   invalidateOnRefresh: true,
   onEnter: () => gsap.fromTo(".box4",
