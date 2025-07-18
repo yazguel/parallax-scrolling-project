@@ -1,6 +1,6 @@
 #mittelalter {
     position: relative;
-    width: 800vw;
+    width: 576vw;
     height: 100%;
     border: none;
     overflow: hidden;
@@ -26,38 +26,32 @@
 }
 
 #markt {
-    background-image: url("../images/mittelalter/mittelaltermark_pixelart_final.png");
-    background-repeat: no-repeat;
-    background-position: left bottom;
-    background-size: 13% 100%;
-    border: none;
-    z-index: 2;
-    right: 10px;
-    width: 800vw;
+    position:absolute;
+    height: 100%;
+    width: 100vw;
+    overflow: hidden;
+    z-index:2;
 }
 
 
 #presse {
-    background-image: url("../images/mittelalter/Holz-Druckpresse\ im\ Retro-Stil.png");
-     background-repeat: no-repeat;
-    background-position: left bottom;
-    background-size: auto 50%;
-    border: none;
-    z-index: 9;
-    left: 300px;
-    width: 780vw;
+    position:absolute;
+    height: 100%;
+    width: 75vw;
+    overflow: hidden;
+    z-index:9;
+    left: 450px;
+    top: 430px;
 }
 
 #mönch {
-    background-image: url("../images/mittelalter/mönch.png");
-    background-repeat: no-repeat;
-    background-position: left bottom;
-    background-size: auto 60%;
-    border: none;
-    top: 28px;
-    z-index: 8;
-    left: 600px;
-    width: 751vw;
+    position:absolute;
+    height: 100%;
+    width: 75vw;
+    overflow: hidden;
+    z-index:8;
+    left: 700px;
+    top: 400px;
 }
 
 #charecter {
@@ -157,8 +151,8 @@
 /*sprechbalse*/
 .pixel-sprechblase_m {
   position: fixed;
-  left: 720px;
-  bottom: 44%;
+  left: 900px;
+  bottom: 46%;
   background: #ffffff;
   border: 4px solid #000000;
   padding: 20px 15px;
@@ -211,14 +205,14 @@
 /*sprechbalse*/
 .pixel-sprechblase_c {
   position: fixed;
-  bottom: 43%;
+  bottom: 46%;
   background: #ffffff;
   border: 4px solid #000000;
   padding: 20px 15px;
   font-family: 'Press Start 2P', monospace;
   font-size: 12px;
   color: #000;
-  max-width: 300px;
+  max-width: 500px;
   image-rendering: pixelated;
   box-shadow: 5px 5px 0px #000000;
   z-index: 99;
@@ -264,7 +258,7 @@
 
 .pixel-sprechblase {
   position: absolute;
-  left: 23%;
+  left: 100px;
   bottom: 65%;
   background: #ffffff;
   border: 4px solid #000000;
@@ -296,19 +290,19 @@
 #sb2m{
     opacity: 0;
     width: 180px;
-    left: 150px;
+    left: 250px;
 }
 #sb3m{
     opacity: 0;
 }
 #sb4m{
     opacity: 0;
-    left: 150px;
+    left: 250px;
     width: 180px;
 }
 #sb5m{
     opacity: 0;
-    left: 150px;
+    left: 250px;
 }
 #sb6m{
     opacity: 0;
@@ -316,5 +310,15 @@
 #sb7m{
   opacity: 0;
   width: 300px;
-  left: 150px;
+  left: 250px;
+}
+#markt2{
+  height: 100%;
+  width: 100vw;
+}
+#mönch2{
+  height: 60%;
+}
+#Druckerpresse{
+  height: 50%;
 }
