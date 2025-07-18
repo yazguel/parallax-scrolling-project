@@ -126,78 +126,19 @@ timelineItems.forEach(item => {
             const targetScrollY = scrollStart + scrollRange * scrollRatio;
 
             gsap.to(window, {
-                scrollTo: {
-                    y: targetScrollY,
-                    autoKill: false
-                },
-                duration: 1,
-                ease: "power2.inOut"
-            });
+            scrollTo: {
+                y: targetScrollY,
+                autoKill: false
+            },
+            duration: 1,
+            ease: "power2.inOut",
+            onComplete: () => {
+                setActive(index); // ← das ist wichtig!
+            }
+        });
         }
     });
 });
-
-
-
-    // bei klick auf timelinepunkte zur passenden epoche scrollen
-    // timelineItems.forEach(item => {
-    //     item.addEventListener("click", () => {
-    //         const index = parseInt(item.dataset.index);
-    //         if (index === 0) {
-    //             gsap.to(window, {
-    //                 scrollTo: {
-    //                     y: document.querySelector(".zoom-section").offsetTop
-    //                 },
-    //                 duration: 1,
-    //                 ease: "power2.inOut"
-    //             });
-    //             return;
-    //         }
-
-    //         const panelIndex = index - 1;
-    //         const targetX = panelIndex * panelWidth;
-    //         const scrollStart = horizontalScrollTween.scrollTrigger.start;
-    //         const scrollEnd = horizontalScrollTween.scrollTrigger.end;
-    //         const scrollRange = scrollEnd - scrollStart;
-    //         const totalScrollableWidth = horizontalSection.scrollWidth - panelWidth;
-    //         const scrollRatio = targetX / totalScrollableWidth;
-    //         const targetScrollY = scrollStart + scrollRange * scrollRatio;
-
-    //         gsap.to(window, {
-    //             scrollTo: {
-    //                 y: targetScrollY,
-    //                 autoKill: false
-    //             },
-    //             duration: 0.5
-    //         });
-    //     });
-    // });
-
-    // // nach dem zoom automatisch zur ersten epoche scrollen
-    // ScrollTrigger.create({
-    //     trigger: ".zoom-section",
-    //     start: "bottom bottom",
-    //     once: true,
-    //     onEnter: () => {
-    //         const panelIndex = 0;
-    //         const targetX = panelIndex * panelWidth;
-    //         const scrollStart = horizontalScrollTween.scrollTrigger.start;
-    //         const scrollEnd = horizontalScrollTween.scrollTrigger.end;
-    //         const scrollRange = scrollEnd - scrollStart;
-    //         const totalScrollableWidth = horizontalSection.scrollWidth - panelWidth;
-    //         const scrollRatio = targetX / totalScrollableWidth;
-    //         const targetScrollY = scrollStart + scrollRange * scrollRatio;
-
-    //         gsap.to(window, {
-    //             scrollTo: {
-    //                 y: targetScrollY,
-    //                 autoKill: false
-    //             },
-    //             duration: 1,
-    //             ease: "power2.inOut"
-    //         });
-    //     }
-    // });
 
     // timeline zurücksetzen, wenn man nach oben scrollt
     ScrollTrigger.create({
@@ -214,6 +155,7 @@ timelineItems.forEach(item => {
     });
 
 
+    // UHR
      ScrollTrigger.create({
     trigger: "#steinzeit",
     start: "right right",
