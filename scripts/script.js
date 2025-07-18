@@ -212,3 +212,115 @@ timelineItems.forEach(item => {
             timelineItems.forEach(btn => btn.classList.remove("active"));
         }
     });
+
+     ScrollTrigger.create({
+    trigger: "#steinzeit",
+    start: "right right",
+    end: "right left",
+    containerAnimation: horizontalScrollTween,
+    markers: true,
+    onEnter: () => {
+      gsap.to("#uhr1",  
+        { opacity: 1, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onLeave: () => {
+      gsap.to("#uhr1", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onEnterBack: () => {
+      gsap.to("#uhr1", 
+        { opacity: 1, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onLeaveBack: () => {
+      gsap.to("#uhr1", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    }
+  });
+
+  ScrollTrigger.create({
+    trigger: "#antike",
+    start: "right right",
+    end: "right left",
+    containerAnimation: horizontalScrollTween,
+    markers: true,
+    onEnter: () => {
+      gsap.to("#uhr2",  
+        { opacity: 1, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onLeave: () => {
+      gsap.to("#uhr2", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onEnterBack: () => {
+      gsap.to("#uhr2", 
+        { opacity: 1, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onLeaveBack: () => {
+      gsap.to("#uhr2", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    }
+  });
+
+   ScrollTrigger.create({
+    trigger: "#mittelalter",
+    start: "right right",
+    end: "right left",
+    containerAnimation: horizontalScrollTween,
+    markers: true,
+    onEnter: () => {
+      gsap.to("#uhr3",  
+        { opacity: 1, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onLeave: () => {
+      gsap.to("#uhr3", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onEnterBack: () => {
+      gsap.to("#uhr3", 
+        { opacity: 1, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onLeaveBack: () => {
+      gsap.to("#uhr3", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    }
+  });
+
+  ScrollTrigger.create({
+    trigger: "#industrialisierung",
+    start: "right right",
+    end: "right left",
+    containerAnimation: horizontalScrollTween,
+    markers: true,
+    onEnter: () => {
+      gsap.to("#uhr4",  
+        { opacity: 1, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onLeave: () => {
+      gsap.to("#uhr4", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onEnterBack: () => {
+      gsap.to("#uhr4", 
+        { opacity: 1, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onLeaveBack: () => {
+      gsap.to("#uhr4", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    }
+  });

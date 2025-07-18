@@ -12,6 +12,7 @@
     height: 100%;
     border: none;
     overflow: hidden;
+    pointer-events: none;
     
 }
 #scroll{
@@ -22,6 +23,7 @@
     border: none;
     z-index: -6;
     width: 990vw;
+    pointer-events: none;
 }
 #hg {
     background-image: url("../images/zukunft/hg.png");
@@ -30,7 +32,7 @@
     background-size: 100vw 100vh;
     border: none;
     z-index: 1;
-    
+    pointer-events: none;
     
 }
 #hg_f {
@@ -47,6 +49,7 @@
     top: 0;
     left: 0;
     border: none;
+    pointer-events: none;
 }
 
 #hge2 {
@@ -62,6 +65,7 @@
     z-index: 2;
     position: fixed;
     opacity:0;
+    pointer-events: none;
 }
 #hge3 {
     top: 0;
@@ -76,6 +80,7 @@
     z-index: 4;
     position: fixed;
     opacity:0;
+    pointer-events: none;
 }
 #hg2 {
     top: 0;
@@ -90,6 +95,7 @@
     z-index: 7;
     opacity: 0;
     position: fixed;
+    pointer-events: none;
 }
 
 #auto {
@@ -104,6 +110,7 @@
     left: 86.2vw; 
     bottom: 48vh;
     opacity: 0;
+    pointer-events: none;
 }
 #auto8 {
     width: 8vw;
@@ -117,6 +124,7 @@
     left: 86.2vw; 
     bottom: 48vh;
     opacity: 0;
+    pointer-events: none;
 }
 #auto9 {
     width: 8vw;
@@ -130,6 +138,7 @@
     left: 86.2vw; 
     bottom: 48vh;
     opacity: 0;
+    pointer-events: none;
 }
 #auto2 {
     width: 2vw;
@@ -143,6 +152,7 @@
     right: 87.5vw; 
     bottom: 68vh;
     opacity: 0;
+    pointer-events: none;
 }
 #auto6 {
     width: 2vw;
@@ -156,6 +166,7 @@
     right: 87.5vw; 
     bottom: 68vh;
     opacity: 0;
+    pointer-events: none;
 }
 #auto7 {
     width: 2vw;
@@ -169,6 +180,7 @@
     right: 87.5vw; 
     bottom: 68vh;
     opacity: 0;
+    pointer-events: none;
 }
 #auto3 {
     width: 2vw;
@@ -182,6 +194,7 @@
     left: 86.2vw; 
     bottom: 45vh;
     opacity: 0;
+    pointer-events: none;
 }
 #auto4 {
     width: 2vw;
@@ -195,6 +208,7 @@
     left: 86.2vw; 
     bottom: 45vh;
     opacity: 0;
+    pointer-events: none;
 }
 #auto5 {
     width: 2vw;
@@ -208,6 +222,7 @@
     left: 86.2vw; 
     bottom: 45vh;
     opacity: 0;
+    pointer-events: none;
 }
 #vg {
     background-image: url("../images/zukunft/zimmer.png");
@@ -216,7 +231,7 @@
     background-position: left bottom;
     background-size: 100vw 100vh;
     border: none;
-
+pointer-events: none;
    
 }
 #vg_f {
@@ -233,6 +248,7 @@
     top: 0;
     left: 0;
     border: none;
+    pointer-events: none;
    
 }
 #uni {
@@ -248,6 +264,7 @@
     z-index: 9;
     opacity: 0;
     position: fixed;
+    pointer-events: none;
 }
 #typ {
     height: 60vh;
@@ -261,6 +278,7 @@
     right: 60vw; 
     top: 38vh; 
     opacity: 0;
+    pointer-events: none;
 }
 #romZ {
      width: 38vw;
@@ -274,6 +292,7 @@
     right: 13vw; 
     top: 31vh;
     opacity: 0;
+    pointer-events: none;
 }
 #steinzeitZ{
      width: 24vw;
@@ -288,6 +307,7 @@
     right: -6vw; 
     top: 50vh;
     opacity: 0;
+    pointer-events: none;
 }
 #mittelalterZ{
       width: 43vw;
@@ -302,6 +322,7 @@
     right: 23.5vw; 
     top: 28vh;
     opacity: 0;
+    pointer-events: none;
 }
 #nycZ{
       width: 30vw;
@@ -316,6 +337,7 @@
     right: 55.5vw; 
     top: 42.2vh;
     opacity: 0;
+    pointer-events: none;
 }
 #infoZ{
       width: 24vw;
@@ -330,6 +352,7 @@
     right: 42vw; 
     top: 37.5vh;
     opacity: 0;
+    pointer-events: none;
 }
 #zugeZ{
       width: 13.5vw;
@@ -344,6 +367,7 @@
     right: 56vw; 
     top: 57vh;
     opacity: 0;
+    pointer-events: none;
 }
 #ursprungZ{
       width: 30vw;
@@ -358,6 +382,7 @@
     right: 4vw; 
     top: 54vh;
     opacity: 0;
+    pointer-events: none;
 }
 #stuhl {
     top: 0;
@@ -372,6 +397,7 @@
     z-index: 590;
     opacity: 0;
     position: fixed;
+    pointer-events: none;
 }
 #stuhl2 {
     top: 0;
@@ -386,6 +412,7 @@
     z-index: 507;
     opacity: 0;
     position: fixed;
+    pointer-events: none;
 }
 #stuhl3 {
     top: 0;
@@ -400,6 +427,7 @@
     z-index: 508;
     opacity: 0;
     position: fixed;
+    pointer-events: none;
 }
 #stuhl4 {
     top: 0;
@@ -414,30 +442,37 @@
     z-index: 590;
     opacity: 0;
     position: fixed;
+    pointer-events: none;
 }
 #sb1z{
     opacity: 0;
     position: fixed;
+    pointer-events: none;
 }
 #sb2z{
     opacity: 0;
     position: fixed;
+    pointer-events: none;
 }
 #sb3z{
     opacity: 0;
     position: fixed;
+    pointer-events: none;
 }
 #sb4z{
     opacity: 0;
     position: fixed;
+    pointer-events: none;
 }
 #sb5z{
     opacity: 0;
     position: fixed;
+    pointer-events: none;
 }
 #sb6z{
     opacity: 0;
     position: fixed;
+    pointer-events: none;
 }
 
 .namensschild{
@@ -453,6 +488,7 @@
   max-width: 300px;
   image-rendering: pixelated;
   z-index: 502;
+  pointer-events: none;
 }
 .namensschild::after {
   content: "";
@@ -465,44 +501,53 @@
   border-right: 15px solid transparent;
   border-top: 20px solid #ffffff;
   z-index: 3;
+  pointer-events: none;
 }
 #lasse{
     left: 12.5%;
   bottom: 51.5%;
   opacity: 0;
+  pointer-events: none;
 }
 #yazguel{
     left: 64.5%;
   bottom: 57.5%;
   opacity: 0;
+  pointer-events: none;
 }
 #samedcan{
     left: 89.5%;
   bottom: 50.5%;
   opacity: 0;
+  pointer-events: none;
 }
 #nils{
     left: 51%;
   bottom: 53.5%;
   opacity: 0;
+  pointer-events: none;
 }
 #maria{
     left: 25.5%;
   bottom: 57%;
   opacity: 0;
+  pointer-events: none;
 }
 #falco{
     left: 41%;
   bottom: 60%;
   opacity: 0;
+  pointer-events: none;
 }
 #emma{
     left: 33.5%;
   bottom: 45%;
   opacity: 0;
+  pointer-events: none;
 }
 #adelia{
     left: 76%;
   bottom: 45.5%;
   opacity: 0;
+  pointer-events: none;
 }

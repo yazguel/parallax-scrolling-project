@@ -96,6 +96,9 @@ gsap.to(button, {
         markers: true
     }
   });
+  document.addEventListener("click", e => {
+  console.log("Klick erkannt auf:", e.target);
+});
 
   //Sprechblasen
 
