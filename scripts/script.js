@@ -104,41 +104,44 @@ timelineItems.forEach(item => {
                     y: sections[0].offsetTop
                 },
                 duration: 1,
-                ease: "power2.inOut"
+                ease: "power2.inOut",
+                onComplete: () => {
+                    setActive(index); // ← manuell setzen
+                }
             });
         } else {
-            // Horizontal
+            // Horizontal scrollen
             const panel = sections[index];
-            let scrollRatio;
+            const targetX = panel.offsetLeft;
+            const totalScrollableWidth = horizontalSection.scrollWidth - window.innerWidth;
 
+            let scrollRatio = targetX / totalScrollableWidth;
+
+            // Sicherheit: bei Steinzeit (erste Slide nach zoom) → min. offset
             if (index === 1) {
-                scrollRatio = 0;
-            } else {
-                const targetX = panel.offsetLeft;
-                const totalScrollableWidth = horizontalSection.scrollWidth - window.innerWidth;
-                scrollRatio = targetX / totalScrollableWidth;
+                scrollRatio = 0.0001; // minimaler Offset, um Trigger auszulösen
             }
 
-            // WICHTIG: hole die aktuellen ScrollTrigger-Bereiche!
             const scrollStart = horizontalScrollTween.scrollTrigger.start;
             const scrollEnd = horizontalScrollTween.scrollTrigger.end;
             const scrollRange = scrollEnd - scrollStart;
             const targetScrollY = scrollStart + scrollRange * scrollRatio;
 
             gsap.to(window, {
-            scrollTo: {
-                y: targetScrollY,
-                autoKill: false
-            },
-            duration: 1,
-            ease: "power2.inOut",
-            onComplete: () => {
-                setActive(index); // ← das ist wichtig!
-            }
-        });
+                scrollTo: {
+                    y: targetScrollY,
+                    autoKill: false
+                },
+                duration: 1,
+                ease: "power2.inOut",
+                onComplete: () => {
+                    setActive(index); // ← manuell aktiv setzen
+                }
+            });
         }
     });
 });
+
 
     // timeline zurücksetzen, wenn man nach oben scrollt
     ScrollTrigger.create({
