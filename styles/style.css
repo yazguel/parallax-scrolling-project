@@ -99,7 +99,8 @@ body,html{
     left: 50%;
     transform: translateX(-50%);
     font-size: 0.7rem;
-    white-space: nowrap;
+    white-space: normal;           /* erlaubt Umbruch */
+    word-break: break-word;
     color: rgba(255, 255, 255, 0.51);
     pointer-events: none;
     text-align: center;
