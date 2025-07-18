@@ -120,7 +120,7 @@ if (antikePanel) {
                 opacity: 0,
                 duration: 0.4,
                 ease: "power1.in"
-                }, "+=3"); // Wartezeit, bevor es verschwindet 
+                }, "+=4"); // Wartezeit, bevor es verschwindet 
             },
             onLeaveBack: () => gsap.to(".schwert", {
                 top: "-20%", // Geht wieder nach oben
@@ -159,7 +159,7 @@ if (antikePanel) {
                 y: 20,
                 duration: 0.4,
                 ease: "power1.in"
-                }, "+=5"); // ⏱️ bleibt 3 Sekunden sichtbar
+                }, "+=5"); // bleibt 5 Sekunden sichtbar
             },
             onLeaveBack: () => gsap.to(".antike-sprechblase", {
                 opacity: 0,
