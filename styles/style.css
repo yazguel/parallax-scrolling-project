@@ -250,3 +250,50 @@ body,html{
             border-top-color: white;
         }
 /* Sprechblase Ende---------------------------------*/
+
+.uhr_wrapper{
+    position: absolute;
+    height: 100%;
+    width: 100px;
+    z-index: 50000;
+    overflow: visible;
+}
+#uhr {
+    height: 100%;
+    width: auto;
+    transform: translateX(+50%);
+    z-index: 500000;
+}
+
+#uhr1 {
+    left: 600vh;
+    opacity: 0;
+}
+
+#uhr2 {
+    left: 600vh;
+    transform: translateX(200vw);
+}
+
+#uhr3 {
+    left: 600vh;
+    transform: translateX(1000vw);
+}
+
+#uhr4 {
+    left: 600vh;
+    transform: translateX(1800vw);
+}
+
+#uhr5 {
+    left: 600vh;
+    transform: translateX(2100vw);
+    z-index: 40000;
+}
+
+#uhr6 {
+    left: 600vh;
+    transform: translateX(2800vw);
+    z-index: 40000;
+}
+

@@ -138,7 +138,7 @@
     image-rendering: pixelated;
     box-shadow: 5px 5px 0px #000000;
     z-index: 12;
-    opacity: 1; /* Anfangs unsichtbar */
+    opacity: 0; /* Anfangs unsichtbar */
 }
 
 .sprechblase::before {
