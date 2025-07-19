@@ -4,25 +4,6 @@ const skyline = document.querySelector(".skyline");
 const container = document.querySelector("#zwanzigstes_jahrhundert");
 const popup = document.querySelector("#openPopup");
 
-//=== Bildbreite setzen ==========================================
-function getImageWidth() {
-    const originalBreite = 5287;    //Das Stadt-Image ist 5287x1604 px
-    const originalHoehe = 1604;
-    const seitenverhaeltnis = originalBreite / originalHoehe;
-
-    const aktuelleHoehe = window.innerHeight; 
-    const aktuelleBreite = aktuelleHoehe * seitenverhaeltnis;   //Seitenverhältnis = Breite / Höhe
-
-  return aktuelleBreite;
-}
-
-// stadt.style.width = `${getImageWidth()}px`;
-// skyline.style.width = `${getImageWidth()}px`;
-//container.style.width = `${getImageWidth()}px`;
-//console.log(stadt.style.width + ", " + skyline.style.width + ", " + container.style.width );
-//2722.61px, 2722.61px, 2722.61px
-
-
 //=== Parallax Effekt ==========================================
 function getCityScrollAmount() {
   return (container.scrollWidth - window.innerWidth);
@@ -38,13 +19,6 @@ const zwanzigstes_Jhr_settings = [
   {selector: ".z3", speed: 0.7 },
   {selector: ".z4", speed: 0.9 },
 ];
-
-// const zwanzigstes_Jhr_settings = [
-//   {selector: ".z1", speed: 0.01 }, //vgl Verschiebung um -10%
-//   {selector: ".z2", speed: 0.07 },
-//   {selector: ".z3", speed: 0.25 },
-//   {selector: ".z4", speed: 0.55 },
-// ];
 
 //Für jedes Selector-Element mache gsap.to(...)
 zwanzigstes_Jhr_settings.forEach(({selector,speed}) => {
@@ -83,7 +57,7 @@ clouds.forEach(cloud => {
 
 //=== AUTO.ANIMATIION ==========================================
 //Fahrt
-gsap.to(".autoWrapper, .box1", {
+gsap.to(".autoWrapper, .box1, .popupWrapper", {
   x: () => getCityScrollAmount() * 1.5,
   ease: "none",
   scrollTrigger: {
@@ -105,7 +79,7 @@ gsap.to (".auto_spritesheet", {
     scrollTrigger: {
       trigger: container,
       start: "left-=1500 left",
-      end: "right+=1500 right",
+      end: "right+=1400 right",
       containerAnimation: horizontalScrollTween,
       scrub: 1,  
       toggleActions: "play pause resume reset",
@@ -113,8 +87,6 @@ gsap.to (".auto_spritesheet", {
       id: "auto",
     }
 });
-  
-  //console.log("Hier");
   
 // Auto korrekt auf der Straße positionieren
 // Man kann auf die einzelnen Eigenschaften width, height, top, left ... zugreifen 
@@ -145,17 +117,6 @@ box.forEach(box => {
 
 //=== SPRECHBLASEN.ANIMATION ==========================================
 let box1 = document.querySelector(".box1");
-
-// function changeTextWithFade(newText) {
-//   gsap.to(box1, {
-//     opacity: 0,
-//     duration: 0.3,
-//     onComplete: () => {
-//       box1.innerHTML = newText;
-//       gsap.to(box1, { opacity: 1, duration: 0.3 });
-//     }
-//   });
-// }
 
 ScrollTrigger.create({
   trigger: container,
@@ -378,76 +339,38 @@ ScrollTrigger.create({
 });
 
 
-//=============================================
-//=== Responsiv ===============================
-//=============================================
-//Autofahrt ist ab 925px Bildschirmgröße langsamer
-
-
-//die letzte Sprechblase erscheint früher
-//bei genau 1100 ist noch ok
-//bei allem drunter, muss man die letzte Sprechblase einen Tick früher anzeigen 
-
 
 //=== POPUP ==========================================
+const img = document.querySelector(".popup");
+const zwanzigbutton = document.getElementById("closePopup");
+
 //Wenn man auf die box9 klickt, dann wird das Fenster sichtbar.
 document.getElementById("openPopup").addEventListener("click", () => {
   console.log("Popup öffnen!"),
   document.getElementById("popup").style.display = "block";
 });
 
-//Wenn man auf den Button klickt, dann wird das Fenster geschlossen.
-document.getElementById("closePopup").addEventListener("click", () => {
-  document.getElementById("popup").style.display = "none";
-});
-
-//Fenster skalieren
-const img = document.querySelector(".popup");
-const zwanzigbutton = document.getElementById("closePopup");
-
-if(window.innerWidth > 1000) {
-  img.style.width = `${window.innerWidth * 0.3}px`;
-  zwanzigbutton.style.width = `${window.innerWidth * 0.03}px`;
-} else {
-  img.style.width = `${window.innerWidth * 0.6}px`;
+function closePopUp() {
+  //Wenn man auf den Button klickt, dann wird das Fenster geschlossen.
+    document.getElementById("popup").style.display = "none";
 }
 
+/*Hier vielleicht einbauen, dass man aufs PopUp drücken muss und nicht auf den Schließe-Button.*/
 
-
+//Damit das Fenster, wenn es nicht geschlossen wurde, in die nächste Epoche reicht. 
+ScrollTrigger.create({
+  trigger: container,
+  start: "right center",
+  end: "right center+=150px",
+  markers: true,
+  containerAnimation: horizontalScrollTween,
+  onLeave: () => gsap.to(img, {
+    opacity: 0,
+  }),
+  onEnterBack: () => gsap.to(img, {
+    opacity: 1,
+  })
+});
 
 // //=== DEBUG ==========================================
 // console.log("container: "+container.scrollWidth);
-// console.log("stadt: "+stadt.scrollWidth);
-// console.log("skyline: "+skyline.scrollWidth);
-// console.log("window: "+window.innerWidth);
-// console.log("scroll: "+getScrollAmount());
-// console.log("image: "+getImageWidth());
-
-// console.log("--------------");
-// console.log("straßetop: "+ straße.top);
-// console.log("straßebottom: "+ straße.bottom);
-// console.log("auto positioniert: "+ auto.offsetWidth);
-
-// console.log("--------------");
-// console.log("Breite der Straße: "+ straße.width);
-// console.log("Breite der Box: "+ boxWidth);
-// console.log("Schriftart: "+ boxWidth*0.01);
-
-// console.log("--------------");
-// console.log("ScrollBreite der Stadt: "+ getCityScrollAmount());
-// console.log("Ziel liegt hier: "+ getFirstTarget());
-// console.log("Ziel liegt hier: "+ getSecondTarget());
-
-// console.log("--------------");
-// console.log("Fensterhöhe x Fensterbreite: "+ window.innerHeight + " x " + window.innerWidth);
-
-// console.log("--------------");
-// console.log("Containerbreite: "+ container.scrollWidth);
-// console.log("Straßenbreite: "+ straße.width);
-
-// console.log("--------------");
-// console.log("Relative Zielposition von der ersten Box:" + getFirstTarget());
-// console.log("Relative Zielposition:" + stadt.getBoundingClientRect().width);
-
-// console.log("--------------");
-// console.log("Popup:" + document.getElementById("openPopup"));
