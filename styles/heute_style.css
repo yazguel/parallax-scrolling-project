@@ -241,12 +241,14 @@
     z-index: 20;
     border: 5px solid black;
     opacity: 0;
+    pointer-events: none;
 }
 .today-info p{
     font-size: 16px;
     font-weight: bold;
     padding: 15px;
     z-index: 20;
+    pointer-events: none;
 }
 #sb1{
     opacity: 0;

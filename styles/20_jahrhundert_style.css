@@ -321,7 +321,7 @@
 /*Die Position des Kreuzes muss noch responsiv gemacht werden.*/
 #closePopup {
   position: absolute;
-  left: 57vh; 
+  left: 9vh; 
   bottom: 60.5vh;
  
   font-size: x-large;

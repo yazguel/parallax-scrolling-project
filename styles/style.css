@@ -257,6 +257,7 @@ body,html{
     width: 100px;
     z-index: 50000;
     overflow: visible;
+    pointer-events: none;
 }
 #uhr {
     height: 100%;
