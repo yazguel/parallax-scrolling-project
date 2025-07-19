@@ -252,7 +252,7 @@ body,html{
 /* Sprechblase Ende---------------------------------*/
 
 .uhr_wrapper{
-    position: absolute;
+    position: fixed;
     height: 100%;
     width: 100px;
     z-index: 50000;
@@ -296,8 +296,31 @@ body,html{
 
 #uhr6 {
     left: 600vh;
-    transform: translateX(2000vw); /*hier nochmal an die neuen VW-Werte angepasst. Bei Änderungen ggf hier ändern.*/
+    transform: translateX(2576vw); 
     /*transform: translateX(2800vw);*/
     z-index: 40000;
 }
 
+#uhr5_f {
+    opacity: 1;
+   /* transform: translateX(+50%); */
+    z-index: 500000;
+    background-image: url("../images/uebergang/uhr.gif");
+    pointer-events: none;
+   
+    
+
+  width: 100vw;
+    height: 100vh;
+    background-size: auto 100vh;
+    
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    
+    position: fixed;
+     
+    top: 0vh;
+   transform: translateX(-50%);
+   opacity: 0;
+}

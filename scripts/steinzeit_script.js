@@ -86,7 +86,8 @@ ScrollTrigger.matchMedia({
 
 
 
-//uhr
+//uhr 
+/*
         ScrollTrigger.create({
 
             trigger: '#steinzeit',
@@ -129,7 +130,7 @@ ScrollTrigger.matchMedia({
 
         });
 
-
+*/
 
 //textfeld
         ScrollTrigger.create({
