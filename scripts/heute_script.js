@@ -64,6 +64,8 @@ const tlToday = gsap.timeline({
 tlToday
 .to("#office_f", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
 .to("#city_f", { opacity: 1, duration: 10 * vhToSech}, 0.0000000000000001 * vhToSech)
+.to("#uhr5_f", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
+.to("#uhr5_f", { opacity: 0, duration: 100 *vhToSech, ease: "power1.in"}, 11.000000000001 * vhToSech)
 .to("#cloud", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
 .to("#cloud1", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
 .to("#cloud2", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)

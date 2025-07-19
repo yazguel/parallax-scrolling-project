@@ -46,6 +46,8 @@ const tlzukunft = gsap.timeline({
 
 tlzukunft
 .to("#hg_f", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
+.to("#uhr5_f", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
+.to("#uhr5_f", { opacity: 0, duration: 100 *vhToSecz, ease: "power1.in"}, 11.000000000001 * vhToSecz)
 .to("#vg_f", { opacity: 1, duration: 10 * vhToSecz}, 0.0000000000000001 * vhToSecz)
 .to("#auto", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)
 .to("#auto2", { opacity: 1, duration: 10 *vhToSecz}, 0.000000000001 * vhToSecz)

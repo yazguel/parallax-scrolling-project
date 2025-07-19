@@ -270,4 +270,58 @@ timelineItems.forEach(item => {
       );
     }
   });
+  ScrollTrigger.create({
+    trigger: "#zwanzigstes_jahrhundert",
+    start: "right right",
+    end: "right left",
+    containerAnimation: horizontalScrollTween,
+    markers: true,
+    onEnter: () => {
+      gsap.to("#uhr5",  
+        { opacity: 1, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onLeave: () => {
+      gsap.to("#uhr5", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onEnterBack: () => {
+      gsap.to("#uhr5", 
+        { opacity: 1, duration: 0.00000001, ease: "power1.in" }
+      );
+    },
+    onLeaveBack: () => {
+      gsap.to("#uhr5", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    }
+  });
+    ScrollTrigger.create({
+    trigger: "#heute",
+    start: "right right",
+    end: "right left",
+    containerAnimation: horizontalScrollTween,
+    markers: true,
+    onEnter: () => {
+      gsap.to("#uhr6",  
+        { opacity: 1, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onLeave: () => {
+      gsap.to("#uhr6", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    },
+    onEnterBack: () => {
+      gsap.to("#uhr6", 
+        { opacity: 1, duration: 0.00000001, ease: "power1.in" }
+      );
+    },
+    onLeaveBack: () => {
+      gsap.to("#uhr6", 
+        { opacity: 0, duration: 0.4, ease: "power1.in" }
+      );
+    }
+  });
 
