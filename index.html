@@ -22,6 +22,11 @@
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <!--STYLESHEETS Ende-->
 
+    <!--ICON-->
+    <link rel="icon" href="./images/uebergang/uhr_icon.png" type="image/png">
+    <!--ICON ENDE-->
+
+
     <!--SCRIPTS-->
         <!--gsap-->
         <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js" defer></script>
@@ -344,12 +349,13 @@
                             <p class="box1"></p>
                         </div>
 
-
-                        <div id="popup" class="popup">
-                            <button id="closePopup" title="Schließen">X</button>
-                            <img src="../images/zwanzigstesJahrhundert/neueErsteWebseite.png" alt="erste Website" />
+                        <div class="popupWrapper">
+                            <div id="popup" class="popup">
+                                    <button onclick="closePopUp()" id="closePopup" title="Schließen">x</button>
+                                    <!--<button id="closePopup" title="Schließen">X</button>-->
+                                    <img src="../images/zwanzigstesJahrhundert/neueErsteWebseite.png" alt="erste Website" />
+                            </div>
                         </div>
-
 
                         <!--Stadt-->
                         <div class="stadt z4"></div>
