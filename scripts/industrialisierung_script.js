@@ -302,6 +302,62 @@ gsap.to(button, {
       );
     }
   });
+
+  //Infoboxen
+    //Infobox 1
+ScrollTrigger.create({
+  trigger: "#industrialisierung_info1",
+  containerAnimation: horizontalScrollTween,
+  start: "right right",
+  end: "left right",
+  toggleActions: "play none none reverse",
+  invalidateOnRefresh: true,
+  onEnter: () => gsap.fromTo("#industrialisierung_info1",
+      {
+      top: "+5vh",
+      opacity: 0
+      },
+      {
+      top:"20vh",
+      opacity: 1,
+      duration: 0.8,
+      ease: "back.out(2)"
+      }
+  ),
+  onLeaveBack: () => gsap.to("#industrialisierung_info1", {
+      top: "+5vh",
+      opacity: 0,
+      duration: 0.4,
+      ease: "power1.in"
+  }) 
+});
+      //Infobox 2
+ScrollTrigger.create({
+  trigger: "#industrialisierung_info2",
+  containerAnimation: horizontalScrollTween,
+  start: "right right",
+  end: "left right",
+  toggleActions: "play none none reverse",
+  invalidateOnRefresh: true,
+  onEnter: () => gsap.fromTo("#industrialisierung_info2",
+      {
+      top: "+5vh",
+      opacity: 0
+      },
+      {
+      top:"20vh",
+      opacity: 1,
+      duration: 0.8,
+      ease: "back.out(2)"
+      }
+  ),
+  onLeaveBack: () => gsap.to("#industrialisierung_info2", {
+      top: "+5vh",
+      opacity: 0,
+      duration: 0.4,
+      ease: "power1.in"
+  }) 
+});
   /*
 const trigger_marker1 = document.querySelector("#trigger_marker1");
 gsap.to(trigger_marker1, {

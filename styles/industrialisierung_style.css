@@ -142,6 +142,7 @@
     top: 20vh;
     left: 30vw;
     padding-left: 2vw;
+    opacity:0;
 }
 
 #industrialisierung_info2 {
@@ -151,6 +152,7 @@
     top: 20vh;
     right: 30vw;
     padding-left: 2vw;
+    opacity:0;
 }
 
 /* Sprechblasen */
