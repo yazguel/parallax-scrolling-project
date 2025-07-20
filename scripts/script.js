@@ -30,7 +30,7 @@
         animation:horizontalScrollTween,
         scrub:1,
         invalidateOnRefresh:true,
-        markers:true
+        //markers:true
     })
 
 
@@ -164,7 +164,7 @@ timelineItems.forEach(item => {
     start: "right right",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    markers: true,
+    //markers: true,
     onEnter: () => {
       gsap.to("#uhr1",  
         { opacity: 1, duration: 0.4, ease: "power1.in" }
@@ -192,7 +192,7 @@ timelineItems.forEach(item => {
     start: "right right",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    markers: true,
+    //markers: true,
     onEnter: () => {
       gsap.to("#uhr2",  
         { opacity: 1, duration: 0.4, ease: "power1.in" }
@@ -220,7 +220,7 @@ timelineItems.forEach(item => {
     start: "right right",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    markers: true,
+    //markers: true,
     onEnter: () => {
       gsap.to("#uhr3",  
         { opacity: 1, duration: 0.4, ease: "power1.in" }
@@ -248,7 +248,7 @@ timelineItems.forEach(item => {
     start: "right right",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    markers: true,
+    //markers: true,
     onEnter: () => {
       gsap.to("#uhr4",  
         { opacity: 1, duration: 0.4, ease: "power1.in" }
@@ -275,7 +275,7 @@ timelineItems.forEach(item => {
     start: "right right",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    markers: true,
+    //markers: true,
     onEnter: () => {
       gsap.to("#uhr5",  
         { opacity: 1, duration: 0.4, ease: "power1.in" }
@@ -302,7 +302,7 @@ timelineItems.forEach(item => {
     start: "right right",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    markers: true,
+    //markers: true,
     onEnter: () => {
       gsap.to("#uhr6",  
         { opacity: 1, duration: 0.4, ease: "power1.in" }

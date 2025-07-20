@@ -17,7 +17,7 @@
 // Animationen für die Wolken in der Antike-Sektion
 const antikePanel = document.getElementById("antike");
 
-if (antikePanel) {
+
     gsap.fromTo(".sky-antike img",
     { x: -200 },
   {
@@ -120,7 +120,7 @@ if (antikePanel) {
                 opacity: 0,
                 duration: 0.4,
                 ease: "power1.in"
-                }, "+=4"); // Wartezeit, bevor es verschwindet 
+                }, "+=5"); // Wartezeit, bevor es verschwindet 
             },
             onLeaveBack: () => gsap.to(".schwert", {
                 top: "-20%", // Geht wieder nach oben
@@ -159,7 +159,7 @@ if (antikePanel) {
                 y: 20,
                 duration: 0.4,
                 ease: "power1.in"
-                }, "+=5"); // bleibt 5 Sekunden sichtbar
+                }, "+=6"); // bleibt 6 Sekunden sichtbar
             },
             onLeaveBack: () => gsap.to(".antike-sprechblase", {
                 opacity: 0,
@@ -281,4 +281,4 @@ if (antikePanel) {
     })
     });
 
-  } //-----------------------------Antike ende ------------------------------------
+   //-----------------------------Antike ende ------------------------------------

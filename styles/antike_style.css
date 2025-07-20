@@ -8,7 +8,6 @@
 
         .hintergrund_antike {
             position: absolute;
-           /* width: 2880px;*/
             width: 200vw;  
             height: 100vh;
             top: 0;
@@ -36,12 +35,10 @@
 
          .pferd-wrapper {
             position: absolute;
-            /*left: -100vw;  /* Startposition weit links */
             left: 0vw;
             top: 51%;
             width: 20%;
             height: auto;
-            /* background-image: url("./images/antike/pferd.gif"); */
             background-size: contain;
             background-repeat: no-repeat; /* repeat */
             image-rendering: pixelated;
@@ -127,7 +124,6 @@
 /*sprechbalse*/
         .antike-sprechblase {
             position: absolute;
-           /* left: -1200px; /* Startet außerhalb des Bildschirms links */
             left: 16vw;
             bottom: 43%;
             background: #ffffff;
@@ -204,7 +200,6 @@
 
         .info1_a {
             position: absolute;
-            /*bottom: 60px;*/
             bottom: 0;
             left: 10%;
             opacity: 0;
@@ -219,7 +214,6 @@
 
         .info3_a {
             position: absolute;
-            /* bottom: 15%; */
             bottom: 64%;
             left: 120vw;
             opacity: 0;
@@ -292,6 +286,5 @@
         left: 120%;
         bottom: 40%;
     }
-        /* ... weitere Anpassungen für andere Elemente im Antike-Panel */
     }
 
