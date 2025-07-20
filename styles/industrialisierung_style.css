@@ -29,7 +29,7 @@
 }
 
 #ebene2 {
-    background-image: url("../images/industrialisierung/Ebene7_Wolken.png");
+    background-image: url("../images/industrialisierung/Ebene_7_Wolken_klein.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -91,6 +91,15 @@
     z-index: 8;
 }
 
+#ebene9 {
+    background-image: url("../images/industrialisierung/Ebene_7_Wolken2_klein.png");
+    background-repeat: repeat-x;
+    background-position: left bottom;
+    background-size: auto 100%;
+    border: none;
+    z-index: 1;
+}
+
 /* Lok */
 /*#lok {
     background-image: url("../images/industrialisierung/Lok_gif_aussen.gif");*/ /* Innenansicht wird über js gesteuert */
@@ -131,7 +140,8 @@
     font-size: 9px;
     z-index: 8;
     top: 20vh;
-    left: 10vw;
+    left: 30vw;
+    padding-left: 2vw;
 }
 
 #industrialisierung_info2 {
@@ -139,7 +149,8 @@
     font-size: 9px;
     z-index: 8;
     top: 20vh;
-    right: 10vw;
+    right: 30vw;
+    padding-left: 2vw;
 }
 
 /* Sprechblasen */

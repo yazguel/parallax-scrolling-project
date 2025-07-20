@@ -6,14 +6,14 @@ function getIndustrieScrollAmount() {
 
 const settings_industrialisierung = [
   { selector: "#ebene1", speed: -1.28 },
-  { selector: "#ebene2", speed: -1.4 },
+  { selector: "#ebene2", speed: -0.7 },
   { selector: "#ebene3", speed: -1.26 },
   { selector: "#ebene4", speed: -1.1 },
   { selector: "#ebene5", speed: -0.9 },
   { selector: "#ebene6", speed: -0.3 },
   { selector: "#ebene7", speed: 0.3 },
   { selector: "#ebene8", speed: 0.6 },
-  { selector: "#ebene9", speed: 0 },
+  { selector: "#ebene9", speed: -1 },
 ];
 
 settings_industrialisierung.forEach(({ selector, speed }) => {
@@ -95,10 +95,10 @@ gsap.to(lok, {
   const currentSrc = lokImage.getAttribute("src");
 
   if (currentSrc.includes("aussen")) {
-    lokImage.setAttribute("src", "/images/industrialisierung/Lok_gif_innen_klein_test.png");
+    lokImage.setAttribute("src", "/images/industrialisierung/Lok_innen_final_spritesheet.png");
     button.innerHTML = "Außenansicht<br>Lok";
   } else {
-    lokImage.setAttribute("src", "/images/industrialisierung/Lok_gif_aussen_klein_test.png");
+    lokImage.setAttribute("src", "/images/industrialisierung/Lok_aussen_final_spritesheet.png");
     button.innerHTML = "Innenansicht<br>Dampfmaschine";
   }
 }
