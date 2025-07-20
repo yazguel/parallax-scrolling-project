@@ -28,7 +28,7 @@ ScrollTrigger.matchMedia({
                 start: 'left center+=20',
                 end: 'left+=7300 center+=10',
                 scrub: true,
-                markers: true,
+                markers: false,
             }
         });
 
@@ -44,7 +44,7 @@ ScrollTrigger.matchMedia({
                 start: 'left center',
                 end: () => totalScroll + 'center right',
                 scrub: true,
-                markers: true,
+                markers: false,
                 invalidateOnRefresh:true
             }
         });
@@ -55,13 +55,7 @@ ScrollTrigger.matchMedia({
             trigger: '#steinzeit',
             start:  'bottom+=250 center+=-60',
             end:    'bottom+=1800 center+=-60',
-            markers: {
-                startColor:  "#51cfe0",  // Farbe für "start"-Label (oben/links)
-                endColor:    "#de58dc", // Farbe für "end"-Label (unten/rechts)
-                fontSize:    "14px",     // Schriftgröße der Marker-Labels
-                indent:      20,         // Abstand vom linken Rand der Seite
-                fontWeight: "bold"       // Schriftgewicht der Marker-Labels
-            },
+            markers: false,
             invalidateOnRefresh:true,
             onEnter: () => gsap.fromTo('#steinzeit .axt',
                 {
@@ -139,14 +133,7 @@ ScrollTrigger.matchMedia({
             end:    'bottom+=300 center+=-60',
             toggleActions: 'play none none reverse',
             invalidateOnRefresh:true,
-            markers: {
-                id: "Textfeld",
-                startColor:  "#517ae0",  // Farbe für "start"-Label (oben/links)
-                endColor:    "#58de77", // Farbe für "end"-Label (unten/rechts)
-                fontSize:    "14px",     // Schriftgröße der Marker-Labels
-                indent:      20,         // Abstand vom linken Rand der Seite
-                fontWeight: "bold"       // Schriftgewicht der Marker-Labels
-            },
+            markers: false,
             onEnter: () => gsap.fromTo('#steinzeit .textfeld',
                 {
                     bottom: '-150px',
@@ -175,13 +162,7 @@ ScrollTrigger.matchMedia({
             end:    '+=1',
             toggleActions: 'play none none reverse',
             invalidateOnRefresh:true,
-            markers: {
-                startColor:  "#3fb1b1",  // Farbe für "start"-Label (oben/links)
-                endColor:    "#887a7a", // Farbe für "end"-Label (unten/rechts)
-                fontSize:    "14px",     // Schriftgröße der Marker-Labels
-                indent:      20,         // Abstand vom linken Rand der Seite
-                fontWeight: "bold"       // Schriftgewicht der Marker-Labels
-            },
+            markers: false,
 
             onEnter: () => gsap.fromTo('#steinzeit .textfeld2',
                 {
@@ -230,9 +211,9 @@ ScrollTrigger.matchMedia({
             scrollTrigger: {
                 trigger: '#steinzeit ',
                 start: 'left center+=20',
-                end: 'left+=7300 center+=10',
+                end: 'left+=9300 center+=10',
                 scrub: true,
-                markers: true,
+                markers: false,
             }
         });
 
@@ -248,7 +229,7 @@ ScrollTrigger.matchMedia({
                 start: 'left center',
                 end: () => totalScroll + 'center right',
                 scrub: true,
-                markers: true,
+                markers: false,
                 invalidateOnRefresh:true
             }
         });
@@ -259,13 +240,7 @@ ScrollTrigger.matchMedia({
             trigger: '#steinzeit',
             start:  'bottom+=250 center+=-60',
             end:    'bottom+=1800 center+=-60',
-            markers: {
-                startColor: "#51cfe0",
-                endColor:   "#de58dc",
-                fontSize:   "14px",
-                indent:     20,
-                fontWeight: "bold"
-            },
+            markers: false,
             invalidateOnRefresh: true,
             onEnter: () => gsap.fromTo('#steinzeit .axt',
                 { bottom: '-150px', opacity: 0 },
@@ -275,7 +250,7 @@ ScrollTrigger.matchMedia({
                 bottom: '-150px', opacity: 0, duration: 0.5, ease: 'power1.in'
             })
         });
-
+/**
         // uhr
         ScrollTrigger.create({
             trigger: '#steinzeit',
@@ -304,7 +279,7 @@ ScrollTrigger.matchMedia({
                 opacity: 0, scale: 0, duration: 0.5, ease: 'power1.in'
             })
         });
-
+**/
         // textfeld
         ScrollTrigger.create({
             trigger: '#steinzeit',
@@ -312,14 +287,7 @@ ScrollTrigger.matchMedia({
             end:    'bottom+=300 center+=-60',
             toggleActions: 'play none none reverse',
             invalidateOnRefresh: true,
-            markers: {
-                id:         "Textfeld",
-                startColor: "#517ae0",
-                endColor:   "#58de77",
-                fontSize:   "14px",
-                indent:     20,
-                fontWeight: "bold"
-            },
+            markers: false,
             onEnter: () => gsap.fromTo('#steinzeit .textfeld',
                 { bottom: '-150px', opacity: 0 },
                 { bottom: '30%',    opacity: 1, duration: 0.8, ease: 'back.out(2)' }
@@ -335,13 +303,7 @@ ScrollTrigger.matchMedia({
             start:  'bottom+=3000 center+=-200',
             end:    '+=1',
             toggleActions: 'play none none reverse',
-            markers: {
-                startColor: "#edf2ff",
-                endColor:   "#887a7a",
-                fontSize:   "14px",
-                indent:     20,
-                fontWeight: "bold"
-            },
+            markers: false,
             invalidateOnRefresh: true,
             onEnter: () => gsap.fromTo('#steinzeit .textfeld2',
                 { bottom: '-150px', opacity: 0 },
@@ -353,7 +315,7 @@ ScrollTrigger.matchMedia({
         });
     },
 
-    "(min-width: 4640px)": () => {
+    "(min-width: 3641px)": () => {
 
 
 //Parallax Layer
@@ -367,7 +329,7 @@ ScrollTrigger.matchMedia({
                 start: 'left center+=20',
                 end: 'left+=7300 center+=10',
                 scrub: true,
-                markers: true,
+                markers: false,
             }
         });
 
@@ -383,7 +345,7 @@ ScrollTrigger.matchMedia({
                 start: 'left center',
                 end: () => totalScroll + 'center right',
                 scrub: true,
-                markers: true,
+                markers: false,
                 invalidateOnRefresh:true
             }
         });
@@ -394,13 +356,7 @@ ScrollTrigger.matchMedia({
             trigger: '#steinzeit',
             start:  'bottom+=250 center+=-60',
             end:    'bottom+=1800 center+=-60',
-            markers: {
-                startColor:  "#51cfe0",  // Farbe für "start"-Label (oben/links)
-                endColor:    "#de58dc", // Farbe für "end"-Label (unten/rechts)
-                fontSize:    "14px",     // Schriftgröße der Marker-Labels
-                indent:      20,         // Abstand vom linken Rand der Seite
-                fontWeight: "bold"       // Schriftgewicht der Marker-Labels
-            },
+            markers: false,
             invalidateOnRefresh:true,
             onEnter: () => gsap.fromTo('#steinzeit .axt',
                 {
@@ -422,9 +378,8 @@ ScrollTrigger.matchMedia({
             })
         });
 
-
-
-
+/**
+/**
 //uhr
         ScrollTrigger.create({
 
@@ -468,7 +423,7 @@ ScrollTrigger.matchMedia({
 
         });
 
-
+**/
 
 //textfeld
         ScrollTrigger.create({
@@ -477,14 +432,7 @@ ScrollTrigger.matchMedia({
             end:    'bottom+=300 center+=-60',
             toggleActions: 'play none none reverse',
             invalidateOnRefresh:true,
-            markers: {
-                id: "Textfeld",
-                startColor:  "#517ae0",  // Farbe für "start"-Label (oben/links)
-                endColor:    "#58de77", // Farbe für "end"-Label (unten/rechts)
-                fontSize:    "14px",     // Schriftgröße der Marker-Labels
-                indent:      20,         // Abstand vom linken Rand der Seite
-                fontWeight: "bold"       // Schriftgewicht der Marker-Labels
-            },
+            markers: false,
             onEnter: () => gsap.fromTo('#steinzeit .textfeld',
                 {
                     bottom: '-150px',
@@ -513,13 +461,7 @@ ScrollTrigger.matchMedia({
             end:    '+=1',
             toggleActions: 'play none none reverse',
             invalidateOnRefresh:true,
-            markers: {
-                startColor:  "#edf2ff",  // Farbe für "start"-Label (oben/links)
-                endColor:    "#887a7a", // Farbe für "end"-Label (unten/rechts)
-                fontSize:    "14px",     // Schriftgröße der Marker-Labels
-                indent:      20,         // Abstand vom linken Rand der Seite
-                fontWeight: "bold"       // Schriftgewicht der Marker-Labels
-            },
+            markers: false,
 
             onEnter: () => gsap.fromTo('#steinzeit .textfeld2',
                 {
