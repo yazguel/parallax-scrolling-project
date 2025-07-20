@@ -112,5 +112,5 @@ tlToday
 .to("#cloud8", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
 .to("#cloud", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
 .to("#cloud", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
-.to("#characterH", {opacity: 0, duration: 300 *vhToSech}, 11000 *vhToSech)
+.to("#characterH", {opacity: 0, duration: 300 *vhToSech}, 10700 *vhToSech)
 .to("#btn", {opacity: 0, duration: 300 *vhToSech}, 11000 *vhToSech)
