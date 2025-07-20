@@ -18,7 +18,7 @@ function call(){
 }
 
 
-const totalVHh = 11000;
+const totalVHh = 8500;
 const totalDurationh = 110; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
 const vhToSech = totalDurationh / totalVHh;
 
