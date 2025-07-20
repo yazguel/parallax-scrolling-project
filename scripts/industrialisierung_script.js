@@ -6,14 +6,14 @@ function getIndustrieScrollAmount() {
 
 const settings_industrialisierung = [
   { selector: "#ebene1", speed: -1.28 },
-  { selector: "#ebene2", speed: -0.7 },
+  //{ selector: "#ebene2", speed: -0.7 },
   { selector: "#ebene3", speed: -1.26 },
   { selector: "#ebene4", speed: -1.1 },
   { selector: "#ebene5", speed: -0.9 },
   { selector: "#ebene6", speed: -0.3 },
   { selector: "#ebene7", speed: 0.3 },
   { selector: "#ebene8", speed: 0.6 },
-  { selector: "#ebene9", speed: -1 },
+  //{ selector: "#ebene9", speed: -1 },
 ];
 
 settings_industrialisierung.forEach(({ selector, speed }) => {
@@ -32,6 +32,22 @@ settings_industrialisierung.forEach(({ selector, speed }) => {
     }
   });
 }); 
+
+//Wolken
+gsap.to("#ebene2", {
+    backgroundPosition: () => `${getIndustrieScrollAmount()}px bottom`,
+    ease: "none",
+    duration: 10,
+    scrollTrigger: {
+        trigger: "#industrialisierung",
+        start: "left right",
+        end: "right left",
+        scrub: false,
+        containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
+        invalidateOnRefresh: true,
+        markers: true
+    }
+  });
 
 //Lok
 /*const lok = document.querySelector("#lok");
