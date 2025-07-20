@@ -76,7 +76,7 @@ gsap.set(charakter, { autoAlpha: 0 }); // Anfangszustand: unsichtbar
 
 ScrollTrigger.create({
   trigger: "#mittelalter",
-  start: "100vw",     // wenn der Mittelalter-Bereich ins Blickfeld kommt
+  start: "50vw",     // wenn der Mittelalter-Bereich ins Blickfeld kommt
   end: "right 40%",       // wenn er wieder raus ist
   containerAnimation: horizontalScrollTween,
   onEnter: () => gsap.to(charakter, { autoAlpha: 1, duration: 0.1 }),

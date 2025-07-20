@@ -46,8 +46,8 @@
     background-size: 25vw 50vh;
     
     z-index:8;
-    width: 556vw;
-    left: 20vw;
+    width: 546vw;
+    left: 30vw;
     top: 0vh;
 }
 
@@ -59,8 +59,8 @@
     background-size: 31vw 62vh;
     
     z-index:8;
-    width: 536vw;
-    left: 36vw;
+    width: 524vw;
+    left: 52vw;
     top: 6vh;
 }
 
@@ -69,7 +69,7 @@
   height: 100%;
   width: 100%;
   top: 10vh;
-  left: -1vw;
+  left: 5vw;
   background-image: url("../images/mittelalter/charakter-removebg-preview.png");
   background-repeat: no-repeat;
   background-size: auto 70%;
@@ -166,7 +166,7 @@
 /*sprechbalse*/
 .pixel-sprechblase_m {
   position: fixed;
-  left: 900px;
+  left: 65vw;
   bottom: 46%;
   background: #ffffff;
   border: 4px solid #000000;
@@ -221,6 +221,7 @@
 .pixel-sprechblase_c {
   position: fixed;
   bottom: 46%;
+  left: 19vw;
   background: #ffffff;
   border: 4px solid #000000;
   padding: 20px 15px;
@@ -305,19 +306,19 @@
 #sb2m{
     opacity: 0;
     width: 180px;
-    left: 250px;
+    
 }
 #sb3m{
     opacity: 0;
 }
 #sb4m{
     opacity: 0;
-    left: 250px;
+    
     width: 180px;
 }
 #sb5m{
     opacity: 0;
-    left: 250px;
+    
 }
 #sb6m{
     opacity: 0;
@@ -325,7 +326,7 @@
 #sb7m{
   opacity: 0;
   width: 300px;
-  left: 250px;
+  
 }
 /*
 #markt2{
