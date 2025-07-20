@@ -29,8 +29,8 @@ function getHeuteScrollAmount() {
 
 const settingsh = [
   { selector: "#scrollh", speed: -1},
-   {selector: "#city", speed: -1},
-   {selector: "#office", speed: -1}
+   {selector: "#city", speed: -1.0001},
+   {selector: "#office", speed: -1.0000001}
 ]
 
 settingsh.forEach(({selector, speed}) => {
@@ -61,6 +61,7 @@ const tlToday = gsap.timeline({
       containerAnimation: horizontalScrollTween,
     }
 })
+
 tlToday
 .to("#office_f", { opacity: 1, duration: 10 *vhToSech}, 0.000000000001 * vhToSech)
 .to("#city_f", { opacity: 1, duration: 10 * vhToSech}, 0.0000000000000001 * vhToSech)
@@ -113,4 +114,5 @@ tlToday
 .to("#cloud", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
 .to("#cloud", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
 .to("#characterH", {opacity: 0, duration: 300 *vhToSech}, 10700 *vhToSech)
-.to("#btn", {opacity: 0, duration: 300 *vhToSech}, 11000 *vhToSech)
+.to("#btn", {opacity: 0, duration: 300 *vhToSech}, 11000 *vhToSech);
+

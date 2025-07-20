@@ -4,62 +4,73 @@
     height: 100%;
     border: none;
     overflow: hidden;
+    pointer-events: none;
 }
 
 .mittelalterebene {
     position: absolute;
-    width: 300vw;
+    width: 100vw;
     height: 100%;
     top: 0;
     left: 0;
     border: none;
+    pointer-events: none;
 }
 
 #wolken {
     background-image: url("../images/mittelalter/wolken.jpg");
     background-repeat: repeat-x;
     background-position: left bottom;
-    background-size: auto 100%;
+    background-size: auto 100vh;
     border: none;
     z-index: 1;
-    width: 800vw;
+    width: 576vw;
 }
 
 #markt {
-    position:absolute;
-    height: 100%;
-    width: 100vw;
-    overflow: hidden;
-    z-index:2;
+  background-image: url("../images/mittelalter/mittelaltermark_pixelart_final.png");
+   background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 100vw 100vh;
+    border: none;
+    z-index: 1;
+    width: 576vw;
+    pointer-events: none;
 }
 
 
 #presse {
-    position:absolute;
-    height: 100%;
-    width: 75vw;
-    overflow: hidden;
-    z-index:9;
-    left: 450px;
-    top: 430px;
+  background-image: url("../images/mittelalter/druckpresse.png");
+    background-repeat: no-repeat;
+    
+    background-position: left bottom;
+    background-size: 25vw 50vh;
+    
+    z-index:8;
+    width: 556vw;
+    left: 20vw;
+    top: 0vh;
 }
 
 #mönch {
-    position:absolute;
-    height: 100%;
-    width: 75vw;
-    overflow: hidden;
+  background-image: url("../images/mittelalter/mönch.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    
+    background-size: 31vw 62vh;
+    
     z-index:8;
-    left: 700px;
-    top: 400px;
+    width: 536vw;
+    left: 36vw;
+    top: 6vh;
 }
 
 #charecter {
   position: fixed;
   height: 100%;
   width: 100%;
-  top: 80px;
-  left: 0;
+  top: 10vh;
+  left: -1vw;
   background-image: url("../images/mittelalter/charakter-removebg-preview.png");
   background-repeat: no-repeat;
   background-size: auto 70%;
@@ -68,6 +79,7 @@
 
   
 }
+/*
 #trigger{
     z-index: 9;
     position: absolute;
@@ -76,19 +88,22 @@
     top: 0;
     opacity: 0;
 }
+    */
 /* horizontale Timeline */
+
 .timeline {
-  position: fixed; /* bleibt beim scrollen */ 
-  top: 0; /* oben positioniert*/ 
-  width: 100%; /*gesm. breite */
+  position: fixed; 
+  top: 0; 
+  width: 100%; 
   height: 80px;
-  z-index: 1000; /* über alle anderen elemente*/
+  z-index: 1000; 
   display: flex;
   align-items: center;
   justify-content: center;
-  pointer-events: none; /*nicht klickbar*/
+  pointer-events: none; 
 }
-/* linie*/
+
+
 .timeline-container {
   position: absolute;
   top: 50%;
@@ -100,13 +115,12 @@
   z-index: 0;
 }
 
-/*icon werkzeug*/
 .timeline-item {
   position: relative;
   width: 20px;
   height: 20px;
-  background-image: url('./mittelalter/druckerpresse_icon.png'); /* Pfad zum Schwert-Bild */
-  background-color: #ccc; /* Standardfarbe für die Punkte */
+  background-image: url('./mittelalter/druckerpresse_icon.png'); 
+  background-color: #ccc; 
   z-index: 2;
   background-size: 20px 20px;
   background-repeat: no-repeat;
@@ -120,7 +134,7 @@
 
 .timeline-item.active {
     background-color: #ffffff;
-    width: 50px; /* Größere Breite für das Schwert */
+    width: 50px; 
     height: 50px;
     background-size: 50px 50px;
   }
@@ -130,9 +144,10 @@
 }
 
 /* Text darunter*/
+
 .timeline-item .label {
   position: absolute;
-  top: 30px; /* Abstand zum Punkt */
+  top: 30px; 
   left: 50%;
   transform: translateX(-50%);
   font-size: 0.7rem;
@@ -143,11 +158,12 @@
 }
 
 .timeline-item.active .label {
-  color: white; /* Aktiv: weiß */
-  zoom: 1.3; /*timeline zoom */
+  color: white; 
+  zoom: 1.3; 
   text-shadow: 1px 2px #4444449f;
   top: 50px;
 }
+
 /*sprechbalse*/
 .pixel-sprechblase_m {
   position: fixed;
@@ -312,6 +328,7 @@
   width: 300px;
   left: 250px;
 }
+/*
 #markt2{
   height: 100%;
   width: 100vw;
@@ -322,3 +339,4 @@
 #Druckerpresse{
   height: 50%;
 }
+  */
