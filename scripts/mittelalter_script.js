@@ -4,12 +4,12 @@ function getMittelalterScrollAmount() {
     const mAlter = document.querySelector("#mittelalter");
     return -(mAlter.scrollWidth - window.innerWidth);
 }
-/*
+
 const settings = [
-  { selector: "#wolken", speed: -1},
-  { selector: "#markt", speed: -0.9927},
-  { selector: "#presse", speed: -0.9927},
-  { selector: "#mönch", speed: -0.9927},
+  { selector: "#wolken", speed: -1.4},
+  { selector: "#markt", speed: -1},
+  { selector: "#presse", speed: -1},
+  { selector: "#mönch", speed: -1},
 ];
 
 settings.forEach(({ selector, speed }) => {
@@ -18,9 +18,9 @@ settings.forEach(({ selector, speed }) => {
     backgroundPosition: () => `${getMittelalterScrollAmount() * speed}px bottom`,
     ease: "none",
     scrollTrigger: {
-        trigger: "#trigger",
-        start: "left right",
-        end: "right left",
+        trigger: "#mittelalter",
+        start: "left left",
+        end: "right right",
         scrub: true,
         containerAnimation: horizontalScrollTween, 
         invalidateOnRefresh: true,
@@ -28,8 +28,8 @@ settings.forEach(({ selector, speed }) => {
     }
   });
 }); 
-*/
-const sb1 = document.querySelector("#sb1m"); // Ersetze "#sb1" mit dem korrekten Selektor für sb1
+
+const sb1 = document.querySelector("#sb1m"); 
 const sb2 = document.querySelector("#sb2m");
 const sb3 = document.querySelector("#sb3m");
 const sb4 = document.querySelector("#sb4m");
@@ -44,8 +44,8 @@ const vhToSec = totalDuration / totalVH;
 const tlmittelalter = gsap.timeline({
     scrollTrigger: {
       trigger:'#trigger',
-      start: 'left right',
-      end:'right left',
+      start: 'left left',
+      end:'right right',
       pin: true,
       scrub: true,
       markers: true,
@@ -76,14 +76,16 @@ gsap.set(charakter, { autoAlpha: 0 }); // Anfangszustand: unsichtbar
 
 ScrollTrigger.create({
   trigger: "#mittelalter",
-  start: "-200px",     // wenn der Mittelalter-Bereich ins Blickfeld kommt
-  end: "right 30%",       // wenn er wieder raus ist
+  start: "100vw",     // wenn der Mittelalter-Bereich ins Blickfeld kommt
+  end: "right 40%",       // wenn er wieder raus ist
   containerAnimation: horizontalScrollTween,
   onEnter: () => gsap.to(charakter, { autoAlpha: 1, duration: 0.1 }),
   onLeave: () => gsap.to(charakter, { autoAlpha: 0, duration: 0.1 }),
   onEnterBack: () => gsap.to(charakter, { autoAlpha: 1, duration: 0.1 }),
   onLeaveBack: () => gsap.to(charakter, { autoAlpha: 0, duration: 0.1 }),
 });
+
+/*
 function getMarktMaxScrollX() {
   const mAlter = document.querySelector("#mittelalter");
   const markt = document.querySelector("#markt");
@@ -133,3 +135,4 @@ gsap.to("#wolken", {
         markers: true
     }
   });
+  */
