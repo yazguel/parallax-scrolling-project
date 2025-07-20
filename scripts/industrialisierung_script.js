@@ -37,7 +37,24 @@ settings_industrialisierung.forEach(({ selector, speed }) => {
 gsap.to("#ebene2", {
     backgroundPosition: () => `${getIndustrieScrollAmount()}px bottom`,
     ease: "none",
-    duration: 10,
+    duration: 100,
+    repeat: -1,
+    scrollTrigger: {
+        trigger: "#industrialisierung",
+        start: "left right",
+        end: "right left",
+        scrub: false,
+        containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
+        invalidateOnRefresh: true,
+        markers: true
+    }
+  });
+
+  gsap.to("#ebene9", {
+    backgroundPosition: () => `${getIndustrieScrollAmount()}px bottom`,
+    ease: "none",
+    duration: 300,
+    repeat: -1,
     scrollTrigger: {
         trigger: "#industrialisierung",
         start: "left right",
