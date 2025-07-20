@@ -18,8 +18,8 @@ function call(){
 }
 
 
-const totalVHh = 8500;
-const totalDurationh = 110; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
+const totalVHh = 10700;
+const totalDurationh = 1070; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
 const vhToSech = totalDurationh / totalVHh;
 
 function getHeuteScrollAmount() {
@@ -114,5 +114,5 @@ tlToday
 .to("#cloud", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
 .to("#cloud", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
 .to("#characterH", {opacity: 0, duration: 300 *vhToSech}, 10700 *vhToSech)
-.to("#btn", {opacity: 0, duration: 300 *vhToSech}, 11000 *vhToSech);
+.to("#btn", {opacity: 0, duration: 300 *vhToSech}, 11000 *vhToSech)
 
