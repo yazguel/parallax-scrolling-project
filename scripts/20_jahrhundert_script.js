@@ -24,7 +24,7 @@ const zwanzigstes_Jhr_settings = [
 zwanzigstes_Jhr_settings.forEach(({selector,speed}) => {
   const element = document.querySelector(selector); //Element holen
   gsap.to (element, {
-    //default ist left top. Ich will left bottom also "...% 100%".
+    //default ist left(x) top(y).
     backgroundPosition: () =>`-${getCityScrollAmount()*speed}px bottom`, 
     ease: "none",
     scrollTrigger: {
@@ -84,20 +84,13 @@ gsap.to (".auto_spritesheet", {
       scrub: 1,  
       toggleActions: "play pause resume reset",
       invalidateOnRefresh: true,
-      id: "auto",
     }
 });
   
-// Auto korrekt auf der Straße positionieren
+
 // Man kann auf die einzelnen Eigenschaften width, height, top, left ... zugreifen 
 const straße = stadt.getBoundingClientRect();
 const auto = document.querySelector(".autoWrapper");
-
-//Auto höher auf die Straße setzen
-//const autoHeight = auto.offsetHeight*0.2;  //relativ zur Bildschirmgröße
-//auto.style.bottom = `${straße.bottom-window.innerHeight}px`
-//auto.style.top = `${straße.bottom - window.innerHeight - autoHeight}px`;
-//>>> nicht notwendig, da ich das Auto in CSS relativ zur Bildschirmgröße platziere.
 
 //Autogröße an die Fensterbreite anpassen
 auto.style.width = `${stadt.offsetHeight*0.6}px`
@@ -346,18 +339,18 @@ const zwanzigbutton = document.getElementById("closePopup");
 
 //Wenn man auf die box9 klickt, dann wird das Fenster sichtbar.
 document.getElementById("openPopup").addEventListener("click", () => {
-  console.log("Popup öffnen!"),
+  //console.log("Popup öffnen!"),
   document.getElementById("popup").style.display = "block";
 });
 
 function closePopUp() {
   //Wenn man auf den Button klickt, dann wird das Fenster geschlossen.
+    //console.log("Popup schließen!"),
     document.getElementById("popup").style.display = "none";
 }
 
-/*Hier vielleicht einbauen, dass man aufs PopUp drücken muss und nicht auf den Schließe-Button.*/
 
-//Damit das Fenster, wenn es nicht geschlossen wurde, in die nächste Epoche reicht. 
+//Damit das Fenster, wenn es nicht geschlossen wurde, nicht in die nächste Epoche reicht. 
 ScrollTrigger.create({
   trigger: container,
   start: "right center",
