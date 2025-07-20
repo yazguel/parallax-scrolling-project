@@ -90,11 +90,12 @@ function getMarktMaxScrollX() {
   return mAlter.scrollWidth - window.innerWidth - markt.offsetLeft;
 }
 
-gsap.to("#markt", {
+gsap.to("#wolken", {
   x: () => -getMarktMaxScrollX() * -0.679,
+    xPercent: -30,
   ease: "none",
   scrollTrigger: {
-    trigger: "#trigger",
+    trigger: "#mittelalter",
     start: "left right-=610",
     end: "right left",
     scrub: true,
@@ -103,6 +104,8 @@ gsap.to("#markt", {
     markers: true
   }
 });
+
+
 
   gsap.to("#presse", {
     x: () => -getMarktMaxScrollX() * -0.679,

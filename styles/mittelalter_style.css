@@ -1,38 +1,33 @@
 #mittelalter {
-    position: relative;
-    width: 576vw;
-    height: 100%;
-    border: none;
-    overflow: hidden;
-}
-
-.mittelalterebene {
-    position: absolute;
-    width: 300vw;
-    height: 100%;
-    top: 0;
-    left: 0;
-    border: none;
-}
-
-#wolken {
     background-image: url("../images/mittelalter/wolken.jpg");
     background-repeat: repeat-x;
-    background-position: left bottom;
-    background-size: auto 100%;
+    position: relative;
+    width: 410vw;
+    background-size: 20%;
     border: none;
-    z-index: 1;
-    width: 800vw;
+    overflow:hidden;
+
+
+    z-index: 5;
 }
+
 
 #markt {
-    position:absolute;
-    height: 100%;
-    width: 100vw;
-    overflow: hidden;
-    z-index:2;
-}
 
+
+    background-image: url("../images/mittelalter/mittelaltermark_pixelart_final.png");
+    position: absolute;
+    top: 15%;
+    left: 0;
+    right: -70%;
+    bottom: 0;
+    background-repeat: repeat-x;
+    background-size: 10%;
+    background-position: left center;
+    pointer-events: none;
+    z-index: 6;
+    overflow: hidden;
+}
 
 #presse {
     position:absolute;
@@ -40,8 +35,8 @@
     width: 75vw;
     overflow: hidden;
     z-index:9;
-    left: 450px;
-    top: 430px;
+    left: -700px;
+    top: 600px;
 }
 
 #mönch {
@@ -50,15 +45,16 @@
     width: 75vw;
     overflow: hidden;
     z-index:8;
-    left: 700px;
-    top: 400px;
+    left: -450px;
+    top: 600px;
+
 }
 
 #charecter {
   position: fixed;
   height: 100%;
   width: 100%;
-  top: 80px;
+  top: 200px;
   left: 0;
   background-image: url("../images/mittelalter/charakter-removebg-preview.png");
   background-repeat: no-repeat;
