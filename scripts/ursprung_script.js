@@ -2,7 +2,7 @@ gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
 window.addEventListener("DOMContentLoaded", () => {
 
-  const zoomTarget = document.querySelector(".zoom-overlay .zoom-target"); 
+  const zoomTarget = document.querySelector(".zoom-target"); 
 
   // timeline für den ursprungsabschnitt (sprechblase, charakterwechsel, zoom)
   const zoomTimeline = gsap.timeline({

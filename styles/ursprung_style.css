@@ -86,7 +86,7 @@
 }
 
 .zoom-overlay {
-  position: absolute; /* NICHT fixed */
+  position: absolute; 
   top: 0;
   left: 0;
   width: 100%;
@@ -104,7 +104,7 @@
   background: rgb(36, 18, 7);
   opacity: 0;
   pointer-events: none;
-  z-index: 6; /* zwischen Höhlenbild (z-index: 2?) und Char/Sprechblasen (z-index: 10+) */
+  z-index: 6; 
 }
 
 .ursprung-sprechblase {
