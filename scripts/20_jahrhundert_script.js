@@ -4,6 +4,10 @@ const skyline = document.querySelector(".skyline");
 const container = document.querySelector("#zwanzigstes_jahrhundert");
 const popup = document.querySelector("#openPopup");
 
+ScrollTrigger.defaults({
+  markers: false
+});
+
 //=== Parallax Effekt ==========================================
 function getCityScrollAmount() {
   return (container.scrollWidth - window.innerWidth);
