@@ -11,12 +11,6 @@ function closeDesktop(){
   document.body.style.overflow = 'auto' 
 }
 
-const phone = document.getElementById('phone')
-
-function call(){
-  
-}
-
 
 const totalVHh = 10700;
 const totalDurationh = 1070; // Die Timeline dauert 100 Sekunden (entspricht 10000vh)
