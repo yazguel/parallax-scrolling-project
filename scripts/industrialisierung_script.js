@@ -5,14 +5,14 @@ function getIndustrieScrollAmount() {
 
 const settings_industrialisierung = [
   { selector: "#ebene1", speed: -1.28 },
-  { selector: "#ebene2", speed: -1.4 },
-  { selector: "#ebene3", speed: -1.26 },
-  { selector: "#ebene4", speed: -1.1 },
-  { selector: "#ebene5", speed: -0.9 },
-  { selector: "#ebene6", speed: -0.3 },
-  { selector: "#ebene7", speed: 0.3 },
-  { selector: "#ebene8", speed: 0.6 },
-  { selector: "#ebene9", speed: 0 },
+  //{ selector: "#ebene2", speed: -0.7 },
+  { selector: "#ebene3", speed: -1.27 },
+  { selector: "#ebene4", speed: -1.2 },
+  { selector: "#ebene5", speed: -1.1 },
+  { selector: "#ebene6", speed: -0.8 },
+  { selector: "#ebene7", speed: -0.4 },
+  { selector: "#ebene8", speed: 0 },
+  //{ selector: "#ebene9", speed: -1 },
 ];
 
 
@@ -28,10 +28,43 @@ settings_industrialisierung.forEach(({ selector, speed }) => {
         scrub: true,
         containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
         invalidateOnRefresh: true,
-        markers: true
+        markers: false
     }
   });
 }); 
+
+//Wolken
+gsap.to("#ebene2", {
+    backgroundPosition: () => `${getIndustrieScrollAmount()}px bottom`,
+    ease: "none",
+    duration: 300,
+    repeat: -1,
+    scrollTrigger: {
+        trigger: "#industrialisierung",
+        start: "left right",
+        end: "right left",
+        scrub: false,
+        containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
+        invalidateOnRefresh: true,
+        markers: false
+    }
+  });
+
+  gsap.to("#ebene9", {
+    backgroundPosition: () => `${getIndustrieScrollAmount()}px bottom`,
+    ease: "none",
+    duration: 500,
+    repeat: -1,
+    scrollTrigger: {
+        trigger: "#industrialisierung",
+        start: "left right",
+        end: "right left",
+        scrub: false,
+        containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
+        invalidateOnRefresh: true,
+        markers: false
+    }
+  });
 
 //Lok
  gsap.to(".lok_wrapper", {
@@ -44,7 +77,7 @@ settings_industrialisierung.forEach(({ selector, speed }) => {
         scrub: true,
         containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
         invalidateOnRefresh: true,
-        markers: true
+        markers: false
     }
   });
 
@@ -59,7 +92,7 @@ settings_industrialisierung.forEach(({ selector, speed }) => {
         scrub: true,
         containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
         invalidateOnRefresh: true,
-        markers: true
+        markers: false
     }
   });
 
@@ -73,10 +106,10 @@ settings_industrialisierung.forEach(({ selector, speed }) => {
   const currentSrc = lokImage.getAttribute("src");
 
   if (currentSrc.includes("aussen")) {
-    lokImage.setAttribute("src", "/images/industrialisierung/Lok_spriteSheet64_innen.png");
+    lokImage.setAttribute("src", "/images/industrialisierung/Lok_innen_final_spritesheet.png");
     button.innerHTML = "Außenansicht<br>Lok";
   } else {
-    lokImage.setAttribute("src", "/images/industrialisierung/Lok_spriteSheet64_aussen.png");
+    lokImage.setAttribute("src", "/images/industrialisierung/Lok_aussen_final_spritesheet.png");
     button.innerHTML = "Innenansicht<br>Dampfmaschine";
   }
 }
@@ -93,12 +126,15 @@ gsap.to(button, {
         scrub: true,
         containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
         invalidateOnRefresh: true,
-        markers: true
+        markers: false
     }
   });
-  document.addEventListener("click", e => {
+
+  //zum Debuggen
+document.addEventListener("click", e => {
   console.log("Klick erkannt auf:", e.target);
 });
+
 
   //Sprechblasen
 
@@ -113,7 +149,7 @@ gsap.to(button, {
         scrub: true,
         containerAnimation: horizontalScrollTween, //stellt sicher, dass das div für Industrialisierung mit Markern erkannt wird. Marker relativ zur horizontalen tween Animation
         invalidateOnRefresh: true,
-        markers: true
+        markers: false
     }
   });
     //Sprechblase 1
@@ -123,7 +159,7 @@ gsap.to(button, {
     start: "left left",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    markers: true,
+    markers: false,
     onEnter: () => {
       gsap.fromTo("#industrialisierung_sprechblase1", 
         { opacity: 0 }, 
@@ -154,7 +190,7 @@ gsap.to(button, {
     start: "left left",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    markers: true,
+    markers: false,
     onEnter: () => {
       gsap.fromTo("#industrialisierung_sprechblase2", 
         { opacity: 0 }, 
@@ -185,7 +221,7 @@ gsap.to(button, {
     start: "left left",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    markers: true,
+    markers: false,
     onEnter: () => {
       gsap.fromTo("#industrialisierung_sprechblase3", 
         { opacity: 0 }, 
@@ -216,7 +252,7 @@ gsap.to(button, {
     start: "left left",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    markers: true,
+    markers: false,
     onEnter: () => {
       gsap.fromTo("#industrialisierung_sprechblase4", 
         { opacity: 0 }, 
@@ -239,5 +275,63 @@ gsap.to(button, {
       );
     }
   });
+
+
+   //Infoboxen
+    //Infobox 1
+ScrollTrigger.create({
+  trigger: "#industrialisierung_info1",
+  containerAnimation: horizontalScrollTween,
+  start: "right right",
+  end: "left right",
+  toggleActions: "play none none reverse",
+  invalidateOnRefresh: true,
+  onEnter: () => gsap.fromTo("#industrialisierung_info1",
+      {
+      top: "+5vh",
+      opacity: 0
+      },
+      {
+      top:"20vh",
+      opacity: 1,
+      duration: 0.8,
+      ease: "back.out(2)"
+      }
+  ),
+  onLeaveBack: () => gsap.to("#industrialisierung_info1", {
+      top: "+5vh",
+      opacity: 0,
+      duration: 0.4,
+      ease: "power1.in"
+  }) 
+});
+      //Infobox 2
+ScrollTrigger.create({
+  trigger: "#industrialisierung_info2",
+  containerAnimation: horizontalScrollTween,
+  start: "right right",
+  end: "left right",
+  toggleActions: "play none none reverse",
+  invalidateOnRefresh: true,
+  onEnter: () => gsap.fromTo("#industrialisierung_info2",
+      {
+      top: "+5vh",
+      opacity: 0
+      },
+      {
+      top:"20vh",
+      opacity: 1,
+      duration: 0.8,
+      ease: "back.out(2)"
+      }
+  ),
+  onLeaveBack: () => gsap.to("#industrialisierung_info2", {
+      top: "+5vh",
+      opacity: 0,
+      duration: 0.4,
+      ease: "power1.in"
+  }) 
+});
+
 
 

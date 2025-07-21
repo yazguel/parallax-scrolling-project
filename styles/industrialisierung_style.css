@@ -20,7 +20,7 @@
 }
 
 #ebene1 {
-    background-image: url("../images/industrialisierung/Ebene8_Himmel.png");
+    background-image: url("../images/industrialisierung/Ebene_8_Himmel_klein.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -29,7 +29,7 @@
 }
 
 #ebene2 {
-    background-image: url("../images/industrialisierung/Ebene7_Wolken.png");
+    background-image: url("../images/industrialisierung/Ebene_7_Wolken_klein.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -38,7 +38,7 @@
 }
 
 #ebene3 {
-    background-image: url("../images/industrialisierung/Ebene6_Hügel_ganz_im_HIntergrund.png");
+    background-image: url("../images/industrialisierung/Ebene_6_Hügel_ganz_im_Hintergrund_klein.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -47,7 +47,7 @@
 }
 
 #ebene4 {
-    background-image: url("../images/industrialisierung/Ebene_5_vorletzte_Hügelebene_mit_Kirche.png");
+    background-image: url("../images/industrialisierung/Ebene_5_vorletzte_Hügelebene_mit_Kirche_klein.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -56,7 +56,7 @@
 }
 
 #ebene5 {
-    background-image: url("../images/industrialisierung/Ebene_4_Hügel_mit_Wald_und_Fabriken.png");
+    background-image: url("../images/industrialisierung/Ebene_4_Huegel_mit_Wald_und_Fabriken_klein_gif.gif");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -65,7 +65,7 @@
 }
 
 #ebene6 {
-    background-image: url("../images/industrialisierung/Ebene3_Feld_und_erster_Hügel.png");
+    background-image: url("../images/industrialisierung/Ebene_3_Feld_und_erster_Huegel_klein.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -74,7 +74,7 @@
 }
 
 #ebene7 {
-    background-image: url("../images/industrialisierung/Ebene2_Büsche_am_Gleis.png");
+    background-image: url("../images/industrialisierung/Ebene_2_Buesche_am_Gleis_klein.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -83,7 +83,7 @@
 }
 
 #ebene8 {
-    background-image: url("../images/industrialisierung/Ebene1_Gleisbett_mit_Boden.png");
+    background-image: url("../images/industrialisierung/Ebene_1_Gleisbett_mit_Boden_klein.png");
     background-repeat: repeat-x;
     background-position: left bottom;
     background-size: auto 100%;
@@ -91,16 +91,24 @@
     z-index: 8;
 }
 
+#ebene9 {
+    background-image: url("../images/industrialisierung/Ebene_7_Wolken2_klein.png");
+    background-repeat: repeat-x;
+    background-position: left bottom;
+    background-size: auto 100%;
+    border: none;
+    z-index: 1;
+}
+
+
 /* Lok */
 .lok_wrapper {
     position:absolute;
     height: 100%;
-    width: 75vw;
+    width: 150vh;
     overflow: hidden;
     z-index:9;
 }
-
-
 
 .lok_spritesheet {
     height: 100vh;
@@ -113,7 +121,9 @@
     font-size: 9px;
     z-index: 8;
     top: 20vh;
-    left: 10vw;
+    left: 30vw;
+    padding-left: 2vw;
+    opacity: 0;
 }
 
 #industrialisierung_info2 {
@@ -121,7 +131,9 @@
     font-size: 9px;
     z-index: 8;
     top: 20vh;
-    right: 10vw;
+    right: 30vw;
+    padding-left: 2vw;
+    opacity: 0;
 }
 
 /* Sprechblasen */
@@ -215,6 +227,7 @@
     height: 6vh;
     width: 22vh;
     z-index: 11;
+    cursor: pointer;
 }
 
 
