@@ -21,10 +21,10 @@ settingsz.forEach(({ selector, speed }) => {
         scrub: true,
         containerAnimation: horizontalScrollTween, 
         invalidateOnRefresh: true,
-        markers: true
+        markers: false
     }
   });
-}); 
+});
 
 
 
@@ -39,7 +39,7 @@ const tlzukunft = gsap.timeline({
       end:`+=${totalVWz}vw`,
       pin: true,
       scrub: true,
-      markers: true,
+      markers: false,
       containerAnimation: horizontalScrollTween,
     }
 });

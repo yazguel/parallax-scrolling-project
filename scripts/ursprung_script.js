@@ -12,7 +12,8 @@ window.addEventListener("DOMContentLoaded", () => {
       end: "+=700%",           // länge der scrollanimation
       scrub: true,              // synchron zur scrollposition
       pin: true,                // section bleibt fixiert
-      anticipatePin: 1          // verhindert layout-sprünge
+      anticipatePin: 1,          // verhindert layout-sprünge
+      markers: false,
     }
   });
 
@@ -30,9 +31,9 @@ window.addEventListener("DOMContentLoaded", () => {
 
     //  Char1 verschwindet, Char2 erscheint mit Pop-Effekt
     .to(".char1", { opacity: 0, duration: 0.8 }, "+=0.8")
-    .fromTo(".char2", 
-      { scale: 0, opacity: 1 }, 
-      { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.7)" }, 
+    .fromTo(".char2",
+      { scale: 0, opacity: 1 },
+      { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.7)" },
       "<+0.2"
     )
 
@@ -69,9 +70,9 @@ window.addEventListener("DOMContentLoaded", () => {
 
     //  Char2 verschwindet, Char3 kommt ins Bild
     .to(".char2", { opacity: 0, duration: 0.8 }, "+=1")
-    .fromTo(".char3", 
-      { scale: 0, opacity: 1 }, 
-      { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.7)" }, 
+    .fromTo(".char3",
+      { scale: 0, opacity: 1 },
+      { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.7)" },
       "<+0.2"
     )
 
@@ -106,13 +107,14 @@ window.addEventListener("DOMContentLoaded", () => {
       ease: "power1.inOut"
     }, "+=0.5") // leicht verzögert nach Ausblenden
 
-    
-  
+
+
   // timelinepunkt „ursprung“ aktiv halten solange der bereich sichtbar ist
   ScrollTrigger.create({
     trigger: ".zoom-section",
     start: "top top",
     end: "bottom bottom",
+    markers: false,
     onEnter: () => {
       timelineItems.forEach((el, i) => el.classList.toggle("active", i === 0));
     },
@@ -126,6 +128,7 @@ window.addEventListener("DOMContentLoaded", () => {
   ScrollTrigger.create({
     trigger: horizontalWrapper,
     start: "top top",
+    markers: false,
     onEnter: () => {
       if (horizontalScrollTween.progress() < 0.01) {
         horizontalScrollTween.invalidate().progress(0);
@@ -141,5 +144,3 @@ window.addEventListener("DOMContentLoaded", () => {
   spacer.style.height = `${totalScroll + 1500}px`;
   document.body.appendChild(spacer);
 });
-
-

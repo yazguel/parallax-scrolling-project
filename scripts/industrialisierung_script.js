@@ -286,6 +286,7 @@ ScrollTrigger.create({
   end: "left right",
   toggleActions: "play none none reverse",
   invalidateOnRefresh: true,
+    markers: false,
   onEnter: () => gsap.fromTo("#industrialisierung_info1",
       {
       top: "+5vh",
@@ -303,7 +304,7 @@ ScrollTrigger.create({
       opacity: 0,
       duration: 0.4,
       ease: "power1.in"
-  }) 
+  })
 });
       //Infobox 2
 ScrollTrigger.create({
@@ -313,6 +314,7 @@ ScrollTrigger.create({
   end: "left right",
   toggleActions: "play none none reverse",
   invalidateOnRefresh: true,
+    markers: false,
   onEnter: () => gsap.fromTo("#industrialisierung_info2",
       {
       top: "+5vh",
@@ -330,8 +332,5 @@ ScrollTrigger.create({
       opacity: 0,
       duration: 0.4,
       ease: "power1.in"
-  }) 
+  })
 });
-
-
-

@@ -29,23 +29,24 @@ const antikePanel = document.getElementById("antike");
             start: "left right",
             end: "right left",
             scrub: true,
-            // markers: true
+            markers: false,
         }
     }
     );
 
    gsap.fromTo(".pferd-wrapper",
-    { x: "-90vw", opacity: 1}, // Startet 
+    { x: "-90vw", opacity: 1}, // Startet
     {
-        x: "200vw", 
+        x: "200vw",
         opacity: 1, // Wird beim Hereinkommen sichtbar
         ease: "none",
         scrollTrigger: {
             trigger: "#antike",
             containerAnimation: horizontalScrollTween,
-            start: "left right", 
-            end: "right+=100vw left",    
+            start: "left right",
+            end: "right+=100vw left",
             scrub: true,
+            markers: false,
             onEnter: () => {
                 gsap.to(".pferd-wrapper", { opacity: 1, duration: 0.5 }); // Schnell einblenden
                 gsap.to(".pferd-anim", { opacity: 0, duration: 0.1 }); // Stelle sicher, dass Lauf-Animation aus ist
@@ -98,8 +99,9 @@ const antikePanel = document.getElementById("antike");
             containerAnimation: horizontalScrollTween,
             start: "left+=23% center", // Startet
             end: "left+=25% center",   // Endet kurz danach
-            toggleActions: 'play none none reverse', 
+            toggleActions: 'play none none reverse',
             invalidateOnRefresh: true,
+            markers: false,
             onEnter: () => {
                 const tl = gsap.timeline();
 
@@ -120,7 +122,7 @@ const antikePanel = document.getElementById("antike");
                 opacity: 0,
                 duration: 0.4,
                 ease: "power1.in"
-                }, "+=5"); // Wartezeit, bevor es verschwindet 
+                }, "+=5"); // Wartezeit, bevor es verschwindet
             },
             onLeaveBack: () => gsap.to(".schwert", {
                 top: "-20%", // Geht wieder nach oben
@@ -129,7 +131,7 @@ const antikePanel = document.getElementById("antike");
                 ease: "power1.in"
             })
         });
-    
+
 
 // --- SPRECHBLASE Animation (antike-sprechblase) ---
         ScrollTrigger.create({
@@ -139,6 +141,7 @@ const antikePanel = document.getElementById("antike");
             end: "left+=80% center",   // Endet kurz danach
             toggleActions: 'play none none reverse', // Hier ist das restart-Verhalten
             invalidateOnRefresh: true,
+            markers: false,
             onEnter: () => {
                 const tl = gsap.timeline();
 
@@ -177,6 +180,7 @@ const antikePanel = document.getElementById("antike");
     end: 'left+=60% center',
     toggleActions: 'play none none reverse',
     invalidateOnRefresh: true,
+    markers: false,
     onEnter: () => gsap.fromTo('#antike .info1_a',
         {
         bottom: '-100px',
@@ -205,6 +209,7 @@ const antikePanel = document.getElementById("antike");
     end: 'left+=60% center',
     toggleActions: 'play none none reverse',
     invalidateOnRefresh: true,
+    markers: false,
     onEnter: () => gsap.fromTo('#antike .info2_a',
         {
         bottom: '-100px',
@@ -233,6 +238,7 @@ const antikePanel = document.getElementById("antike");
     end: 'left+=100% center',
     toggleActions: 'play none none reverse',
     invalidateOnRefresh: true,
+    markers: false,
     onEnter: () => gsap.fromTo('#antike .info3_a',
         {
         bottom: '-100px',
@@ -261,6 +267,7 @@ const antikePanel = document.getElementById("antike");
     end: 'left+=100% center',
     toggleActions: 'play none none reverse',
     invalidateOnRefresh: true,
+    markers: false,
     onEnter: () => gsap.fromTo('#antike .info4_a',
         {
         bottom: '-100px',

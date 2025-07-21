@@ -38,7 +38,7 @@ zwanzigstes_Jhr_settings.forEach(({selector,speed}) => {
       scrub: true,
       containerAnimation: horizontalScrollTween,
       invalidateOnRefresh: true,
-      markers: true,
+      markers: false,
     }
   });
 });
@@ -48,7 +48,7 @@ zwanzigstes_Jhr_settings.forEach(({selector,speed}) => {
 //Die Größe der Wolken je nach Fenstergröße skalieren
 const clouds = document.querySelectorAll(".sky");
 clouds.forEach(cloud => {
-  const cloudWidth = cloud.offsetWidth;  
+  const cloudWidth = cloud.offsetWidth;
 
   // Nur skalieren, wenn Fenster kleiner 500px ist
   if (window.innerHeight < 500) {
@@ -71,9 +71,9 @@ gsap.to(".autoWrapper, .box1, .popupWrapper", {
       scrub: true,
       containerAnimation: horizontalScrollTween,
       invalidateOnRefresh: true,
-      markers: true
+      markers: false
   }
-}); 
+});
 
 //Auto Spritesheet-Animation
 gsap.to (".auto_spritesheet", {
@@ -85,14 +85,14 @@ gsap.to (".auto_spritesheet", {
       start: "left-=1500 left",
       end: "right+=1400 right",
       containerAnimation: horizontalScrollTween,
-      scrub: 1,  
+      scrub: 1,
       toggleActions: "play pause resume reset",
       invalidateOnRefresh: true,
     }
 });
-  
 
-// Man kann auf die einzelnen Eigenschaften width, height, top, left ... zugreifen 
+
+// Man kann auf die einzelnen Eigenschaften width, height, top, left ... zugreifen
 const straße = stadt.getBoundingClientRect();
 const auto = document.querySelector(".autoWrapper");
 
@@ -122,7 +122,7 @@ ScrollTrigger.create({
   end: "left+=" + (container.scrollWidth * 0.85) + " left",
   onEnter: () => box1.innerHTML = "Willkommen im 20. Jahrhundert!<br>Ein Zeitalter voller Fortschritte<br>und Erfindungen, die das Leben der<br> Menschen nachhaltig verändert haben.",
   onEnterBack: () => box1.innerHTML = "Willkommen im 20. Jahrhundert!<br>Ein Zeitalter voller Fortschritte<br>und Erfindungen, die das Leben der<br> Menschen nachhaltig verändert haben.",
-  markers: true
+  markers: false
 });
 
 ScrollTrigger.create({
@@ -137,7 +137,7 @@ ScrollTrigger.create({
     opacity:1
   }),
 
-  markers: true,
+  markers: false,
 });
 
 ScrollTrigger.create({
@@ -145,10 +145,10 @@ ScrollTrigger.create({
   containerAnimation: horizontalScrollTween,
   start: "left+=" + (container.scrollWidth * 0.25) + " left",
   end: "left+=" + (container.scrollWidth * 0.41) + " left",
-  onEnter: () => {box1.innerHTML = "Das Internet ist ein riesiges<br>Netzwerk aus Computern und zählt<br>zu den bedeutesten Erfindungen.", 
+  onEnter: () => {box1.innerHTML = "Das Internet ist ein riesiges<br>Netzwerk aus Computern und zählt<br>zu den bedeutesten Erfindungen.",
                  gsap.to(box1, {opacity:1})},
   onEnterBack: () => box1.innerHTML = "Das Internet ist ein riesiges<br>Netzwerk aus Computern und zählt<br>zu den bedeutesten Erfindungen.",
-  markers: true
+  markers: false
 });
 
 ScrollTrigger.create({
@@ -158,7 +158,7 @@ ScrollTrigger.create({
   end: "left+=" + (container.scrollWidth * 0.7) + " left",
   onEnter: () => box1.innerHTML = "Klicke hier, um die allererste<br>Webseite zu sehen.",
   onEnterBack: () => box1.innerHTML = "Klicke hier, um die allererste<br>Webseite zu sehen.",
-  markers: true
+  markers: false
 });
 
 ScrollTrigger.create({
@@ -168,7 +168,7 @@ ScrollTrigger.create({
   end: "left+=" + (container.scrollWidth * 0.75) + " left",
   onEnter: () => box1.innerHTML = "Und die technologische Entwicklung<br>ist noch lange nicht am Ende…",
   onEnterBack: () => box1.innerHTML = "Und die technologische Entwicklung<br>ist noch lange nicht am Ende…",
-  markers: true
+  markers: false
 });
 
 ScrollTrigger.create({
@@ -183,7 +183,7 @@ ScrollTrigger.create({
     opacity:1
   }),
 
-  markers: true,
+  markers: false,
 });
 
 

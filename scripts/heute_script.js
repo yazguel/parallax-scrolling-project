@@ -39,7 +39,7 @@ settingsh.forEach(({selector, speed}) => {
         scrub: true,
         containerAnimation: horizontalScrollTween, 
         invalidateOnRefresh: true,
-        markers: true
+        markers: false
     }
   });
 })
@@ -51,7 +51,7 @@ const tlToday = gsap.timeline({
       end: `+=${totalVHh}vh`, // wie lange der Scrollbereich sein soll
       pin: true,
       scrub: true,
-      markers: true, // nur zur visuellen Kontrolle
+      markers: false, // nur zur visuellen Kontrolle
       containerAnimation: horizontalScrollTween,
     }
 })
@@ -109,4 +109,3 @@ tlToday
 .to("#cloud", { opacity: 0, duration: 10 *vhToSech}, 11000 * vhToSech)
 .to("#characterH", {opacity: 0, duration: 300 *vhToSech}, 10700 *vhToSech)
 .to("#btn", {opacity: 0, duration: 300 *vhToSech}, 11000 *vhToSech)
-

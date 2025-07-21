@@ -1,5 +1,5 @@
- gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
- 
+gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
+
  // horizontale elemente vorbereiten
     const horizontalWrapper = document.querySelector(".horizontal-wrapper");
     const horizontalSection = document.querySelector(".horizontal-scroll-section");
@@ -14,7 +14,7 @@
         let horizontalSectionWidth = horizontalSection.scrollWidth; //scrollWidth --> width of an element, including padding, excluding borders, scrollbars or margins
         return -(horizontalSectionWidth - window.innerWidth);
     }
-    
+
       // horizontales Scrollen für die Slides (Epochen)
     const horizontalScrollTween = gsap.to(horizontalSection, {
         x: getScrollAmount,
@@ -39,6 +39,7 @@
         trigger: ".zoom-section",
         start: "top top",
         end: "bottom bottom",
+        markers: false,
         onEnter: () => {
             timelineItems.forEach((el, i) => el.classList.toggle("active", i === 0));
         },
@@ -66,6 +67,7 @@ sections.forEach((section, i) => {
             trigger: section,
             start: "top center",
             end: "bottom center",
+            markers: false,
             onEnter: () => setActive(i),
             onEnterBack: () => setActive(i)
         });
@@ -76,6 +78,7 @@ sections.forEach((section, i) => {
             containerAnimation: horizontalScrollTween,
             start: "left center",
             end: "right center",
+            markers: false,
             onEnter: () => setActive(i),
             onEnterBack: () => setActive(i)
         });
@@ -147,6 +150,7 @@ timelineItems.forEach(item => {
     ScrollTrigger.create({
         trigger: horizontalWrapper,
         start: "top top",
+        markers: false,
         onEnter: () => {
             if (horizontalScrollTween.progress() < 0.01) {
                 horizontalScrollTween.invalidate().progress(0);
@@ -304,24 +308,23 @@ timelineItems.forEach(item => {
     containerAnimation: horizontalScrollTween,
     markers: false,
     onEnter: () => {
-      gsap.to("#uhr6",  
+      gsap.to("#uhr6",
         { opacity: 1, duration: 0.4, ease: "power1.in" }
       );
     },
     onLeave: () => {
-      gsap.to("#uhr6", 
+      gsap.to("#uhr6",
         { opacity: 0, duration: 0.4, ease: "power1.in" }
       );
     },
     onEnterBack: () => {
-      gsap.to("#uhr6", 
+      gsap.to("#uhr6",
         { opacity: 1, duration: 0.00000001, ease: "power1.in" }
       );
     },
     onLeaveBack: () => {
-      gsap.to("#uhr6", 
+      gsap.to("#uhr6",
         { opacity: 0, duration: 0.4, ease: "power1.in" }
       );
     }
   });
-
