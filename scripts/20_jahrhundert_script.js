@@ -359,7 +359,7 @@ ScrollTrigger.create({
   trigger: container,
   start: "right center",
   end: "right center+=150px",
-  markers: true,
+  markers: false,
   containerAnimation: horizontalScrollTween,
   onLeave: () => gsap.to(img, {
     opacity: 0,
