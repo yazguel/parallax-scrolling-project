@@ -30,7 +30,7 @@
         animation:horizontalScrollTween,
         scrub:1,
         invalidateOnRefresh:true,
-        //markers:true
+        markers: false
     })
 
 
@@ -47,14 +47,14 @@
         }
     });
 
-  
+
 // ==============================
 // ScrollTrigger für Timeline
 // ==============================
 
 // Alle Abschnitte (vertikal & horizontal) in Reihenfolge
 const sections = [
-    document.querySelector(".zoom-section"), 
+    document.querySelector(".zoom-section"),
     ...document.querySelectorAll(".horizontal-slide")
 ];
 
@@ -164,24 +164,24 @@ timelineItems.forEach(item => {
     start: "right right",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    //markers: true,
+    markers: false,
     onEnter: () => {
-      gsap.to("#uhr1",  
+      gsap.to("#uhr1",
         { opacity: 1, duration: 0.4, ease: "power1.in" }
       );
     },
     onLeave: () => {
-      gsap.to("#uhr1", 
+      gsap.to("#uhr1",
         { opacity: 0, duration: 0.4, ease: "power1.in" }
       );
     },
     onEnterBack: () => {
-      gsap.to("#uhr1", 
+      gsap.to("#uhr1",
         { opacity: 1, duration: 0.4, ease: "power1.in" }
       );
     },
     onLeaveBack: () => {
-      gsap.to("#uhr1", 
+      gsap.to("#uhr1",
         { opacity: 0, duration: 0.4, ease: "power1.in" }
       );
     }
@@ -192,24 +192,24 @@ timelineItems.forEach(item => {
     start: "right right",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    //markers: true,
+    markers: false,
     onEnter: () => {
-      gsap.to("#uhr2",  
+      gsap.to("#uhr2",
         { opacity: 1, duration: 0.4, ease: "power1.in" }
       );
     },
     onLeave: () => {
-      gsap.to("#uhr2", 
+      gsap.to("#uhr2",
         { opacity: 0, duration: 0.4, ease: "power1.in" }
       );
     },
     onEnterBack: () => {
-      gsap.to("#uhr2", 
+      gsap.to("#uhr2",
         { opacity: 1, duration: 0.4, ease: "power1.in" }
       );
     },
     onLeaveBack: () => {
-      gsap.to("#uhr2", 
+      gsap.to("#uhr2",
         { opacity: 0, duration: 0.4, ease: "power1.in" }
       );
     }
@@ -220,24 +220,24 @@ timelineItems.forEach(item => {
     start: "right right",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    //markers: true,
+    markers: false,
     onEnter: () => {
-      gsap.to("#uhr3",  
+      gsap.to("#uhr3",
         { opacity: 1, duration: 0.4, ease: "power1.in" }
       );
     },
     onLeave: () => {
-      gsap.to("#uhr3", 
+      gsap.to("#uhr3",
         { opacity: 0, duration: 0.4, ease: "power1.in" }
       );
     },
     onEnterBack: () => {
-      gsap.to("#uhr3", 
+      gsap.to("#uhr3",
         { opacity: 1, duration: 0.4, ease: "power1.in" }
       );
     },
     onLeaveBack: () => {
-      gsap.to("#uhr3", 
+      gsap.to("#uhr3",
         { opacity: 0, duration: 0.4, ease: "power1.in" }
       );
     }
@@ -248,24 +248,24 @@ timelineItems.forEach(item => {
     start: "right right",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    //markers: true,
+    markers: false,
     onEnter: () => {
-      gsap.to("#uhr4",  
+      gsap.to("#uhr4",
         { opacity: 1, duration: 0.4, ease: "power1.in" }
       );
     },
     onLeave: () => {
-      gsap.to("#uhr4", 
+      gsap.to("#uhr4",
         { opacity: 0, duration: 0.4, ease: "power1.in" }
       );
     },
     onEnterBack: () => {
-      gsap.to("#uhr4", 
+      gsap.to("#uhr4",
         { opacity: 1, duration: 0.4, ease: "power1.in" }
       );
     },
     onLeaveBack: () => {
-      gsap.to("#uhr4", 
+      gsap.to("#uhr4",
         { opacity: 0, duration: 0.4, ease: "power1.in" }
       );
     }
@@ -275,34 +275,34 @@ timelineItems.forEach(item => {
     start: "right right",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    //markers: true,
+    markers: false,
     onEnter: () => {
-      gsap.to("#uhr5",  
+      gsap.to("#uhr5",
         { opacity: 1, duration: 0.4, ease: "power1.in" }
       );
     },
     onLeave: () => {
-      gsap.to("#uhr5", 
+      gsap.to("#uhr5",
         { opacity: 0, duration: 0.4, ease: "power1.in" }
       );
     },
     onEnterBack: () => {
-      gsap.to("#uhr5", 
+      gsap.to("#uhr5",
         { opacity: 1, duration: 0.00000001, ease: "power1.in" }
       );
     },
     onLeaveBack: () => {
-      gsap.to("#uhr5", 
+      gsap.to("#uhr5",
         { opacity: 0, duration: 0.4, ease: "power1.in" }
       );
     }
   });
-    ScrollTrigger.create({
+  ScrollTrigger.create({
     trigger: "#heute",
     start: "right right",
     end: "right left",
     containerAnimation: horizontalScrollTween,
-    //markers: true,
+    markers: false,
     onEnter: () => {
       gsap.to("#uhr6",  
         { opacity: 1, duration: 0.4, ease: "power1.in" }
