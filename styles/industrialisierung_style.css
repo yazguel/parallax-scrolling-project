@@ -137,7 +137,7 @@
 }
 
 /* Sprechblasen */
-.sprechblase {
+.industrialisierung_sprechblase {
     position: absolute;
     background: #ffffff;
     border: 4px solid #000000;
@@ -151,9 +151,13 @@
     box-shadow: 5px 5px 0px #000000;
     z-index: 12;
     opacity: 0; /* Anfangs unsichtbar */
+
+    /* Positionierung Sprechblasen */
+    left: 59vh;
+    bottom: 50vh;
 }
 
-.sprechblase::before {
+.industrialisierung_sprechblase::before {
     content: "";
     position: absolute;
     bottom: -24px;
@@ -167,7 +171,7 @@
 }
 
 /*Dreieck unten*/
-.sprechblase::after {
+.industrialisierung_sprechblase::after {
     content: "";
     position: absolute;
     bottom: -40px;
@@ -179,12 +183,6 @@
     z-index: 12;
 }
 
-/* Positionierung Sprechblasen */
-.industrialisierung_sprechblase {
-    font-size: 11px;
-    left: 59vh;
-    bottom: 50vh;
-}
 
 /* Trigger Marker für das Ein- und Ausblenden der Sprechblasen */
 .trigger_marker{
