@@ -7,12 +7,12 @@ function getIndustrieScrollAmount() {
 const settings_industrialisierung = [
   { selector: "#ebene1", speed: -1.28 },
   //{ selector: "#ebene2", speed: -0.7 },
-  { selector: "#ebene3", speed: -1.26 },
-  { selector: "#ebene4", speed: -1.1 },
-  { selector: "#ebene5", speed: -0.9 },
-  { selector: "#ebene6", speed: -0.3 },
-  { selector: "#ebene7", speed: 0.3 },
-  { selector: "#ebene8", speed: 0.6 },
+  { selector: "#ebene3", speed: -1.27 },
+  { selector: "#ebene4", speed: -1.2 },
+  { selector: "#ebene5", speed: -1.1 },
+  { selector: "#ebene6", speed: -0.8 },
+  { selector: "#ebene7", speed: -0.4 },
+  { selector: "#ebene8", speed: 0 },
   //{ selector: "#ebene9", speed: -1 },
 ];
 
@@ -37,7 +37,7 @@ settings_industrialisierung.forEach(({ selector, speed }) => {
 gsap.to("#ebene2", {
     backgroundPosition: () => `${getIndustrieScrollAmount()}px bottom`,
     ease: "none",
-    duration: 100,
+    duration: 300,
     repeat: -1,
     scrollTrigger: {
         trigger: "#industrialisierung",
@@ -53,7 +53,7 @@ gsap.to("#ebene2", {
   gsap.to("#ebene9", {
     backgroundPosition: () => `${getIndustrieScrollAmount()}px bottom`,
     ease: "none",
-    duration: 300,
+    duration: 500,
     repeat: -1,
     scrollTrigger: {
         trigger: "#industrialisierung",
