@@ -10,6 +10,32 @@ function closeDesktop(){
   desktop.style.display = 'none'
   document.body.style.overflow = 'auto' 
 }
+ScrollTrigger.create({
+  trigger: '#heute',
+  start: "right right",
+  end: "right center+=150px",
+  markers: false,
+  containerAnimation: horizontalScrollTween,
+  onLeave: () => gsap.to(desktop, {
+    opacity: 0,
+  }),
+  onEnterBack: () => gsap.to(desktop, {
+    opacity: 1,
+  })
+});
+/*ScrollTrigger.create({
+  trigger: '#heute',
+  start: "right left",
+  end: "left center+=150px",
+  markers: false,
+  containerAnimation: horizontalScrollTween,
+  onLeave: () => gsap.to(desktop, {
+    opacity: 0,
+  }),
+  onEnterBack: () => gsap.to(desktop, {
+    opacity: 1,
+  })
+});*/
 
 
 const totalVHh = 10700;
